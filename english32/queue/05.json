@@ -1,7 +1,13 @@
 {
   "id": "EN32-05",
   "number": 5,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Grammar 1",
+  "title": "５つの文構造を見分ける",
+  "pages": "9–10",
+  "lesson": "lessons/05.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

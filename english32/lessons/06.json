@@ -1,0 +1,70 @@
+{
+  "number": 6,
+  "unit": "Unit 2 Part 1",
+  "pages": "11–12",
+  "title": "when で時を表す",
+  "goal": "いつ、何が起きるのかを一文にまとめよう。",
+  "hook": "ベルが鳴ったとき、あなたは何をしていましたか？",
+  "pattern": "When ＋ 主語 ＋ 動詞 …, 主語 ＋ 動詞 …",
+  "recall": "時を表す部分を先に置いたとき、区切りに何を書きますか？",
+  "recallAnswer": "コンマ",
+  "examples": [
+    {
+      "en": "When the bell rings, we stand up.",
+      "focus": "When the bell rings",
+      "ja": "ベルが鳴ると、私たちは立ち上がります。",
+      "why": "ベルが鳴るときまでが時の説明。コンマで区切ります。",
+      "read": "ベルが鳴るときまでが時の説明。コンマで区切ります。"
+    },
+    {
+      "en": "We stand up when the bell rings.",
+      "focus": "when the bell rings",
+      "ja": "私たちはベルが鳴ると立ち上がります。",
+      "why": "同じ内容でも、時の説明をあとに置けば普通はコンマ不要です。",
+      "read": "同じ内容でも、時の説明をあとに置けば普通はコンマ不要です。"
+    },
+    {
+      "en": "I was drawing when the bell rang.",
+      "focus": "was drawing",
+      "ja": "ベルが鳴ったとき、私は絵を描いていました。",
+      "why": "ベルが鳴った瞬間に、途中だった動作は過去進行形で表します。",
+      "read": "ベルが鳴った瞬間に、途中だった動作は過去進行形で表します。"
+    }
+  ],
+  "pitfall": "when は「いつ」とたずねるとき以外にも使います。",
+  "pitfallRead": "ウェンは、いつ、とたずねるとき以外にも使います。",
+  "quiz": [
+    {
+      "prompt": "雨が降るとき、彼はバスで学校に行きます。",
+      "cue": "When it ( rain / rains ), he takes a bus to school.",
+      "answer": "When it rains, he takes a bus to school.",
+      "focus": "When it rains",
+      "why": "いつものことです。主語が it なので rains にします。",
+      "read": "いつものことです。主語がイットなので、レインズにします。"
+    },
+    {
+      "prompt": "私が帰宅したとき、父は料理をしていました。",
+      "cue": "was cooking / my dad / when / I / got home / .",
+      "answer": "My dad was cooking when I got home.",
+      "focus": "when I got home",
+      "why": "帰宅したのは私です。when の直後には I を置きます。",
+      "read": "帰宅したのは私です。ウェンの直後にはアイを置きます。"
+    },
+    {
+      "prompt": "眠いとき、私はお茶を飲みます。",
+      "cue": "",
+      "answer": "When I am sleepy, I drink tea.",
+      "focus": "When I am sleepy",
+      "why": "「眠い」は状態なので、主語と形容詞の間に am が必要です。",
+      "read": "眠い、は状態なので、主語と形容詞の間にアムが必要です。"
+    }
+  ],
+  "task": "学校から帰宅したときにすることを伝えよう。",
+  "model": "When I get home, I wash my hands.",
+  "modelJa": "帰宅すると、私は手を洗います。",
+  "map": [
+    "Step 1　時を表す部分を探す",
+    "Step 2　動詞の時制と形を選ぶ",
+    "Step 3　時を表す部分を前後に置く"
+  ]
+}

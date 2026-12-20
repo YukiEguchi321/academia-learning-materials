@@ -1,7 +1,13 @@
 {
   "id": "EN32-16",
   "number": 16,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 4 Part 1",
+  "title": "have to で必要性を伝える",
+  "pages": "31–32",
+  "lesson": "lessons/16.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

@@ -1,0 +1,70 @@
+{
+  "number": 25,
+  "unit": "Unit 6 Read and Think 1・2",
+  "pages": "49–50",
+  "title": "好みや程度を比べる",
+  "goal": "比べるものに合わせて、表現を使い分けよう。",
+  "hook": "桃と梨、どちらが好きかを伝えられますか？",
+  "pattern": "better than / the best / as…as",
+  "recall": "同じくらいと言うとき、形容詞を何ではさむ？",
+  "recallAnswer": "２つの as で原級をはさむ",
+  "examples": [
+    {
+      "en": "I like peaches better than pears.",
+      "focus": "better than",
+      "ja": "私は梨より桃が好きです。",
+      "why": "好きな方を先に言い、than のあとに比べる相手を置きます。",
+      "read": "好きなほうを先に言い、ザンのあとに比べる相手を置きます。"
+    },
+    {
+      "en": "I like peaches the best of all fruits.",
+      "focus": "the best",
+      "ja": "私はすべての果物の中で桃が一番好きです。",
+      "why": "全体の中で一番好きなら、the best を使います。",
+      "read": "全体の中でいちばん好きなら、ザ ベストを使います。"
+    },
+    {
+      "en": "This pear is as sweet as that peach.",
+      "focus": "as sweet as",
+      "ja": "この梨はあの桃と同じくらい甘いです。",
+      "why": "甘さが同じなら、sweet を２つの as ではさみます。",
+      "read": "甘さが同じなら、スウィートをふたつのアズではさみます。"
+    }
+  ],
+  "pitfall": "「ほど甘くない」は、最初の as の前に not を置きます。",
+  "pitfallRead": "ほど甘くない、は、最初のアズの前にノットを置きます。",
+  "quiz": [
+    {
+      "prompt": "この案はあの案より良いです。",
+      "cue": "This idea is ( better / best ) than that one.",
+      "answer": "This idea is better than that one.",
+      "focus": "better than",
+      "why": "good の比較級は better です。",
+      "read": "グッドの比較級は、ベターです。"
+    },
+    {
+      "prompt": "あなたはどの果物が一番好きですか？",
+      "cue": "you / the best / Which / like / fruit / do / ?",
+      "answer": "Which fruit do you like the best?",
+      "focus": "Which fruit",
+      "why": "どの果物かを聞くので、Which fruit で始めます。",
+      "read": "どの果物かを聞くので、ウィッチ フルートで始めます。"
+    },
+    {
+      "prompt": "この桃はあの桃ほど甘くありません。",
+      "cue": "",
+      "answer": "This peach is not as sweet as that one.",
+      "focus": "not as sweet as",
+      "why": "同じ甘さに届かないので、not as を使います。",
+      "read": "同じ甘さに届かないので、ノット アズを使います。"
+    }
+  ],
+  "task": "好きな飲み物を二つ比べて、好みを伝えよう。",
+  "model": "I like tea better than milk.",
+  "modelJa": "私は牛乳より紅茶が好きです。",
+  "map": [
+    "Step 1　比較の表現を選ぶ",
+    "Step 2　同じ程度と否定を表す",
+    "Step 3　好みをたずねる語順を作る"
+  ]
+}

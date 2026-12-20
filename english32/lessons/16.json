@@ -1,0 +1,70 @@
+{
+  "number": 16,
+  "unit": "Unit 4 Part 1",
+  "pages": "31–32",
+  "title": "have to で必要性を伝える",
+  "goal": "する必要があることと、ないことを伝えよう。",
+  "hook": "遠足はお弁当付き。自分で準備する必要はあるかな？",
+  "pattern": "主語 ＋ have to / has to ＋ 動詞の原形",
+  "recall": "しなくてもよい、は、してはいけないと同じ？",
+  "recallAnswer": "違う。する必要がないという意味",
+  "examples": [
+    {
+      "en": "We have to wear hats.",
+      "focus": "have to wear",
+      "ja": "私たちは帽子をかぶらなければなりません。",
+      "why": "必要な行動は、have to のあとに原形を置きます。",
+      "read": "必要な行動は、ハフトゥーのあとに原形を置きます。"
+    },
+    {
+      "en": "She has to bring water.",
+      "focus": "has to bring",
+      "ja": "彼女は水を持ってこなければなりません。",
+      "why": "今の決まりで主語が彼女なので、has を使います。",
+      "read": "今の決まりで主語が彼女なので、ハズを使います。"
+    },
+    {
+      "en": "We don't have to make lunch.",
+      "focus": "don't have to",
+      "ja": "私たちは昼食を作らなくてもいいです。",
+      "why": "作る必要がないだけで、作ってもかまいません。",
+      "read": "作る必要がないだけで、作ってもかまいません。"
+    }
+  ],
+  "pitfall": "does や doesn't のあとは have に戻します。",
+  "pitfallRead": "ダズやダズントのあとは、ハブに戻します。",
+  "quiz": [
+    {
+      "prompt": "彼は切符を買う必要があります。",
+      "cue": "He ( have / has ) to buy a ticket.",
+      "answer": "He has to buy a ticket.",
+      "focus": "has to",
+      "why": "主語は彼です。現在の肯定文なので has です。",
+      "read": "主語は彼です。現在の肯定文なので、ハズです。"
+    },
+    {
+      "prompt": "彼女はここで待つ必要がありますか？",
+      "cue": "wait / here / she / have / Does / to / ?",
+      "answer": "Does she have to wait here?",
+      "focus": "Does she have to",
+      "why": "疑問文の最初に Does があるので、次は have です。",
+      "read": "疑問文の最初にダズがあるので、つぎはハブです。"
+    },
+    {
+      "prompt": "彼は走らなくてもいいです。",
+      "cue": "",
+      "answer": "He doesn't have to run.",
+      "focus": "doesn't have to",
+      "why": "主語が彼なので、doesn't を使って否定します。",
+      "read": "主語が彼なので、ダズントを使って否定します。"
+    }
+  ],
+  "task": "家で自分がしなければならないことを伝えよう。",
+  "model": "I have to feed my dog.",
+  "modelJa": "私は犬にえさをやらなければなりません。",
+  "map": [
+    "Step 1　必要か不要かを区別する",
+    "Step 2　主語に合わせて質問する",
+    "Step 3　語順を確かめて書く"
+  ]
+}

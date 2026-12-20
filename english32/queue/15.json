@@ -1,7 +1,13 @@
 {
   "id": "EN32-15",
   "number": 15,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Grammar 3",
+  "title": "不定詞の働きを見分ける",
+  "pages": "29–30",
+  "lesson": "lessons/15.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

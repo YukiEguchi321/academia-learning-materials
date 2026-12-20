@@ -1,0 +1,70 @@
+{
+  "number": 26,
+  "unit": "Real Life English 6 / Grammar 5",
+  "pages": "51–52",
+  "title": "乗りかえを聞いて経路を比べる",
+  "goal": "道をたずねて、行き方の違いを伝えよう。",
+  "hook": "試合を見に行く途中で、道に迷ったらどうしますか？",
+  "pattern": "how to get to … / 比較級 ＋ than",
+  "recall": "行き方を表すとき、目的地の直前に置く四語は？",
+  "recallAnswer": "how to get to",
+  "examples": [
+    {
+      "en": "Could you tell me how to get to the stadium?",
+      "focus": "how to get to",
+      "ja": "競技場への行き方を教えていただけますか？",
+      "why": "how to get to のあとに目的地を置きます。",
+      "read": "ハウ トゥー ゲット トゥーのあとに目的地を置きます。"
+    },
+    {
+      "en": "Take the Green Line and change at City Hall.",
+      "focus": "change at",
+      "ja": "緑の路線に乗り、市役所前で乗りかえてください。",
+      "why": "路線は take のあと、乗りかえる駅は at のあとです。",
+      "read": "路線はテイクのあと、乗りかえる駅はアットのあとです。"
+    },
+    {
+      "en": "The train is faster than the bus.",
+      "focus": "faster than",
+      "ja": "その電車はそのバスより速いです。",
+      "why": "二つの速さを比べるので、fast に er をつけます。",
+      "read": "ふたつの速さを比べるので、ファストにイーアールをつけます。"
+    }
+  ],
+  "pitfall": "easy は y を i に変えて est をつけます。",
+  "pitfallRead": "イージーの最上級は、最後のワイをアイに変えてイーエスティーです。",
+  "quiz": [
+    {
+      "prompt": "これは三つの中で一番簡単な経路です。",
+      "cue": "This is the ( easiest / easier ) route of the three.",
+      "answer": "This is the easiest route of the three.",
+      "focus": "the easiest",
+      "why": "三つの中で一番なので、最上級の easiest です。",
+      "read": "みっつの中でいちばんなので、最上級のイージエストです。"
+    },
+    {
+      "prompt": "タクシーはバスより高いです。",
+      "cue": "than / expensive / A taxi / the bus / more / is / .",
+      "answer": "A taxi is more expensive than the bus.",
+      "focus": "more expensive than",
+      "why": "expensive の比較級は前に more を置きます。",
+      "read": "イクスペンシブの比較級は前にモアを置きます。"
+    },
+    {
+      "prompt": "どこで乗りかえるべきですか？",
+      "cue": "",
+      "answer": "Where should I change trains?",
+      "focus": "Where should I",
+      "why": "駅をたずねるので、Where を疑問文の先頭に置きます。",
+      "read": "駅をたずねるので、ウェアを疑問文の先頭に置きます。"
+    }
+  ],
+  "task": "目的地を動物園に変えて行き方をたずねよう。",
+  "model": "Could you tell me how to get to the zoo?",
+  "modelJa": "動物園への行き方を教えていただけますか？",
+  "map": [
+    "１　電車の乗りかえを聞く",
+    "２・３　比較の形とつづりを選ぶ",
+    "４　比べる相手と語順を確認する"
+  ]
+}

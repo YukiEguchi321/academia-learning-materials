@@ -1,7 +1,13 @@
 {
   "id": "EN32-01",
   "number": 1,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 1 Part 1",
+  "title": "be going to で予定を話す",
+  "pages": "1–2",
+  "lesson": "lessons/01.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

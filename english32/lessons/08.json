@@ -1,0 +1,70 @@
+{
+  "number": 8,
+  "unit": "Unit 2 Read and Think 1",
+  "pages": "15–16",
+  "title": "because で理由を添える",
+  "goal": "なぜそうするのか、理由を添えて伝えよう。",
+  "hook": "急いで走っている友達を見かけました。なぜでしょう？",
+  "pattern": "結果 ＋ because ＋ 主語 ＋ 動詞 …",
+  "recall": "理由と結果のうち、接続詞のすぐあとに続くのはどちら？",
+  "recallAnswer": "理由を表す文",
+  "examples": [
+    {
+      "en": "I ran because I was late.",
+      "focus": "because I was late",
+      "ja": "私は遅刻していたので走りました。",
+      "why": "「なぜ走った？」の答えの前に because を置きます。",
+      "read": "なぜ走った、の答えの前に、ビコーズを置きます。"
+    },
+    {
+      "en": "Because I was late, I ran.",
+      "focus": "Because I was late",
+      "ja": "遅刻していたので、私は走りました。",
+      "why": "理由を先に置くときは、理由の終わりにコンマを打ちます。",
+      "read": "理由を先に置くときは、理由の終わりにコンマを打ちます。"
+    },
+    {
+      "en": "He walks because he likes the view.",
+      "focus": "because he likes the view",
+      "ja": "彼は景色が好きなので歩きます。",
+      "why": "どちらも彼の習慣や好みです。両方の動詞に s がつきます。",
+      "read": "どちらも彼の習慣や好みです。両方の動詞にエスがつきます。"
+    }
+  ],
+  "pitfall": "理由の部分にも主語と動詞をそろえましょう。",
+  "pitfallRead": "理由の部分にも主語と動詞をそろえましょう。",
+  "quiz": [
+    {
+      "prompt": "寒かったので、私は手袋をはめました。",
+      "cue": "I put on gloves ( because / if ) it was cold.",
+      "answer": "I put on gloves because it was cold.",
+      "focus": "because it was cold",
+      "why": "寒かったのは実際に手袋をはめた理由です。",
+      "read": "寒かったのは実際に手袋をはめた理由です。"
+    },
+    {
+      "prompt": "バスが遅れたので、私たちは待ちました。",
+      "cue": "we waited / was late / because / the bus / , / .",
+      "answer": "Because the bus was late, we waited.",
+      "focus": "Because the bus was late",
+      "why": "バスが遅れたのが理由です。その部分のあとにコンマを置きます。",
+      "read": "バスが遅れたのが理由です。その部分のあとにコンマを置きます。"
+    },
+    {
+      "prompt": "音楽が好きなので、私は毎日歌います。",
+      "cue": "",
+      "answer": "I sing every day because I like music.",
+      "focus": "because I like music",
+      "why": "「なぜ歌うの？」に答えるのが、音楽が好きという部分です。",
+      "read": "「なぜ歌うの？」に答えるのが、音楽が好きという部分です。"
+    }
+  ],
+  "task": "好きな季節を一つ選び、その理由も伝えよう。",
+  "model": "I like winter because I can ski.",
+  "modelJa": "私はスキーができるので冬が好きです。",
+  "map": [
+    "Step 1　理由と結果を区別する",
+    "Step 2　主語と時制に合わせて書く",
+    "Step 3　理由の位置とコンマを確認する"
+  ]
+}

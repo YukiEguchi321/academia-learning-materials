@@ -1,0 +1,70 @@
+{
+  "number": 15,
+  "unit": "Grammar 3",
+  "pages": "29–30",
+  "title": "不定詞の働きを見分ける",
+  "goal": "同じ不定詞でも、前後を見て訳し分けよう。",
+  "hook": "書くこと、書くために、書くべき。どう見分ける？",
+  "pattern": "to ＋ 動詞の原形",
+  "recall": "目的か、気持ちの理由か。どの部分に注目する？",
+  "recallAnswer": "不定詞の前が動作か感情か",
+  "examples": [
+    {
+      "en": "I like to write letters.",
+      "focus": "to write letters",
+      "ja": "私は手紙を書くことが好きです。",
+      "why": "好きなことを表すので、書くことと訳します。",
+      "read": "好きなことを表すので、書くことと訳します。"
+    },
+    {
+      "en": "I have a letter to write.",
+      "focus": "a letter to write",
+      "ja": "私には書くべき手紙があります。",
+      "why": "前の名詞を説明して、書くべき手紙と読みます。",
+      "read": "前の名詞を説明して、書くべき手紙と読みます。"
+    },
+    {
+      "en": "I sat down to write a letter.",
+      "focus": "to write a letter",
+      "ja": "私は手紙を書くために座りました。",
+      "why": "座った目的なので、書くためにと訳します。",
+      "read": "座った目的なので、書くためにと訳します。"
+    }
+  ],
+  "pitfall": "感情のあとなら、その気持ちになった理由を考えます。",
+  "pitfallRead": "感情のあとなら、その気持ちになった理由を考えます。",
+  "quiz": [
+    {
+      "prompt": "私はクラスで歌うことが好きです。",
+      "cue": "I like ( to sing / sing to ) in class.",
+      "answer": "I like to sing in class.",
+      "focus": "to sing",
+      "why": "歌うことが好きなので、原形の前に to を置きます。",
+      "read": "歌うことが好きなので、原形の前にトゥーを置きます。"
+    },
+    {
+      "prompt": "新しい歌を覚えるのは楽しいです。",
+      "cue": "a new song / fun / learn / It / to / is / .",
+      "answer": "It is fun to learn a new song.",
+      "focus": "to learn a new song",
+      "why": "楽しいのは何をすることか、文の後ろで示します。",
+      "read": "楽しいのは何をすることか、文の後ろで示します。"
+    },
+    {
+      "prompt": "私はあなたの歌を聞いてうれしかったです。",
+      "cue": "",
+      "answer": "I was happy to hear your song.",
+      "focus": "happy to hear",
+      "why": "気持ちのあとです。聞くために、とは訳しません。",
+      "read": "気持ちのあとです。聞くために、とは訳しません。"
+    }
+  ],
+  "task": "好きなことをするために何をしたか伝えよう。",
+  "model": "I went to the studio to dance.",
+  "modelJa": "私は踊るためにスタジオへ行きました。",
+  "map": [
+    "１　不定詞の働きに合わせて訳す",
+    "２　意味に合う語順を選ぶ",
+    "３　不定詞を使って英文を書く"
+  ]
+}

@@ -1,7 +1,13 @@
 {
   "id": "EN32-08",
   "number": 8,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 2 Read and Think 1",
+  "title": "because で理由を添える",
+  "pages": "15–16",
+  "lesson": "lessons/08.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

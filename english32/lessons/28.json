@@ -1,0 +1,70 @@
+{
+  "number": 28,
+  "unit": "Unit 7 Part 2",
+  "pages": "55–56",
+  "title": "受け身でたずねる",
+  "goal": "されるかどうかや、その時や場所をたずねよう。",
+  "hook": "駅でお祭りの券を買えるか、どう聞きますか？",
+  "pattern": "be動詞 ＋ 主語 ＋ 過去分詞 …?",
+  "recall": "受け身の疑問文で、主語の前に出すのは何？",
+  "recallAnswer": "be動詞だけを主語の前へ",
+  "examples": [
+    {
+      "en": "Are tickets sold here?",
+      "focus": "Are tickets sold",
+      "ja": "ここで券は売られていますか？",
+      "why": "券は複数です。Are を主語の前に出します。",
+      "read": "券は複数です。アーを主語の前に出します。"
+    },
+    {
+      "en": "Yes, they are.",
+      "focus": "they are",
+      "ja": "はい、売られています。",
+      "why": "複数の券を they で受けて、are で答えます。",
+      "read": "複数の券をゼイで受けて、アーで答えます。"
+    },
+    {
+      "en": "Where was the festival held?",
+      "focus": "Where was",
+      "ja": "そのお祭りはどこで開かれましたか？",
+      "why": "場所を聞くので、過去の疑問文の前に Where を置きます。",
+      "read": "場所を聞くので、過去の疑問文の前にウェアを置きます。"
+    }
+  ],
+  "pitfall": "過去分詞の sold は、疑問文でも主語のあとに残します。",
+  "pitfallRead": "過去分詞のソールドは、疑問文でも主語のあとに残します。",
+  "quiz": [
+    {
+      "prompt": "その提灯は昨夜使われましたか？",
+      "cue": "( Was / Is ) the lantern used last night?",
+      "answer": "Was the lantern used last night?",
+      "focus": "Was the lantern used",
+      "why": "一つの提灯で、昨夜の話なので Was で始めます。",
+      "read": "ひとつのちょうちんで、昨夜の話なのでワズで始めます。"
+    },
+    {
+      "prompt": "これらの券はいつ印刷されましたか？",
+      "cue": "printed / these tickets / When / were / ?",
+      "answer": "When were these tickets printed?",
+      "focus": "When were",
+      "why": "時を聞く When のあとに、複数で過去の were です。",
+      "read": "ときを聞くウェンのあとに、複数で過去のワーです。"
+    },
+    {
+      "prompt": "この町ではお茶が作られていますか？",
+      "cue": "",
+      "answer": "Is tea made in this town?",
+      "focus": "Is tea made",
+      "why": "お茶は数えずに扱います。今の話なので Is です。",
+      "read": "お茶は数えずに扱います。今の話なのでイズです。"
+    }
+  ],
+  "task": "近くで何が売られているか、具体的な品物を挙げて聞こう。",
+  "model": "Are flowers sold near here?",
+  "modelJa": "この近くで花は売られていますか？",
+  "map": [
+    "Step 1　肯定文を疑問文に変える",
+    "Step 2　質問に短く答える",
+    "Step 3　疑問詞を加えてたずねる"
+  ]
+}

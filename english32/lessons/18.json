@@ -1,0 +1,70 @@
+{
+  "number": 18,
+  "unit": "Unit 4 Read and Think 1–2",
+  "pages": "35–36",
+  "title": "動名詞で「すること」を表す",
+  "goal": "動作をひとまとまりにして主語や目的語にしよう。",
+  "hook": "ケーキを焼くことが好き。英語でどう伝えますか？",
+  "pattern": "動詞の ing 形 ＋ 目的語など",
+  "recall": "一つの動作が主語なら、単数と複数のどちら？",
+  "recallAnswer": "一つのことなので単数扱い",
+  "examples": [
+    {
+      "en": "I enjoy baking cakes.",
+      "focus": "baking cakes",
+      "ja": "私はケーキを焼くことを楽しみます。",
+      "why": "何を楽しむのかを、enjoy の後ろに動名詞で置きます。",
+      "read": "何を楽しむのかを、エンジョイの後ろに動名詞で置きます。"
+    },
+    {
+      "en": "We finished making the soup.",
+      "focus": "finished making",
+      "ja": "私たちはスープを作り終えました。",
+      "why": "make は最後の e を取って making にします。",
+      "read": "メイクは最後のイーを取って、メイキングにします。"
+    },
+    {
+      "en": "Washing dishes is easy.",
+      "focus": "Washing dishes",
+      "ja": "皿を洗うことは簡単です。",
+      "why": "皿が何枚でも、洗うことは一つの動作なので is です。",
+      "read": "皿が何枚でも、洗うことは一つの動作なのでイズです。"
+    }
+  ],
+  "pitfall": "enjoy や finish の直後に不定詞は使いません。",
+  "pitfallRead": "エンジョイやフィニッシュの直後に、不定詞は使いません。",
+  "quiz": [
+    {
+      "prompt": "私たちは釣りを楽しみました。",
+      "cue": "We enjoyed ( fishing / to fish ).",
+      "answer": "We enjoyed fishing.",
+      "focus": "enjoyed fishing",
+      "why": "過去は enjoyed で示し、釣りは動名詞で表します。",
+      "read": "過去はエンジョイドで示し、釣りは動名詞で表します。"
+    },
+    {
+      "prompt": "私にとって海で泳ぐのは楽しいです。",
+      "cue": "fun / in the sea / is / for me / Swimming / .",
+      "answer": "Swimming in the sea is fun for me.",
+      "focus": "Swimming in the sea",
+      "why": "海で泳ぐこと全体を主語にすると、次に is がきます。",
+      "read": "海で泳ぐこと全体を主語にすると、次にイズがきます。"
+    },
+    {
+      "prompt": "あなたは部屋を掃除し終えましたか？",
+      "cue": "",
+      "answer": "Did you finish cleaning your room?",
+      "focus": "finish cleaning",
+      "why": "Did のあとは原形の finish、その次が動名詞です。",
+      "read": "ディドのあとは原形のフィニッシュ、その次が動名詞です。"
+    }
+  ],
+  "task": "休日に楽しんだことを一つ伝えよう。",
+  "model": "I enjoyed riding my bike.",
+  "modelJa": "私は自転車に乗るのを楽しみました。",
+  "map": [
+    "Step 1　動詞を動名詞に変える",
+    "Step 2　主語と目的語を見分ける",
+    "Step 3　動名詞のまとまりを作る"
+  ]
+}

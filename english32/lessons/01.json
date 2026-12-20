@@ -1,0 +1,70 @@
+{
+  "number": 1,
+  "unit": "Unit 1 Part 1",
+  "pages": "1–2",
+  "title": "be going to で予定を話す",
+  "goal": "これからの予定を伝えたり、たずねたりしよう。",
+  "hook": "週末の予定を友達に聞かれたら、何と答えますか？",
+  "pattern": "主語 ＋ be動詞 ＋ going to ＋ 動詞の原形",
+  "recall": "何をする予定かを表す動詞は、どの形にしますか？",
+  "recallAnswer": "動詞の原形",
+  "examples": [
+    {
+      "en": "I am going to cook dinner.",
+      "focus": "am going to cook",
+      "ja": "私は夕食を作るつもりです。",
+      "why": "主語が I なら am。動作を表す cook は原形です。",
+      "read": "主語がアイならアム。動作を表すクックは原形です。"
+    },
+    {
+      "en": "Is she going to sing?",
+      "focus": "Is she going to",
+      "ja": "彼女は歌うつもりですか？",
+      "why": "is を主語の前に。肯定の答えは Yes, she is.",
+      "read": "イズを主語の前に。肯定の答えはイエス、シーイズです。"
+    },
+    {
+      "en": "We are not going to dance.",
+      "focus": "are not going to",
+      "ja": "私たちは踊るつもりはありません。",
+      "why": "否定するときは、be動詞のすぐあとに not を置きます。",
+      "read": "否定するときは、ビー動詞のすぐあとに、ノットを置きます。"
+    }
+  ],
+  "pitfall": "主語が１人でも、to のあとの動詞に s はつけません。",
+  "pitfallRead": "主語がひとりでも、トゥーのあとの動詞にエスはつけません。",
+  "quiz": [
+    {
+      "prompt": "兄と私は釣りに行くつもりです。",
+      "cue": "My brother and I ( am / are ) going to go fishing.",
+      "answer": "My brother and I are going to go fishing.",
+      "focus": "are going to go",
+      "why": "兄と私をまとめると we なので、are にします。",
+      "read": "兄と私をまとめると、ウィーなので、アーにします。"
+    },
+    {
+      "prompt": "あなたはどこに泊まる予定ですか？",
+      "cue": "going / stay / you / where / to / are / ?",
+      "answer": "Where are you going to stay?",
+      "focus": "Where are you",
+      "why": "場所をたずねる Where のあとに、疑問文を続けます。",
+      "read": "場所をたずねるウェアのあとに、疑問文を続けます。"
+    },
+    {
+      "prompt": "私は自分の自転車を使うつもりはありません。",
+      "cue": "",
+      "answer": "I am not going to use my bike.",
+      "focus": "am not going to use",
+      "why": "am と going の間に not を入れて否定します。",
+      "read": "アムとゴーイングの間にノットを入れて否定します。"
+    }
+  ],
+  "task": "土曜日の予定を家族に伝えよう。",
+  "model": "I am going to bake cookies this Saturday.",
+  "modelJa": "私は今度の土曜日にクッキーを焼くつもりです。",
+  "map": [
+    "Step 1　主語に合う be動詞を選ぶ",
+    "Step 2　疑問文・応答・否定文を書く",
+    "Step 3　語順を確認して英文を作る"
+  ]
+}

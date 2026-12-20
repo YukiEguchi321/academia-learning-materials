@@ -1,0 +1,70 @@
+{
+  "number": 31,
+  "unit": "Real Life English 7 / Grammar 6",
+  "pages": "61–62",
+  "title": "買い物と受け身の復習",
+  "goal": "探している品を伝え、作られた場所を聞こう。",
+  "hook": "お土産屋さんで、地元の人が作った品を探してみましょう。",
+  "pattern": "I'm looking for … / be ＋ 過去分詞",
+  "recall": "このカップが作られた場所をたずねる最初の二語は？",
+  "recallAnswer": "Where was",
+  "examples": [
+    {
+      "en": "I'm looking for a gift for my aunt.",
+      "focus": "looking for",
+      "ja": "おばへの贈り物を探しています。",
+      "why": "最初の for の後は品物、次の for の後は贈る相手です。",
+      "read": "最初のフォーのあとが品物、次のフォーのあとが贈る相手です。"
+    },
+    {
+      "en": "Where was this cup made?",
+      "focus": "was this cup made",
+      "ja": "このカップはどこで作られましたか？",
+      "why": "過去の受け身の疑問文に、場所を聞く Where を加えます。",
+      "read": "過去の受け身の疑問文に、場所を聞くウェアを加えます。"
+    },
+    {
+      "en": "It was made here by a local artist.",
+      "focus": "by a local artist",
+      "ja": "地元の作家がここで作りました。",
+      "why": "カップを指す It が主語です。作者は by で示します。",
+      "read": "カップを指すイットが主語です。作者はバイで示します。"
+    }
+  ],
+  "pitfall": "作った人には by、作られた町には in を使います。",
+  "pitfallRead": "作った人にはバイ、作られた町にはインを使います。",
+  "quiz": [
+    {
+      "prompt": "このカップ二つで、いくらですか？",
+      "cue": "How much ( is / are ) these two cups?",
+      "answer": "How much are these two cups?",
+      "focus": "How much are",
+      "why": "値段を聞くときも、品物が複数なら are です。",
+      "read": "値段を聞くときも、品物が複数ならアーです。"
+    },
+    {
+      "prompt": "これらの皿はこの町で作られました。",
+      "cue": "made / in / These plates / this town / were / .",
+      "answer": "These plates were made in this town.",
+      "focus": "were made in",
+      "why": "皿は複数で、過去の話なので were を使います。",
+      "read": "さらは複数で、過去の話なのでワーを使います。"
+    },
+    {
+      "prompt": "このかばんは手で洗えますか？",
+      "cue": "",
+      "answer": "Can this bag be washed by hand?",
+      "focus": "be washed",
+      "why": "Can を前に出し、主語のあとに be と過去分詞を置きます。",
+      "read": "キャンを前に出し、主語のあとにビーと過去分詞を置きます。"
+    }
+  ],
+  "task": "お店で、誰への何を探しているか伝えよう。",
+  "model": "I'm looking for a scarf for my mother.",
+  "modelJa": "母に贈るマフラーを探しています。",
+  "map": [
+    "１　探している品や値段について話す",
+    "２・３　受け身の形を確かめる",
+    "４　受け身の疑問文などを組み立てる"
+  ]
+}

@@ -1,7 +1,13 @@
 {
   "id": "EN32-10",
   "number": 10,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Real Life English 2 / Grammar 2",
+  "title": "許可と依頼・接続詞",
+  "pages": "19–20",
+  "lesson": "lessons/10.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

@@ -1,0 +1,70 @@
+{
+  "number": 11,
+  "unit": "Unit 3 Part 1",
+  "pages": "21–22",
+  "title": "目的を表す to",
+  "goal": "何のために行動するのか伝えよう。",
+  "hook": "海に行ったのは、泳ぐため？それとも釣りをするため？",
+  "pattern": "行動を表す文 ＋ to ＋ 動詞の原形",
+  "recall": "目的を表すとき、動詞の直前に置く語は？",
+  "recallAnswer": "to",
+  "examples": [
+    {
+      "en": "I went to the beach to swim.",
+      "focus": "to swim",
+      "ja": "私は泳ぐために海岸へ行きました。",
+      "why": "最初の to は行き先、次の to は目的を示します。",
+      "read": "最初のトゥーは行き先、次のトゥーは目的を示します。"
+    },
+    {
+      "en": "She runs to stay healthy.",
+      "focus": "to stay healthy",
+      "ja": "彼女は健康でいるために走ります。",
+      "why": "なぜ走るのか、目的を後ろに置きましょう。",
+      "read": "なぜ走るのか、目的を後ろに置きましょう。"
+    },
+    {
+      "en": "Did you stop to take a picture?",
+      "focus": "to take a picture",
+      "ja": "あなたは写真を撮るために立ち止まりましたか？",
+      "why": "質問にしても、目的を表す部分の語順は同じです。",
+      "read": "質問にしても、目的を表す部分の語順は同じです。"
+    }
+  ],
+  "pitfall": "主語が彼女でも、to のあとに来る動詞は原形です。",
+  "pitfallRead": "主語が彼女でも、トゥーのあとに来る動詞は原形です。",
+  "quiz": [
+    {
+      "prompt": "彼は魚を捕まえるために川へ行きました。",
+      "cue": "He went to the river to ( catch / caught ) fish.",
+      "answer": "He went to the river to catch fish.",
+      "focus": "to catch",
+      "why": "過去を表すのは went。目的の動詞は原形です。",
+      "read": "過去を表すのはウェント。目的の動詞は原形です。"
+    },
+    {
+      "prompt": "私たちは音楽を聴くためにラジオをつけました。",
+      "cue": "to / music / We / listen / the radio / to / turned on / .",
+      "answer": "We turned on the radio to listen to music.",
+      "focus": "to listen to music",
+      "why": "目的の to と、listen to の to が必要です。",
+      "read": "目的のトゥーと、リッスントゥーのトゥーが必要です。"
+    },
+    {
+      "prompt": "私は星を見るために外に出ました。",
+      "cue": "",
+      "answer": "I went outside to see the stars.",
+      "focus": "to see the stars",
+      "why": "外に出た目的は、星を見ることですね。",
+      "read": "外に出た目的は、星を見ることですね。"
+    }
+  ],
+  "task": "出かけた場所と、そこでの目的を伝えよう。",
+  "model": "I went to the pool to practice diving.",
+  "modelJa": "私は飛び込みを練習するためにプールへ行きました。",
+  "map": [
+    "Step 1　行動と目的に分けて訳す",
+    "Step 2　目的を表す語を補う",
+    "Step 3　必要な語を足して並べる"
+  ]
+}

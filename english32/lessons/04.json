@@ -1,0 +1,70 @@
+{
+  "number": 4,
+  "unit": "Unit 1 Read and Think 2",
+  "pages": "7–8",
+  "title": "call で呼び名を伝える",
+  "goal": "だれを何と呼ぶかを伝えよう。",
+  "hook": "クラスのロボットに愛称をつけました。どう紹介しますか？",
+  "pattern": "call ＋ 人・もの ＋ 呼び名",
+  "recall": "呼ばれる相手と呼び名は、どちらを先に言いますか？",
+  "recallAnswer": "呼ばれる相手が先、呼び名があと",
+  "examples": [
+    {
+      "en": "We call our robot Star.",
+      "focus": "our robot Star",
+      "ja": "私たちは自分たちのロボットをスターと呼びます。",
+      "why": "ロボットとスターは同じもの。呼び名があとに来ます。",
+      "read": "ロボットとスターは同じもの。呼び名があとに来ます。"
+    },
+    {
+      "en": "My coach calls me Ace.",
+      "focus": "calls me Ace",
+      "ja": "コーチは私をエースと呼びます。",
+      "why": "コーチは１人。現在の習慣なので calls を使います。",
+      "read": "コーチはひとり。現在の習慣なので、コールズを使います。"
+    },
+    {
+      "en": "What do you call this flower?",
+      "focus": "What do you call",
+      "ja": "あなたはこの花を何と呼びますか？",
+      "why": "呼び名をたずねるので、名前の代わりの What を先頭に。",
+      "read": "呼び名をたずねるので、名前の代わりのワットを先頭に。"
+    }
+  ],
+  "pitfall": "「私を」なら主語の I から目的格の me に変えます。",
+  "pitfallRead": "私を、なら主語のアイから、目的格のミーに変えます。",
+  "quiz": [
+    {
+      "prompt": "妹はこの人形をベルと呼びます。",
+      "cue": "My sister ( call / calls ) this doll Bell.",
+      "answer": "My sister calls this doll Bell.",
+      "focus": "calls this doll Bell",
+      "why": "主語が妹１人なので、動詞の最後に s をつけます。",
+      "read": "主語が妹ひとりなので、動詞の最後にエスをつけます。"
+    },
+    {
+      "prompt": "みんなは彼をキングと呼びますか？",
+      "cue": "they / King / do / call / him / ?",
+      "answer": "Do they call him King?",
+      "focus": "call him King",
+      "why": "Do で始めても、彼を、キングと、の順は同じです。",
+      "read": "ドゥーで始めても、彼を、キングと、の順は同じです。"
+    },
+    {
+      "prompt": "私をサムと呼んでください。",
+      "cue": "",
+      "answer": "Please call me Sam.",
+      "focus": "call me Sam",
+      "why": "呼ばれる私は me です。そのあとに名前を置きます。",
+      "read": "呼ばれる私は、ミーです。そのあとに名前を置きます。"
+    }
+  ],
+  "task": "自分たちのチームの呼び名を考えて、英語で紹介しよう。",
+  "model": "We call our team the Tigers.",
+  "modelJa": "私たちは自分たちのチームをタイガースと呼びます。",
+  "map": [
+    "Step 1　相手と呼び名を読み取る",
+    "Step 2　代名詞や動詞の形を選ぶ",
+    "Step 3　疑問文の語順を確かめる"
+  ]
+}

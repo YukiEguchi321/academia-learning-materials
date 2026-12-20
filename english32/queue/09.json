@@ -1,7 +1,13 @@
 {
   "id": "EN32-09",
   "number": 9,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 2 Read and Think 2",
+  "title": "that で考えを伝える",
+  "pages": "17–18",
+  "lesson": "lessons/09.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

@@ -1,7 +1,13 @@
 {
   "id": "EN32-07",
   "number": 7,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 2 Part 2",
+  "title": "if で条件を伝える",
+  "pages": "13–14",
+  "lesson": "lessons/07.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

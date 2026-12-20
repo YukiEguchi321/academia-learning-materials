@@ -1,7 +1,13 @@
 {
   "id": "EN32-14",
   "number": 14,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 3 Read and Think 2",
+  "title": "It is で感想を言う",
+  "pages": "27–28",
+  "lesson": "lessons/14.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

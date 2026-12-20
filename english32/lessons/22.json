@@ -1,0 +1,70 @@
+{
+  "number": 22,
+  "unit": "Unit 5 Read and Think 1–2",
+  "pages": "43–44",
+  "title": "that で気持ちと理由をつなぐ",
+  "goal": "気持ちを伝えてから、その理由を説明しよう。",
+  "hook": "友達から手紙が届きました。何がうれしいのか伝えられますか？",
+  "pattern": "主語 ＋ be動詞 ＋ 形容詞 ＋ that ＋ 文",
+  "recall": "気持ちの理由を表す部分には、どんな語順が続く？",
+  "recallAnswer": "that ＋ 主語 ＋ 動詞 …",
+  "examples": [
+    {
+      "en": "I am glad that you wrote to me.",
+      "focus": "glad that",
+      "ja": "あなたが手紙をくれてうれしいです。",
+      "why": "今の気持ちは am、過去の出来事は wrote で示します。",
+      "read": "今の気持ちはアム、過去の出来事はロウトで示します。"
+    },
+    {
+      "en": "We were surprised that he knew the song.",
+      "focus": "were surprised that",
+      "ja": "私たちは彼がその歌を知っていたことに驚きました。",
+      "why": "過去に驚いたのは私たちなので、were を使います。",
+      "read": "過去に驚いたのは私たちなので、ワーを使います。"
+    },
+    {
+      "en": "Are you sure that the shop is open?",
+      "focus": "Are you sure that",
+      "ja": "本当に店が開いていると確信していますか？",
+      "why": "確信があるかを聞きます。that 以下の語順は変えません。",
+      "read": "確信があるかを聞きます。ザット以下の語順は変えません。"
+    }
+  ],
+  "pitfall": "「驚いた」は surprised を使います。",
+  "pitfallRead": "驚いた、はサプライズドを使います。",
+  "quiz": [
+    {
+      "prompt": "私は犬が無事でうれしいです。",
+      "cue": "I am ( glad / sad ) that my dog is safe.",
+      "answer": "I am glad that my dog is safe.",
+      "focus": "glad that",
+      "why": "うれしい気持ちは glad で表し、犬の無事を続けます。",
+      "read": "うれしい気持ちはグラッドで表し、犬の無事を続けます。"
+    },
+    {
+      "prompt": "彼女は私たちが引っ越すことを悲しんでいます。",
+      "cue": "we / sad / is / moving / that / She / are / .",
+      "answer": "She is sad that we are moving.",
+      "focus": "sad that",
+      "why": "悲しんでいるのは彼女、引っ越すのは私たちです。",
+      "read": "悲しんでいるのは彼女、引っ越すのは私たちです。"
+    },
+    {
+      "prompt": "私はきっと明日は晴れると思います。",
+      "cue": "",
+      "answer": "I am sure that it will be sunny tomorrow.",
+      "focus": "sure that",
+      "why": "確信は今、晴れるのは明日なので、後半は will を使います。",
+      "read": "確信は今、晴れるのは明日なので、後半はウィルを使います。"
+    }
+  ],
+  "task": "友達がしてくれてうれしかったことを伝えよう。",
+  "model": "I was glad that you called me.",
+  "modelJa": "あなたが電話をくれてうれしかったです。",
+  "map": [
+    "Step 1　気持ちに合う形容詞",
+    "Step 2　主語と時制を確かめる",
+    "Step 3　気持ちと理由をつなぐ"
+  ]
+}

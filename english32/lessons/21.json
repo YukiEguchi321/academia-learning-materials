@@ -1,0 +1,70 @@
+{
+  "number": 21,
+  "unit": "Unit 5 Part 2",
+  "pages": "41–42",
+  "title": "人に方法や場所を教える",
+  "goal": "教える相手と内容の順序をつかもう。",
+  "hook": "初めての料理教室です。先生にどう助けを求めますか？",
+  "pattern": "動詞 ＋ 人 ＋ 疑問詞 ＋ to ＋ 動詞の原形",
+  "recall": "教える相手と教える内容、先に言うのはどちら？",
+  "recallAnswer": "相手を先に、内容をあとに置く",
+  "examples": [
+    {
+      "en": "Please show me how to cut this onion.",
+      "focus": "show me how to cut",
+      "ja": "この玉ねぎの切り方を私に見せてください。",
+      "why": "実演を頼む show の直後に、相手を表す me を置きます。",
+      "read": "実演を頼むショウの直後に、相手を表すミーを置きます。"
+    },
+    {
+      "en": "She told us when to add salt.",
+      "focus": "told us when to add",
+      "ja": "彼女は塩を入れるタイミングを私たちに教えました。",
+      "why": "言葉で伝えたので told。いつかを表すのは when です。",
+      "read": "言葉で伝えたのでトールド。いつかを表すのはウェンです。"
+    },
+    {
+      "en": "Dad taught me how to bake cookies.",
+      "focus": "taught me how to bake",
+      "ja": "父は私にクッキーの焼き方を教えました。",
+      "why": "過去の話なので teach を taught にします。",
+      "read": "過去の話なので、ティーチをトートにします。"
+    }
+  ],
+  "pitfall": "「私たちに」は主語の we から目的格の us に変えます。",
+  "pitfallRead": "私たちに、は主語のウィーから、目的格のアスに変えます。",
+  "quiz": [
+    {
+      "prompt": "彼女は私たちに魚の焼き方を見せました。",
+      "cue": "She showed ( us / we ) how to grill fish.",
+      "answer": "She showed us how to grill fish.",
+      "focus": "showed us",
+      "why": "見せてもらう側なので、動詞のあとに us を置きます。",
+      "read": "見せてもらう側なので、動詞のあとにアスを置きます。"
+    },
+    {
+      "prompt": "お皿をどこに置けばよいか私に教えてください。",
+      "cue": "where / the plates / tell / me / Please / put / to / .",
+      "answer": "Please tell me where to put the plates.",
+      "focus": "tell me where to put",
+      "why": "tell me の次に、場所を示す where を置きます。",
+      "read": "テルミーの次に、場所を示すウェアを置きます。"
+    },
+    {
+      "prompt": "彼は私に何を注文すればよいか教えてくれました。",
+      "cue": "",
+      "answer": "He told me what to order.",
+      "focus": "told me what to order",
+      "why": "注文の中身を表す what to order は相手のあとです。",
+      "read": "注文の中身を表すワットトゥーオーダーは、相手のあとです。"
+    }
+  ],
+  "task": "料理の手順を一つ選び、やり方を見せてと頼もう。",
+  "model": "Please show me how to make rice balls.",
+  "modelJa": "おにぎりの作り方を私に見せてください。",
+  "map": [
+    "Step 1　動詞のあとに相手を置く",
+    "Step 2　内容に合う疑問詞を選ぶ",
+    "Step 3　相手と内容を順に並べる"
+  ]
+}

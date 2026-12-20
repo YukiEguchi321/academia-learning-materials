@@ -1,0 +1,70 @@
+{
+  "number": 2,
+  "unit": "Unit 1 Part 2",
+  "pages": "3–4",
+  "title": "will でこれからの話をする",
+  "goal": "自分がすることや未来の予想を伝えよう。",
+  "hook": "教室の大掃除です。自分から何を引き受けますか？",
+  "pattern": "主語 ＋ will ＋ 動詞の原形",
+  "recall": "これからのことを表す助動詞のあとに置く動詞の形は？",
+  "recallAnswer": "動詞の原形",
+  "examples": [
+    {
+      "en": "I will clean the windows.",
+      "focus": "will clean",
+      "ja": "私が窓を掃除します。",
+      "why": "仕事を引き受けるとき、I will は I'll とも言えます。",
+      "read": "仕事を引き受けるとき、アイウィルはアイルとも言えます。"
+    },
+    {
+      "en": "It will not rain tomorrow.",
+      "focus": "will not rain",
+      "ja": "明日は雨が降らないでしょう。",
+      "why": "予想を否定するときは will の直後に not を置きます。",
+      "read": "予想を否定するときはウィルの直後にノットを置きます。"
+    },
+    {
+      "en": "Will you be here tomorrow?",
+      "focus": "Will you be",
+      "ja": "あなたは明日ここにいますか？",
+      "why": "Will で聞かれたら、答えの例は Yes, I will.",
+      "read": "ウィルで聞かれたら、答えの例は、イエス、アイウィル。"
+    }
+  ],
+  "pitfall": "主語が１人でも、will のあとは動詞に s をつけません。",
+  "pitfallRead": "主語がひとりでも、ウィルのあとは動詞にエスをつけません。",
+  "quiz": [
+    {
+      "prompt": "彼女はその試合に勝つでしょう。",
+      "cue": "She will ( win / wins ) the game.",
+      "answer": "She will win the game.",
+      "focus": "will win",
+      "why": "未来の予想です。will のあとには原形の win を置きます。",
+      "read": "未来の予想です。ウィルのあとには原形のウィンを置きます。"
+    },
+    {
+      "prompt": "彼らは明日忙しいでしょうか？",
+      "cue": "busy / they / tomorrow / be / will / ?",
+      "answer": "Will they be busy tomorrow?",
+      "focus": "Will they be",
+      "why": "will を先頭に置き、主語の次に原形の be を続けます。",
+      "read": "ウィルを先頭に置き、主語の次に原形のビーを続けます。"
+    },
+    {
+      "prompt": "私はあなたの誕生日を忘れません。",
+      "cue": "",
+      "answer": "I will not forget your birthday.",
+      "focus": "will not forget",
+      "why": "しないと約束するので、will not のあとに原形を続けます。",
+      "read": "しないと約束するので、ウィルノットのあとに原形を続けます。"
+    }
+  ],
+  "task": "掃除で自分が引き受ける仕事を一つ伝えよう。",
+  "model": "I'll clean the blackboard.",
+  "modelJa": "私が黒板をきれいにします。",
+  "map": [
+    "Step 1　助動詞と原形の組を選ぶ",
+    "Step 2　短縮形・否定文・応答を書く",
+    "Step 3　主語と助動詞の順を確かめる"
+  ]
+}

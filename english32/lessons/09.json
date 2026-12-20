@@ -1,0 +1,70 @@
+{
+  "number": 9,
+  "unit": "Unit 2 Read and Think 2",
+  "pages": "17–18",
+  "title": "that で考えを伝える",
+  "goal": "思うことや願いを文で伝えよう。",
+  "hook": "文化祭のお店を相談中です。何が人気になるかな？",
+  "pattern": "主語 ＋ 動詞 ＋ that ＋ 主語 ＋ 動詞 …",
+  "recall": "思う内容を表す文は、どんな語順で始める？",
+  "recallAnswer": "主語 ＋ 動詞",
+  "examples": [
+    {
+      "en": "I think that this game is fun.",
+      "focus": "that this game is fun",
+      "ja": "私はこのゲームが楽しいと思います。",
+      "why": "think のあとに、that で考えをつなぎます。",
+      "read": "シンクのあとに、ザットで考えをつなぎます。"
+    },
+    {
+      "en": "She knows that we need help.",
+      "focus": "knows that",
+      "ja": "彼女は私たちに手助けが必要だと知っています。",
+      "why": "知っている人は彼女なので、knows とします。",
+      "read": "知っている人は彼女なので、ノウズとします。"
+    },
+    {
+      "en": "I hope many people will come.",
+      "focus": "many people will come",
+      "ja": "たくさんの人が来てくれるといいな。",
+      "why": "願いを表す hope のあとも that を省けます。",
+      "read": "願いを表すホープのあとも、ザットを省けます。"
+    }
+  ],
+  "pitfall": "that を省いても、後ろの文の主語は残しましょう。",
+  "pitfallRead": "ザットを省いても、後ろの文の主語は残しましょう。",
+  "quiz": [
+    {
+      "prompt": "私は彼女が泳げると知っています。",
+      "cue": "I ( know / hope ) that she can swim.",
+      "answer": "I know that she can swim.",
+      "focus": "know that",
+      "why": "事実として知っているので、know を選びます。",
+      "read": "事実として知っているので、ノウを選びます。"
+    },
+    {
+      "prompt": "彼が忙しいと思いますか？",
+      "cue": "busy / you / is / Do / think / he / ?",
+      "answer": "Do you think he is busy?",
+      "focus": "he is busy",
+      "why": "質問の形にするのは、前の部分だけです。",
+      "read": "質問の形にするのは、前の部分だけです。"
+    },
+    {
+      "prompt": "私はこの箱が重いとは思いません。",
+      "cue": "",
+      "answer": "I don't think this box is heavy.",
+      "focus": "don't think",
+      "why": "思わないことは、think の前で否定します。",
+      "read": "思わないことは、シンクの前で否定します。"
+    }
+  ],
+  "task": "文化祭で何が人気になると思うか伝えよう。",
+  "model": "I think that our cafe will be popular.",
+  "modelJa": "私は私たちのカフェが人気になると思います。",
+  "map": [
+    "Step 1　考えと願いを区別する",
+    "Step 2　主語と動詞の形を合わせる",
+    "Step 3　質問や否定の文を作る"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "number": 23,
+  "unit": "Unit 6 Part 1",
+  "pages": "45–46",
+  "title": "比較級と最上級の語尾",
+  "goal": "二つを比べる言い方と、一番を表す言い方を使おう。",
+  "hook": "二本の鉛筆で長いほう。三本で一番長いもの。違いは何かな？",
+  "pattern": "比較級 ＋ than … ／ the ＋ 最上級",
+  "recall": "二つを比べるとき、比べる相手の直前に置く語は？",
+  "recallAnswer": "than",
+  "examples": [
+    {
+      "en": "This pencil is longer than that one.",
+      "focus": "longer than",
+      "ja": "この鉛筆はあの鉛筆より長いです。",
+      "why": "long に er をつけ、than のあとに相手を置きます。",
+      "read": "ロングにイーアールをつけ、ザンのあとに相手を置きます。"
+    },
+    {
+      "en": "This pencil is the longest of the three.",
+      "focus": "the longest",
+      "ja": "この鉛筆は三本の中で一番長いです。",
+      "why": "最上級は the longest。三本の前は of です。",
+      "read": "最上級はザロンゲスト。三本の前はオブです。"
+    },
+    {
+      "en": "That box is the heaviest in this room.",
+      "focus": "the heaviest",
+      "ja": "あの箱はこの部屋で一番重いです。",
+      "why": "heavy の y を i に変え、est をつけます。",
+      "read": "ヘビーのワイをアイに変え、イーエスティーをつけます。"
+    }
+  ],
+  "pitfall": "big は g を重ねて bigger、biggest です。",
+  "pitfallRead": "ビッグはジーを重ねて、ビガー、ビゲストです。",
+  "quiz": [
+    {
+      "prompt": "この箱はあの箱より大きいです。",
+      "cue": "This box is ( bigger / biggest ) than that one.",
+      "answer": "This box is bigger than that one.",
+      "focus": "bigger than",
+      "why": "than があるので比較級です。g は二つ書きます。",
+      "read": "ザンがあるので比較級です。ジーは二つ書きます。"
+    },
+    {
+      "prompt": "あれは町で一番古い木です。",
+      "cue": "tree / the / in town / That is / oldest / .",
+      "answer": "That is the oldest tree in town.",
+      "focus": "the oldest tree",
+      "why": "最上級を木の前に置き、町という範囲を in で示します。",
+      "read": "最上級を木の前に置き、町という範囲をインで示します。"
+    },
+    {
+      "prompt": "この問題はあの問題より簡単ですか？",
+      "cue": "",
+      "answer": "Is this question easier than that one?",
+      "focus": "easier than",
+      "why": "easy は y を i に変えて er をつけます。",
+      "read": "イージーはワイをアイに変えて、イーアールをつけます。"
+    }
+  ],
+  "task": "手元にある二つの物の重さを比べて言ってみよう。",
+  "model": "My book is heavier than my phone.",
+  "modelJa": "私の本は私のスマホより重いです。",
+  "map": [
+    "Step 1　語尾の変化を書き分ける",
+    "Step 2　比較の相手と範囲を示す",
+    "Step 3　比較の文を組み立てる"
+  ]
+}

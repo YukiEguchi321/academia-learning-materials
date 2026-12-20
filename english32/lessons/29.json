@@ -1,0 +1,70 @@
+{
+  "number": 29,
+  "unit": "Unit 7 Read and Think 1",
+  "pages": "57–58",
+  "title": "by で動作をした人を示す",
+  "goal": "作品を主語にして、作った人を紹介しよう。",
+  "hook": "文化祭の絵を紹介するとき、作者をどう伝えますか？",
+  "pattern": "主語 ＋ be動詞 ＋ 過去分詞 ＋ by ＋ 人",
+  "recall": "受け身の文で、動作をした人の前に置く語は？",
+  "recallAnswer": "by",
+  "examples": [
+    {
+      "en": "This picture was painted by my sister.",
+      "focus": "by my sister",
+      "ja": "この絵は私の姉が描きました。",
+      "why": "絵を主役にして、描いた人を by のあとに置きます。",
+      "read": "絵を主役にして、かいた人をバイのあとに置きます。"
+    },
+    {
+      "en": "These photos were taken by her.",
+      "focus": "were taken by her",
+      "ja": "これらの写真は彼女が撮りました。",
+      "why": "写真は複数なので、過去の were に taken を続けます。",
+      "read": "写真は複数なので、過去のワーにテイクンを続けます。"
+    },
+    {
+      "en": "Is this wall used by the art club?",
+      "focus": "used by the art club",
+      "ja": "この壁を美術部が使っていますか？",
+      "why": "質問でも、使っている部活は by のあとに残します。",
+      "read": "質問でも、使っている部活はバイのあとに残します。"
+    }
+  ],
+  "pitfall": "by のあとでは、彼女を she から her に変えます。",
+  "pitfallRead": "バイのあとでは、彼女をシーからハーに変えます。",
+  "quiz": [
+    {
+      "prompt": "この歌は彼によって書かれました。",
+      "cue": "This song was written by ( he / him ).",
+      "answer": "This song was written by him.",
+      "focus": "by him",
+      "why": "前置詞の by のあとには、目的格の him を使います。",
+      "read": "前置詞のバイのあとには、目的格のヒムを使います。"
+    },
+    {
+      "prompt": "これらの人形は私たちが作りました。",
+      "cue": "by / were / These dolls / us / made / .",
+      "answer": "These dolls were made by us.",
+      "focus": "were made by us",
+      "why": "人形は複数で、作った私たちは by us と表します。",
+      "read": "人形は複数で、作った私たちはバイ アスと表します。"
+    },
+    {
+      "prompt": "この絵はあなたのお父さんが描いたのですか？",
+      "cue": "",
+      "answer": "Was this picture painted by your father?",
+      "focus": "by your father",
+      "why": "過去の質問なので、絵の前に Was を出します。",
+      "read": "過去の質問なので、絵の前にワズを出します。"
+    }
+  ],
+  "task": "身近な作品を一つ選び、作った人を紹介しよう。",
+  "model": "This poster was made by my friend.",
+  "modelJa": "このポスターは私の友達が作りました。",
+  "map": [
+    "Step 1　過去分詞と by を補う",
+    "Step 2　誰がしたのかたずねる",
+    "Step 3　受け身に動作主を加える"
+  ]
+}

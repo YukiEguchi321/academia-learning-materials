@@ -1,0 +1,70 @@
+{
+  "number": 3,
+  "unit": "Unit 1 Read and Think 1",
+  "pages": "5–6",
+  "title": "だれに何を渡す？",
+  "goal": "動詞のあとに、相手と物を順に並べよう。",
+  "hook": "友達に地図を見せます。英語ではどちらを先に言うでしょう？",
+  "pattern": "show など ＋ 人 ＋ もの",
+  "recall": "動詞のすぐあとに置くのは、相手と物のどちらですか？",
+  "recallAnswer": "相手を先に、物をあとに置く",
+  "examples": [
+    {
+      "en": "I will show you the map.",
+      "focus": "you the map",
+      "ja": "あなたにその地図を見せます。",
+      "why": "まず見せる相手、次に見せる物を続けます。",
+      "read": "まず見せる相手、次に見せる物を続けます。"
+    },
+    {
+      "en": "My coach gave us new shirts.",
+      "focus": "gave us new shirts",
+      "ja": "コーチは私たちに新しいシャツをくれました。",
+      "why": "受け取るのは私たち。we を目的格の us にします。",
+      "read": "受け取るのは私たち。ウィーを目的格のアスにします。"
+    },
+    {
+      "en": "My dad makes me lunch.",
+      "focus": "makes me lunch",
+      "ja": "父は私に昼食を作ってくれます。",
+      "why": "作ってもらう人を先に置き、作る物をあとに置きます。",
+      "read": "作ってもらう人を先に置き、作る物をあとに置きます。"
+    }
+  ],
+  "pitfall": "「彼に」は him、「彼らに」は them と、目的格を使う。",
+  "pitfallRead": "彼に、はヒム、彼らに、はゼムと、目的格を使います。",
+  "quiz": [
+    {
+      "prompt": "その歌を彼女に教えてください。",
+      "cue": "Please teach ( she / her ) the song.",
+      "answer": "Please teach her the song.",
+      "focus": "teach her the song",
+      "why": "教える相手の「彼女に」は目的格の her です。",
+      "read": "教える相手の、彼女に、は目的格のハーです。"
+    },
+    {
+      "prompt": "私たちは彼にペンを買いました。",
+      "cue": "a pen / bought / we / him / .",
+      "answer": "We bought him a pen.",
+      "focus": "bought him a pen",
+      "why": "買った相手は彼。ペンの前に him を置きます。",
+      "read": "買った相手は彼。ペンの前にヒムを置きます。"
+    },
+    {
+      "prompt": "私にあなたの名前を教えてください。",
+      "cue": "",
+      "answer": "Please tell me your name.",
+      "focus": "tell me your name",
+      "why": "情報を伝える tell のあとも、相手、内容の順です。",
+      "read": "情報を伝える、テルのあとも、相手、内容の順です。"
+    }
+  ],
+  "task": "友達に自分の好きな物を見せると伝えよう。",
+  "model": "I will show you my favorite toy.",
+  "modelJa": "あなたに私のお気に入りのおもちゃを見せます。",
+  "map": [
+    "Step 1　代名詞を目的格にする",
+    "Step 2　動詞の形と相手を確かめる",
+    "Step 3　人とものを順に並べる"
+  ]
+}

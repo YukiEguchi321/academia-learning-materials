@@ -1,7 +1,13 @@
 {
   "id": "EN32-03",
   "number": 3,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 1 Read and Think 1",
+  "title": "だれに何を渡す？",
+  "pages": "5–6",
+  "lesson": "lessons/03.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

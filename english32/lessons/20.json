@@ -1,0 +1,70 @@
+{
+  "number": 20,
+  "unit": "Unit 5 Part 1",
+  "pages": "39–40",
+  "title": "疑問詞と to で方法や場所を表す",
+  "goal": "方法や場所を、文の中に組み込もう。",
+  "hook": "キャンプで、テントの張り方を知っていると言えますか？",
+  "pattern": "疑問詞 ＋ to ＋ 動詞の原形",
+  "recall": "何を選ぶかと、いつ選ぶかで、変える部分は？",
+  "recallAnswer": "疑問詞を what から when に変える",
+  "examples": [
+    {
+      "en": "I know how to put up a tent.",
+      "focus": "how to put up a tent",
+      "ja": "私はテントの張り方を知っています。",
+      "why": "方法を表す how to のあとに、動作を続けます。",
+      "read": "方法を表すハウトゥーのあとに、動作を続けます。"
+    },
+    {
+      "en": "I don't know where to put it.",
+      "focus": "where to put it",
+      "ja": "私はそれをどこに置けばいいかわかりません。",
+      "why": "迷うのは置き場所なので where です。",
+      "read": "迷うのは置き場所なのでウェアです。"
+    },
+    {
+      "en": "Do you know when to leave?",
+      "focus": "when to leave",
+      "ja": "いつ出発すべきか知っていますか？",
+      "why": "疑問文でも when to leave の語順は同じです。",
+      "read": "疑問文でも、ウェントゥーリーブの語順は同じです。"
+    }
+  ],
+  "pitfall": "「何を選ぶか」は what to choose。後ろは原形です。",
+  "pitfallRead": "何を選ぶか、はワットトゥーチューズ。後ろは原形です。",
+  "quiz": [
+    {
+      "prompt": "私たちは何を料理するか決めました。",
+      "cue": "We decided ( what / where ) to cook.",
+      "answer": "We decided what to cook.",
+      "focus": "what to cook",
+      "why": "決めたのは料理の中身なので what です。",
+      "read": "決めたのは料理の中身なので、ワットです。"
+    },
+    {
+      "prompt": "彼女はパンの焼き方を学びました。",
+      "cue": "bread / how / She / bake / learned / to / .",
+      "answer": "She learned how to bake bread.",
+      "focus": "how to bake bread",
+      "why": "方法を how to で始め、原形の bake を続けます。",
+      "read": "方法をハウトゥーで始め、原形のベイクを続けます。"
+    },
+    {
+      "prompt": "どこで泳げばよいか知っていますか？",
+      "cue": "",
+      "answer": "Do you know where to swim?",
+      "focus": "where to swim",
+      "why": "場所を示す where to swim が知りたい内容です。",
+      "read": "場所を示すウェアトゥースイムが、知りたい内容です。"
+    }
+  ],
+  "task": "キャンプでやり方を知っていることを一つ伝えよう。",
+  "model": "I know how to make a fire.",
+  "modelJa": "私は火のおこし方を知っています。",
+  "map": [
+    "Step 1　疑問詞を選ぶ",
+    "Step 2　方法や時を文に入れる",
+    "Step 3　疑問詞以下を並べる"
+  ]
+}

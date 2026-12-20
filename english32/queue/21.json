@@ -1,7 +1,13 @@
 {
   "id": "EN32-21",
   "number": 21,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 5 Part 2",
+  "title": "人に方法や場所を教える",
+  "pages": "41–42",
+  "lesson": "lessons/21.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

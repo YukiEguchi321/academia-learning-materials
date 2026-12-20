@@ -1,0 +1,70 @@
+{
+  "number": 30,
+  "unit": "Unit 7 Read and Think 2",
+  "pages": "59–60",
+  "title": "助動詞と受け身を組み合わせる",
+  "goal": "できることや決まりを、ものを主語にして伝えよう。",
+  "hook": "文化祭の準備で、机は動かしてもいいのでしょうか？",
+  "pattern": "主語 ＋ 助動詞 ＋ be ＋ 過去分詞",
+  "recall": "助動詞のすぐあとで、受け身を作る二つの部分は？",
+  "recallAnswer": "be ＋ 過去分詞",
+  "examples": [
+    {
+      "en": "The desks can be moved.",
+      "focus": "can be moved",
+      "ja": "机は動かすことができます。",
+      "why": "可能を表す can に、受け身の be moved を続けます。",
+      "read": "可能を表すキャンに、受け身のビー ムーブドを続けます。"
+    },
+    {
+      "en": "The stage will be built tomorrow.",
+      "focus": "will be built",
+      "ja": "明日、ステージが作られる予定です。",
+      "why": "未来を表す will のあとにも be が必要です。",
+      "read": "未来を表すウィルのあとにもビーが必要です。"
+    },
+    {
+      "en": "The hall must be cleaned by six.",
+      "focus": "must be cleaned",
+      "ja": "六時までにホールを掃除しなければなりません。",
+      "why": "必ずすることは must で示し、期限は by で表します。",
+      "read": "必ずすることはマストで示し、期限はバイで表します。"
+    }
+  ],
+  "pitfall": "主語が単数でも、助動詞のあとでは is を使いません。",
+  "pitfallRead": "主語が単数でも、助動詞のあとではイズを使いません。",
+  "quiz": [
+    {
+      "prompt": "このドアには鍵をかけるべきです。",
+      "cue": "This door should ( is / be ) locked.",
+      "answer": "This door should be locked.",
+      "focus": "should be locked",
+      "why": "should のあとは動詞の原形なので、be を選びます。",
+      "read": "シュッドのあとは動詞の原形なので、ビーを選びます。"
+    },
+    {
+      "prompt": "ポスターは明日印刷される予定です。",
+      "cue": "printed / will / The posters / tomorrow / be / .",
+      "answer": "The posters will be printed tomorrow.",
+      "focus": "will be printed",
+      "why": "印刷される側が主語です。will と過去分詞の間に be。",
+      "read": "印刷される側が主語です。ウィルと過去分詞の間にビー。"
+    },
+    {
+      "prompt": "この箱は再び使うことができます。",
+      "cue": "",
+      "answer": "This box can be used again.",
+      "focus": "can be used",
+      "why": "箱は使われる側です。can のあとを受け身にします。",
+      "read": "箱は使われる側です。キャンのあとを受け身にします。"
+    }
+  ],
+  "task": "学校の行事で、片付けの決まりを一つ伝えよう。",
+  "model": "All chairs must be returned.",
+  "modelJa": "すべての椅子を元に戻さなければなりません。",
+  "map": [
+    "Step 1　意味に合う助動詞を選ぶ",
+    "Step 2　助動詞のあとに受け身を作る",
+    "Step 3　助動詞と受け身の語順を整える"
+  ]
+}

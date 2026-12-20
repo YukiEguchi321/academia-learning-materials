@@ -1,0 +1,70 @@
+{
+  "number": 7,
+  "unit": "Unit 2 Part 2",
+  "pages": "13–14",
+  "title": "if で条件を伝える",
+  "goal": "もしそうなったらどうするかを伝えよう。",
+  "hook": "遠足の日に雨が降ったら、どうしましょうか？",
+  "pattern": "If ＋ 主語 ＋ 動詞 …, 主語＋will＋原形 …",
+  "recall": "明日の条件を表す部分では、動詞を何形にしますか？",
+  "recallAnswer": "未来の条件でも現在形",
+  "examples": [
+    {
+      "en": "If it rains, we will stay inside.",
+      "focus": "If it rains",
+      "ja": "もし雨が降ったら、私たちは屋内にいます。",
+      "why": "雨が降るかはまだ未定。「もし」の条件を if で示します。",
+      "read": "雨が降るかはまだ未定。もし、の条件を、イフで示します。"
+    },
+    {
+      "en": "Take a coat if you feel cold.",
+      "focus": "if you feel cold",
+      "ja": "寒いと感じたら、コートを持っていきなさい。",
+      "why": "助言を先に言って、あとから条件をつけても伝わります。",
+      "read": "助言を先に言って、あとから条件をつけても伝わります。"
+    },
+    {
+      "en": "If you like art, let's draw together.",
+      "focus": "let's draw together",
+      "ja": "もし美術が好きなら、一緒に絵を描きましょう。",
+      "why": "条件を先に言うときはコンマで区切り、誘いの言葉を続けます。",
+      "read": "条件を先に言うときはコンマで区切り、誘いの言葉を続けます。"
+    }
+  ],
+  "pitfall": "未来の条件では if の中で will を使わず現在形にします。",
+  "pitfallRead": "未来の条件では、イフの中でウィルを使わず現在形にします。",
+  "quiz": [
+    {
+      "prompt": "明日雪が降ったら、私たちは雪だるまを作ります。",
+      "cue": "If it ( snows / will snow ) tomorrow, we will make a snowman.",
+      "answer": "If it snows tomorrow, we will make a snowman.",
+      "focus": "If it snows tomorrow",
+      "why": "明日の条件でも現在形です。it に合わせて snows です。",
+      "read": "明日の条件でも現在形です。イットに合わせてスノウズです。"
+    },
+    {
+      "prompt": "もし道に迷ったら、私に電話してください。",
+      "cue": "you / please call me / if / get lost / , / .",
+      "answer": "If you get lost, please call me.",
+      "focus": "If you get lost",
+      "why": "コンマがあるので、道に迷うという条件を先にまとめます。",
+      "read": "コンマがあるので、道に迷うという条件を先にまとめます。"
+    },
+    {
+      "prompt": "もし彼が来たら、私たちは試合を始めます。",
+      "cue": "",
+      "answer": "If he comes, we will start the game.",
+      "focus": "he comes",
+      "why": "彼が来るのが条件。試合を始める側に will を置きます。",
+      "read": "彼が来るのが条件。試合を始める側にウィルを置きます。"
+    }
+  ],
+  "task": "天気が悪かったら何をするか、友達を誘おう。",
+  "model": "If it rains, let's play cards.",
+  "modelJa": "もし雨が降ったら、トランプをしましょう。",
+  "map": [
+    "Step 1　条件を表す部分を探す",
+    "Step 2　誘い・許可・依頼を続ける",
+    "Step 3　条件を前後に置いて書く"
+  ]
+}

@@ -1,7 +1,13 @@
 {
   "id": "EN32-04",
   "number": 4,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 1 Read and Think 2",
+  "title": "call で呼び名を伝える",
+  "pages": "7–8",
+  "lesson": "lessons/04.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

@@ -1,0 +1,70 @@
+{
+  "number": 5,
+  "unit": "Grammar 1",
+  "pages": "9–10",
+  "title": "５つの文構造を見分ける",
+  "goal": "動詞のあとの語の働きから、文の型を見分けよう。",
+  "hook": "弟がケーキを作る文と、弟が料理人だという文の違いは？",
+  "pattern": "SV・SVC・SVO・SVOO・SVOC",
+  "recall": "人とその呼び名は、別々のものですか？",
+  "recallAnswer": "同じ人。呼び名は補語になる",
+  "examples": [
+    {
+      "en": "My brother runs every day.",
+      "focus": "My brother runs",
+      "ja": "弟は毎日走ります。",
+      "why": "毎日は時の説明。骨組みは主語と動詞の SV です。",
+      "read": "毎日は時の説明。骨組みは主語と動詞の、エスブイです。"
+    },
+    {
+      "en": "My brother is a cook.",
+      "focus": "is a cook",
+      "ja": "弟は料理人です。",
+      "why": "料理人は主語の弟を説明する補語。型は SVC です。",
+      "read": "料理人は主語の弟を説明する補語。型は、エスブイシーです。"
+    },
+    {
+      "en": "My brother makes cakes.",
+      "focus": "makes cakes",
+      "ja": "弟はケーキを作ります。",
+      "why": "作る対象が目的語。主語、動詞、目的語の SVO です。",
+      "read": "作る対象が目的語。主語、動詞、目的語の、エスブイオーです。"
+    }
+  ],
+  "pitfall": "受け手と物なら SVOO、対象と呼び名なら SVOC です。",
+  "pitfallRead": "受け手とものならエスブイオーオー、対象と呼び名ならエスブイオーシーです。",
+  "quiz": [
+    {
+      "prompt": "弟は私にケーキを作ってくれました。",
+      "cue": "My brother made ( me a cake / a cake me ).",
+      "answer": "My brother made me a cake.",
+      "focus": "me a cake",
+      "why": "私とケーキは別。人と物の二つの目的語で SVOO です。",
+      "read": "私とケーキは別。人と物のふたつの目的語で、エスブイオーオーです。"
+    },
+    {
+      "prompt": "私たちは彼をシェフと呼びます。",
+      "cue": "him / Chef / we / call / .",
+      "answer": "We call him Chef.",
+      "focus": "him Chef",
+      "why": "彼とシェフは同じ人。呼び名が補語になる SVOC です。",
+      "read": "彼とシェフは同じ人。呼び名が補語になる、エスブイオーシーです。"
+    },
+    {
+      "prompt": "そのケーキはおいしそうです。",
+      "cue": "",
+      "answer": "The cake looks delicious.",
+      "focus": "looks delicious",
+      "why": "おいしそうなのはケーキ。主語を説明する SVC です。",
+      "read": "おいしそうなのはケーキ。主語を説明する、エスブイシーです。"
+    }
+  ],
+  "task": "家族や友達がだれかに何かを渡した場面を伝えよう。",
+  "model": "My friend gave me a cookie.",
+  "modelJa": "友達は私にクッキーをくれました。",
+  "map": [
+    "問１　動詞のあとに何が続くかを見る",
+    "問２　動詞に合う語順を選ぶ",
+    "問３　並べかえて文の型を判定する"
+  ]
+}

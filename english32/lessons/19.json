@@ -1,0 +1,70 @@
+{
+  "number": 19,
+  "unit": "Grammar 4",
+  "pages": "37–38",
+  "title": "場面に合わせて助動詞を選ぶ",
+  "goal": "誰が何をするのかを考えて助動詞を使い分けよう。",
+  "hook": "座っていいか聞くとき、椅子を運んでもらうとき、どう言う？",
+  "pattern": "助動詞 ＋ 主語 ＋ 動詞の原形 …？",
+  "recall": "許可を求めるとき、行動するのは誰？",
+  "recallAnswer": "自分がするなら May I …?",
+  "examples": [
+    {
+      "en": "May I sit here?",
+      "focus": "May I",
+      "ja": "ここに座ってもいいですか？",
+      "why": "座るのは私です。May I で丁寧に許可を求めます。",
+      "read": "座るのは私です。メイアイで丁寧に許可を求めます。"
+    },
+    {
+      "en": "Can you carry this chair?",
+      "focus": "Can you",
+      "ja": "この椅子を運んでくれますか？",
+      "why": "運ぶのは相手なので、Can you で頼みます。",
+      "read": "運ぶのは相手なので、キャンユーで頼みます。"
+    },
+    {
+      "en": "I will carry it.",
+      "focus": "will carry",
+      "ja": "私が運びます。",
+      "why": "頼みを今引き受けたので、意思を表す will を選びます。",
+      "read": "頼みを今引き受けたので、意思を表すウィルを選びます。"
+    }
+  ],
+  "pitfall": "may には「かもしれない」という推量の意味もあります。",
+  "pitfallRead": "メイには、かもしれない、という推量の意味もあります。",
+  "quiz": [
+    {
+      "prompt": "今夜は雪が降るかもしれません。",
+      "cue": "It ( may / must not ) snow tonight.",
+      "answer": "It may snow tonight.",
+      "focus": "may snow",
+      "why": "雪が降る可能性を述べるので、推量の may です。",
+      "read": "雪が降る可能性を述べるので、推量のメイです。"
+    },
+    {
+      "prompt": "私たちは靴を脱がなければなりませんか？",
+      "cue": "we / our shoes / Must / take off / ?",
+      "answer": "Must we take off our shoes?",
+      "focus": "Must we",
+      "why": "義務があるかを聞くので、Must で始めます。",
+      "read": "義務があるかを聞くので、マストで始めます。"
+    },
+    {
+      "prompt": "彼はフランス語を話すことができません。",
+      "cue": "",
+      "answer": "He cannot speak French.",
+      "focus": "cannot speak",
+      "why": "can の否定形は、続けて cannot と書けます。",
+      "read": "キャンの否定形は、続けてキャノットと書けます。"
+    }
+  ],
+  "task": "教室で何かをしてよいか、丁寧に聞いてみよう。",
+  "model": "May I use this tablet?",
+  "modelJa": "このタブレットを使ってもいいですか？",
+  "map": [
+    "文法チェック 1　助動詞の意味",
+    "文法チェック 2　疑問と否定",
+    "文法チェック 3・4　会話と語順"
+  ]
+}

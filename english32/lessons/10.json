@@ -1,0 +1,70 @@
+{
+  "number": 10,
+  "unit": "Real Life English 2 / Grammar 2",
+  "pages": "19–20",
+  "title": "許可と依頼・接続詞",
+  "goal": "許可や依頼を表し、理由や条件を添えよう。",
+  "hook": "バスで席に座りたいとき、誰が座るのかな？",
+  "pattern": "May I …? ／ Could you …?",
+  "recall": "自分がしてよいか聞くとき、主語はどちら？",
+  "recallAnswer": "自分を表す I",
+  "examples": [
+    {
+      "en": "May I sit here?",
+      "focus": "May I",
+      "ja": "ここに座ってもよろしいですか？",
+      "why": "自分が座るので、May I で許可を求めます。",
+      "read": "自分が座るので、メイアイで許可を求めます。"
+    },
+    {
+      "en": "Could you move your bag?",
+      "focus": "Could you",
+      "ja": "かばんを動かしていただけますか？",
+      "why": "相手に頼むときは、Could you で始めます。",
+      "read": "相手に頼むときは、クッジューで始めます。"
+    },
+    {
+      "en": "I sat down because I was tired.",
+      "focus": "because",
+      "ja": "私は疲れていたので座りました。",
+      "why": "座った理由を、because のあとで伝えます。",
+      "read": "座った理由を、ビコーズのあとで伝えます。"
+    }
+  ],
+  "pitfall": "条件は if、時は when、思う内容は that です。",
+  "pitfallRead": "条件はイフ、時はウェン、思う内容はザットです。",
+  "quiz": [
+    {
+      "prompt": "駅に着いたとき、私は電話しました。",
+      "cue": "I called ( when / that ) I got to the station.",
+      "answer": "I called when I got to the station.",
+      "focus": "when",
+      "why": "電話した時を示すので、when を使います。",
+      "read": "電話した時を示すので、ウェンを使います。"
+    },
+    {
+      "prompt": "もし雨が降れば、私はバスに乗ります。",
+      "cue": "it / If / a bus / rains, / take / I / will / .",
+      "answer": "If it rains, I will take a bus.",
+      "focus": "If it rains",
+      "why": "未来の条件でも、if の中は現在形にします。",
+      "read": "未来の条件でも、イフの中は現在形にします。"
+    },
+    {
+      "prompt": "この地図を使ってもよろしいですか？",
+      "cue": "",
+      "answer": "May I use this map?",
+      "focus": "May I use",
+      "why": "自分が使う許可なので、May I に原形を続けます。",
+      "read": "自分が使う許可なので、メイアイに原形を続けます。"
+    }
+  ],
+  "task": "駅で誰かに手助けを丁寧に頼んでみよう。",
+  "model": "Could you help me with this box?",
+  "modelJa": "この箱を運ぶのを手伝っていただけますか？",
+  "map": [
+    "１　許可と依頼を使い分ける",
+    "２・３　接続詞を選ぶ",
+    "４　不要な語を除いて並べる"
+  ]
+}

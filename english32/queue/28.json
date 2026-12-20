@@ -1,7 +1,13 @@
 {
   "id": "EN32-28",
   "number": 28,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 7 Part 2",
+  "title": "受け身でたずねる",
+  "pages": "55–56",
+  "lesson": "lessons/28.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

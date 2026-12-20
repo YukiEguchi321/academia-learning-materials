@@ -1,0 +1,70 @@
+{
+  "number": 17,
+  "unit": "Unit 4 Part 2",
+  "pages": "33–34",
+  "title": "must でルールを伝える",
+  "goal": "義務と禁止と、しなくてよいことを区別しよう。",
+  "hook": "美術館で作品に触ろうとする友達に、どう伝えますか？",
+  "pattern": "主語 ＋ must ＋ 動詞の原形",
+  "recall": "してはいけない、と言うには何を加える？",
+  "recallAnswer": "must の直後に not",
+  "examples": [
+    {
+      "en": "He must wear a helmet.",
+      "focus": "must wear",
+      "ja": "彼はヘルメットをかぶらなければなりません。",
+      "why": "主語が he でも、must のあとは原形の wear です。",
+      "read": "主語がヒーでも、マストのあとは原形のウェアです。"
+    },
+    {
+      "en": "You must not touch the paintings.",
+      "focus": "must not touch",
+      "ja": "絵に触ってはいけません。",
+      "why": "禁止するときは、must と動詞の間に not を置きます。",
+      "read": "禁止するときは、マストと動詞の間に、ノットを置きます。"
+    },
+    {
+      "en": "You don't have to pay.",
+      "focus": "don't have to pay",
+      "ja": "お金を払わなくてもいいです。",
+      "why": "払う必要がないだけで、払うことは禁止されていません。",
+      "read": "払う必要がないだけで、払うことは禁止されていません。"
+    }
+  ],
+  "pitfall": "禁止の must not は mustn't と短くできます。",
+  "pitfallRead": "禁止のマストノットは、マスントと短くできます。",
+  "quiz": [
+    {
+      "prompt": "彼女は静かにしていなければなりません。",
+      "cue": "She must ( is / be ) quiet.",
+      "answer": "She must be quiet.",
+      "focus": "must be",
+      "why": "静かな状態を表すので、原形の be を入れます。",
+      "read": "静かな状態を表すので、原形のビーを入れます。"
+    },
+    {
+      "prompt": "あなたは魚にえさをやってはいけません。",
+      "cue": "feed / must / the fish / You / not / .",
+      "answer": "You must not feed the fish.",
+      "focus": "must not feed",
+      "why": "禁止なので「えさをやる」の前に must not を置きます。",
+      "read": "禁止なので、えさをやる、の前にマストノットを置きます。"
+    },
+    {
+      "prompt": "私はこの用紙に署名しなければなりませんか？",
+      "cue": "",
+      "answer": "Must I sign this form?",
+      "focus": "Must I",
+      "why": "義務があるかをたずねるときは、Must を主語の前に出します。",
+      "read": "義務があるかをたずねるときは、マストを主語の前に出します。"
+    }
+  ],
+  "task": "美術館で守るべきルールを一つ伝えよう。",
+  "model": "We must not eat here.",
+  "modelJa": "私たちはここで食べてはいけません。",
+  "map": [
+    "Step 1　義務と禁止、不要を区別",
+    "Step 2　原形と疑問文を確認",
+    "Step 3　禁止を表す語を並べる"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "number": 13,
+  "unit": "Unit 3 Read and Think 1",
+  "pages": "25–26",
+  "title": "名詞を説明する to",
+  "goal": "ものを表す名詞に、あとから説明を加えよう。",
+  "hook": "旅の前日です。準備するものがまだあります。",
+  "pattern": "名詞 ＋ to ＋ 動詞の原形",
+  "recall": "かばんに詰める服。英語では、先に何を言う？",
+  "recallAnswer": "名詞の clothes（服）",
+  "examples": [
+    {
+      "en": "I have some clothes to pack.",
+      "focus": "clothes to pack",
+      "ja": "私には荷物に詰める服が何着かあります。",
+      "why": "まず服と言い、かばんに詰めるという説明を足します。",
+      "read": "まず服と言い、かばんに詰めるという説明を足します。"
+    },
+    {
+      "en": "I need something to wear.",
+      "focus": "something to wear",
+      "ja": "私は何か着るものが必要です。",
+      "why": "何か、という語のあとにも説明をつけられます。",
+      "read": "何か、という語のあとにも説明をつけられます。"
+    },
+    {
+      "en": "Do we have time to rest?",
+      "focus": "time to rest",
+      "ja": "私たちには休む時間がありますか？",
+      "why": "休むための時間。時間も後ろから説明できます。",
+      "read": "休むための時間。時間も後ろから説明できます。"
+    }
+  ],
+  "pitfall": "英語では、説明される名詞が to より前に来ます。",
+  "pitfallRead": "英語では、説明される名詞がトゥーより前に来ます。",
+  "quiz": [
+    {
+      "prompt": "私には洗うシャツがあります。",
+      "cue": "I have a shirt ( wash / to wash ).",
+      "answer": "I have a shirt to wash.",
+      "focus": "a shirt to wash",
+      "why": "シャツの説明を足すので、to wash にします。",
+      "read": "シャツの説明を足すので、トゥーウォッシュにします。"
+    },
+    {
+      "prompt": "私たちには泊まる場所が必要です。",
+      "cue": "stay / a place / We / to / need / .",
+      "answer": "We need a place to stay.",
+      "focus": "a place to stay",
+      "why": "必要なのは場所です。泊まることはその説明です。",
+      "read": "必要なのは場所です。泊まることはその説明です。"
+    },
+    {
+      "prompt": "あなたには練習する時間がありますか？",
+      "cue": "",
+      "answer": "Do you have time to practice?",
+      "focus": "time to practice",
+      "why": "何をする時間か、練習することをあとに置きます。",
+      "read": "何をする時間か、練習することをあとに置きます。"
+    }
+  ],
+  "task": "旅行前にやることが残っていると伝えてみよう。",
+  "model": "I have two tickets to buy.",
+  "modelJa": "私には買うべき切符が二枚あります。",
+  "map": [
+    "Step 1　説明される名詞を探す",
+    "Step 2　名詞と説明を組み合わせる",
+    "Step 3　語を並べて英文にする"
+  ]
+}

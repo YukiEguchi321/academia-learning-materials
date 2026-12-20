@@ -1,0 +1,70 @@
+{
+  "number": 14,
+  "unit": "Unit 3 Read and Think 2",
+  "pages": "27–28",
+  "title": "It is で感想を言う",
+  "goal": "何をすることが大切か、英語で伝えよう。",
+  "hook": "山登りに出発します。どんな準備が大切かな？",
+  "pattern": "It is ＋ 形容詞 ＋ to ＋ 動詞の原形",
+  "recall": "大切なのは何をすることか、どこを見ればいい？",
+  "recallAnswer": "to から始まる部分",
+  "examples": [
+    {
+      "en": "It is important to bring water.",
+      "focus": "to bring water",
+      "ja": "水を持ってくることが大切です。",
+      "why": "最初の It は仮の主語。大切な内容は後ろです。",
+      "read": "最初のイットは仮の主語。大切な内容は後ろです。"
+    },
+    {
+      "en": "It was difficult to climb the hill.",
+      "focus": "It was difficult",
+      "ja": "その丘を登るのは難しかったです。",
+      "why": "過去の感想なので、is を was に変えます。",
+      "read": "過去の感想なので、イズをワズに変えます。"
+    },
+    {
+      "en": "Is it safe to cross this bridge?",
+      "focus": "Is it safe",
+      "ja": "この橋を渡るのは安全ですか？",
+      "why": "質問にするときは、is を it の前に出します。",
+      "read": "質問にするときは、イズをイットの前に出します。"
+    }
+  ],
+  "pitfall": "この It は具体的なものを指す「それ」とは訳しません。",
+  "pitfallRead": "このイットは、具体的なものを指す、それとは訳しません。",
+  "quiz": [
+    {
+      "prompt": "地図を持っていく必要があります。",
+      "cue": "It is ( necessary / bad ) to take a map.",
+      "answer": "It is necessary to take a map.",
+      "focus": "necessary",
+      "why": "必要だという判断には、necessary を使います。",
+      "read": "必要だという判断には、ネセサリーを使います。"
+    },
+    {
+      "prompt": "ここで泳ぐのは安全ではありません。",
+      "cue": "safe / here / not / It / swim / is / to / .",
+      "answer": "It is not safe to swim here.",
+      "focus": "is not safe",
+      "why": "安全ではないので、is のすぐあとに not です。",
+      "read": "安全ではないので、イズのすぐあとにノットです。"
+    },
+    {
+      "prompt": "この川で釣りをするのは簡単ですか？",
+      "cue": "",
+      "answer": "Is it easy to fish in this river?",
+      "focus": "Is it easy",
+      "why": "簡単かどうかを先に聞き、何をするかを続けます。",
+      "read": "簡単かどうかを先に聞き、何をするかを続けます。"
+    }
+  ],
+  "task": "山でわくわくすることを一つ伝えよう。",
+  "model": "It's exciting to see wild animals.",
+  "modelJa": "野生の動物を見るのはわくわくします。",
+  "map": [
+    "Step 1　形容詞を意味から選ぶ",
+    "Step 2　文の形を完成させる",
+    "Step 3　質問や否定の語順を確かめる"
+  ]
+}

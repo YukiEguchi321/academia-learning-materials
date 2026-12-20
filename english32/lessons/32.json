@@ -1,0 +1,70 @@
+{
+  "number": 32,
+  "unit": "１・２年の復習",
+  "pages": "63–64",
+  "title": "語順の総復習",
+  "goal": "語をまとまりに分けて、正しい順に並べよう。",
+  "hook": "単語の数が多いとき、どこから並べますか？",
+  "pattern": "疑問詞のまとまり／人と物／理由を表す節",
+  "recall": "人に物をあげるとき、動詞のあとは人と物のどちらが先？",
+  "recallAnswer": "受け取る人が先、渡す物が後",
+  "examples": [
+    {
+      "en": "What music do you listen to?",
+      "focus": "What music",
+      "ja": "あなたはどんな音楽を聴きますか？",
+      "why": "何の種類を聞くか、疑問詞と名詞をまとめて前に出します。",
+      "read": "なんの種類を聞くか、疑問詞と名詞をまとめて前に出します。"
+    },
+    {
+      "en": "My uncle gave me a guitar.",
+      "focus": "gave me a guitar",
+      "ja": "おじが私にギターをくれました。",
+      "why": "gave のあとに、受け取る人、渡す物の順で続けます。",
+      "read": "ゲイブのあとに、受け取る人、渡すものの順で続けます。"
+    },
+    {
+      "en": "I practiced because I had a concert.",
+      "focus": "because I had a concert",
+      "ja": "演奏会があったので、私は練習しました。",
+      "why": "because のあとに、理由を表す主語と動詞が続きます。",
+      "read": "ビコーズのあとに、理由を表す主語と動詞が続きます。"
+    }
+  ],
+  "pitfall": "何を聴くかたずねるときも、最後の to を残します。",
+  "pitfallRead": "何を聴くかたずねるときも、最後のトゥーを残します。",
+  "quiz": [
+    {
+      "prompt": "あなたは何冊の楽譜を持っていますか？",
+      "cue": "( How many / How much ) music books do you have?",
+      "answer": "How many music books do you have?",
+      "focus": "How many music books",
+      "why": "冊数を数えるので、How many に複数形を続けます。",
+      "read": "さっすうを数えるので、ハウ メニーに複数形を続けます。"
+    },
+    {
+      "prompt": "私の兄は私たちに新しい歌を教えました。",
+      "cue": "a new song / us / My brother / taught / .",
+      "answer": "My brother taught us a new song.",
+      "focus": "taught us a new song",
+      "why": "教わる人を先に、教わる内容をあとに置きます。",
+      "read": "教わる人を先に、教わる内容をあとに置きます。"
+    },
+    {
+      "prompt": "私は歌うのが好きなので、合唱部に入りました。",
+      "cue": "",
+      "answer": "I joined the choir because I like singing.",
+      "focus": "because I like singing",
+      "why": "入部した理由を、because であとから加えます。",
+      "read": "入部した理由を、ビコーズであとから加えます。"
+    }
+  ],
+  "task": "好きなこととその理由を一文で表そう。",
+  "model": "I like singing because it is fun.",
+  "modelJa": "楽しいので、私は歌うことが好きです。",
+  "map": [
+    "１　空欄に入る語のまとまりを探す",
+    "２（１～３）　疑問文の語順",
+    "２（５～８）　人と物の順序や接続詞"
+  ]
+}

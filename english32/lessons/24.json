@@ -1,0 +1,70 @@
+{
+  "number": 24,
+  "unit": "Unit 6 Part 2",
+  "pages": "47–48",
+  "title": "more と most で比べる",
+  "goal": "形容詞の前に語を足して、比べた結果を表そう。",
+  "hook": "二つの遊園地で、どちらの方が人気か聞いてみよう。",
+  "pattern": "more … than ～ ／ the most …",
+  "recall": "一番人気と言うとき、形容詞の前に置く二語は？",
+  "recallAnswer": "the most",
+  "examples": [
+    {
+      "en": "This ride is more popular than that one.",
+      "focus": "more popular than",
+      "ja": "この乗り物はあの乗り物より人気があります。",
+      "why": "二つを比べるので、popular の前に more を置きます。",
+      "read": "二つを比べるので、ポピュラーの前にモアを置きます。"
+    },
+    {
+      "en": "This is the most popular ride in the park.",
+      "focus": "the most popular",
+      "ja": "これは園内で一番人気の乗り物です。",
+      "why": "園内の一番なので the most を形容詞の前に置きます。",
+      "read": "園内の一番なので、ザモウストを形容詞の前に置きます。"
+    },
+    {
+      "en": "Which is more popular, this theme park or that one?",
+      "focus": "Which is more popular",
+      "ja": "この遊園地とあの遊園地ではどちらが人気ですか？",
+      "why": "二つから選ぶので、Which で始めて候補を or で結びます。",
+      "read": "二つから選ぶので、ウィッチで始めて候補をオアで結びます。"
+    }
+  ],
+  "pitfall": "more を使ったら、形容詞の語尾に er を足しません。",
+  "pitfallRead": "モアを使ったら、形容詞の語尾にイーアールを足しません。",
+  "quiz": [
+    {
+      "prompt": "この椅子はあの椅子より高価です。",
+      "cue": "This chair is ( more / most ) expensive than that one.",
+      "answer": "This chair is more expensive than that one.",
+      "focus": "more expensive than",
+      "why": "than のあとの椅子と比べるので、more を選びます。",
+      "read": "ザンのあとの椅子と比べるので、モアを選びます。"
+    },
+    {
+      "prompt": "これは三つの中で一番わくわくするゲームです。",
+      "cue": "of the three / game / exciting / the / This / most / is / .",
+      "answer": "This is the most exciting game of the three.",
+      "focus": "the most exciting game",
+      "why": "一番わくわくする、というまとまりを名詞の前に置きます。",
+      "read": "一番わくわくする、というまとまりを名詞の前に置きます。"
+    },
+    {
+      "prompt": "夏と冬では、どちらの方が人気ですか？",
+      "cue": "",
+      "answer": "Which is more popular, summer or winter?",
+      "focus": "more popular",
+      "why": "二つの季節を比べるので、比較級で質問します。",
+      "read": "二つの季節を比べるので、比較級で質問します。"
+    }
+  ],
+  "task": "遊園地で一番楽しそうな乗り物を一つ紹介しよう。",
+  "model": "The roller coaster looks the most exciting.",
+  "modelJa": "ジェットコースターが一番わくわくしそうです。",
+  "map": [
+    "Step 1　形容詞の前に語を足す",
+    "Step 2　比較級と最上級を選ぶ",
+    "Step 3　どちらかをたずねる"
+  ]
+}

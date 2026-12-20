@@ -1,7 +1,13 @@
 {
   "id": "EN32-13",
   "number": 13,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 3 Read and Think 1",
+  "title": "名詞を説明する to",
+  "pages": "25–26",
+  "lesson": "lessons/13.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

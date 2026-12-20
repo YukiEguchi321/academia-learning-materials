@@ -1,7 +1,13 @@
 {
   "id": "EN32-25",
   "number": 25,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 6 Read and Think 1・2",
+  "title": "好みや程度を比べる",
+  "pages": "49–50",
+  "lesson": "lessons/25.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

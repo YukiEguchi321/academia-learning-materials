@@ -1,7 +1,13 @@
 {
   "id": "EN32-17",
   "number": 17,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 4 Part 2",
+  "title": "must でルールを伝える",
+  "pages": "33–34",
+  "lesson": "lessons/17.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

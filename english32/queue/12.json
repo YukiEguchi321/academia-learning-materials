@@ -1,7 +1,13 @@
 {
   "id": "EN32-12",
   "number": 12,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 3 Part 2",
+  "title": "気持ちの理由を表す to",
+  "pages": "23–24",
+  "lesson": "lessons/12.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }

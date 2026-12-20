@@ -1,0 +1,70 @@
+{
+  "number": 12,
+  "unit": "Unit 3 Part 2",
+  "pages": "23–24",
+  "title": "気持ちの理由を表す to",
+  "goal": "気持ちとそのきっかけを一文で伝えよう。",
+  "hook": "試合に勝ってうれしい。英語では何から言うかな？",
+  "pattern": "主語 ＋ be動詞 ＋ 感情の形容詞 ＋ to ＋ 原形",
+  "recall": "英語では、気持ちとその理由のどちらが先？",
+  "recallAnswer": "気持ちを先に言う",
+  "examples": [
+    {
+      "en": "I was happy to win the game.",
+      "focus": "to win the game",
+      "ja": "私は試合に勝ってうれしかったです。",
+      "why": "うれしかった気持ちのあとに、勝ったことを続けます。",
+      "read": "うれしかった気持ちのあとに、勝ったことを続けます。"
+    },
+    {
+      "en": "We were surprised to see a rainbow.",
+      "focus": "were surprised",
+      "ja": "私たちは虹を見て驚きました。",
+      "why": "私たちの過去の気持ちなので、were を使います。",
+      "read": "わたしたちの過去の気持ちなので、ワーを使います。"
+    },
+    {
+      "en": "I'm glad to hear that you are well.",
+      "focus": "to hear that you are well",
+      "ja": "あなたが元気だと聞いてうれしいです。",
+      "why": "何を聞いたかは、that のあとに文で示します。",
+      "read": "何を聞いたかは、ザットのあとに文で示します。"
+    }
+  ],
+  "pitfall": "過去の気持ちでも、to のあとには原形を使います。",
+  "pitfallRead": "過去の気持ちでも、トゥーのあとには原形を使います。",
+  "quiz": [
+    {
+      "prompt": "彼女は賞をもらってうれしかったです。",
+      "cue": "She was happy to ( get / got ) a prize.",
+      "answer": "She was happy to get a prize.",
+      "focus": "to get",
+      "why": "過去は was で表すので、ここは原形の get です。",
+      "read": "過去はワズで表すので、ここは原形のゲットです。"
+    },
+    {
+      "prompt": "彼らはその町を離れるのが悲しかったです。",
+      "cue": "to / sad / They / the town / were / leave / .",
+      "answer": "They were sad to leave the town.",
+      "focus": "sad to leave",
+      "why": "悲しい気持ちを言ってから、離れることを続けます。",
+      "read": "悲しい気持ちを言ってから、離れることを続けます。"
+    },
+    {
+      "prompt": "私はあなたの声を聞いて驚きました。",
+      "cue": "",
+      "answer": "I was surprised to hear your voice.",
+      "focus": "surprised to hear",
+      "why": "驚きのきっかけは、あなたの声を聞いたことです。",
+      "read": "驚きのきっかけは、あなたの声を聞いたことです。"
+    }
+  ],
+  "task": "最近うれしかった出来事を一つ伝えよう。",
+  "model": "I was happy to get your message.",
+  "modelJa": "私はあなたのメッセージをもらってうれしかったです。",
+  "map": [
+    "Step 1　感情の理由を補う",
+    "Step 2　気持ちに合う形容詞を選ぶ",
+    "Step 3　時制に気をつけて書く"
+  ]
+}

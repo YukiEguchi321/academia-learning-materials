@@ -1,7 +1,13 @@
 {
   "id": "EN32-06",
   "number": 6,
-  "Q1": "queued",
+  "Q1": "done",
   "Q2": "queued",
-  "Q3": "queued"
+  "Q3": "queued",
+  "unit": "Unit 2 Part 1",
+  "title": "when で時を表す",
+  "pages": "11–12",
+  "lesson": "lessons/06.json",
+  "voice": "Charon",
+  "model": "gemini-3.8-flash-lite-tts"
 }
