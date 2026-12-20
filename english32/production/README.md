@@ -1,0 +1,44 @@
+# 制作キューの再開
+
+`english32/` を作業ディレクトリとする。各回の `queue/NN.json` が１件のジョブ。別の回の録音や編集が終わるのを待たずに、各番号を単独で処理できる。これは Git 管理のファイルとコマンドで動くキューであり、常駐サービスや外部の自動課金スケジュールはない。
+
+## 実行環境
+
+Python 3.12、FFmpeg と ffprobe、Noto Sans CJK JP、Open Sans がある Linux を使用。Python の依存は `production/requirements.txt` に記載。Nunito Sans は同梱のライセンスを参照する。
+
+```bash
+export EN32_WORK=/workspace/course
+python production/test_record.py -v
+python production/record.py all
+```
+
+既存の作業領域を引き継ぐ場合は同じ EN32_WORK を使う。最後のコマンドは未収録なら終了コード１、要調査なら２を返す。通信しない。過去の音声や受領記録、試作・完成映像はクラウドに残し、別マシンで再実行する前に受領記録と音声を一緒に引き継ぐ。
+
+## 原稿とプリント
+
+`lessons/NN.json` を確認する。第１回の録音原稿は `production/first/script.py`、第２〜32回の録音原稿の組み立ては `production/plan.py`。第１回の参考タイミングは旧版の実測値で、再収録時には新しい音声の長さに合わせる。全回を反映する場合は次の順に進める。
+
+```bash
+python production/print.py
+python production/jobs.py --pdf
+python production/queue_run.py all --workers 2
+python production/catalog.py
+```
+
+１回だけ字幕版を作り直す例は `python production/queue_run.py 02 --force`。重い映像処理は子プロセスに分けて行う。字幕版の所要時間は読書用の設定。解説のあとに想起と解答の時間を別々に取る。
+
+## 音声の収録と検査
+
+Gemini 3.8 Flash-Lite TTS、Charon のみを使う。Google の[公式サンプル](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/audio/speech/getting-started/gemini_3_8_flash_tts.ipynb)を参照。契約先の API が指定モデルに対応しているか確認する。鍵は環境のシークレット GEMINI_API_KEY に設定し、Git や台本に書かない。Developer API は generativelanguage.googleapis.com、Vertex AI Express の場合は aiplatform.googleapis.com を使用。
+
+`--record` は課金が発生し得る。対象番号・モデル・課金許可の範囲を確認した上で実行する。下は第２回だけを扱う例。Vertex AI Express を指定する場合は録音時のみ `--vertex-express` を加える。モデルや送信先の自動切り替えは行わない。
+
+```bash
+python production/record.py 02 --record
+python production/queue_run.py 02 --voiced
+python production/catalog.py
+```
+
+全回には番号の代わりに `all` を指定する。音声処理は台本の発話と読み方のみを送信する。発話ごとに WAV と受領記録を EN32_WORK/gemini に保存し、重複を省く。送信中に失敗した場合は、課金・受領の有無を照合してから再開する。未確定のままの再送を防ぐため、保留記録を残す。録音の検証が完了するまで音声付き版は出力しない。
+
+完成ファイルは `movie/NN.mp4`。出力時に映像・音声の復号、思考時間の無音と発話区間、尺、章数を検査する。英語の単語強調は発話内の推定位置なので、音声付き版を配布する前に実際の発音、同期、スマホでの可読性と解答の出現時刻を確認する。キューの done は生成・機械検査の完了を示す。

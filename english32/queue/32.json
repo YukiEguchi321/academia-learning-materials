@@ -2,12 +2,14 @@
   "id": "EN32-32",
   "number": 32,
   "Q1": "done",
-  "Q2": "queued",
+  "Q2": "done",
   "Q3": "queued",
   "unit": "１・２年の復習",
   "title": "語順の総復習",
   "pages": "63–64",
   "lesson": "lessons/32.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/32.pdf",
+  "pdf_sha256": "9724faa7ca64292eabb2b298ec5a3bbe31069457dab9e1cbcc68f18d7fe4cd9b"
 }

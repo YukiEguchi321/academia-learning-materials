@@ -2,12 +2,28 @@
   "id": "EN32-08",
   "number": 8,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 2 Read and Think 1",
   "title": "because で理由を添える",
   "pages": "15–16",
   "lesson": "lessons/08.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/08.pdf",
+  "pdf_sha256": "b8bfd0b4ba41a702b6f6cf0909bf38680a22f77331cba0eaa1b2ea94b7b14a67",
+  "preview": "preview/08.mp4",
+  "preview_seconds": 162.083,
+  "preview_sha256": "c4cc6a04a5c8266e776a29fb7fd918476a59c9ff4b50965c7aea216c915584b5",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.958": "基本文",
+    "39.375": "ここに注意",
+    "44.417": "覚えたかな",
+    "63.583": "１　選ぶ",
+    "85.417": "２　並べかえ",
+    "111.333": "３　英作文",
+    "138.292": "自分のことを伝える",
+    "155.75": "学校ワークへ"
+  }
 }

@@ -2,12 +2,28 @@
   "id": "EN32-16",
   "number": 16,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 4 Part 1",
   "title": "have to で必要性を伝える",
   "pages": "31–32",
   "lesson": "lessons/16.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/16.pdf",
+  "pdf_sha256": "bb0e4d5d4bb7210b7c0d64f90e839ab914fb81149cda525f6974a6804c89322d",
+  "preview": "preview/16.mp4",
+  "preview_seconds": 155.917,
+  "preview_sha256": "5e34cb4042eb937f581c2d5fc48bc7aecede0a41ab79f62f834dc639083ffcfe",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.917": "基本文",
+    "36.333": "ここに注意",
+    "42.792": "覚えたかな",
+    "61.25": "１　選ぶ",
+    "82.333": "２　並べかえ",
+    "107.5": "３　英作文",
+    "132.417": "自分のことを伝える",
+    "149.583": "学校ワークへ"
+  }
 }

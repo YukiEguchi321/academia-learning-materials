@@ -2,12 +2,28 @@
   "id": "EN32-17",
   "number": 17,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 4 Part 2",
   "title": "must でルールを伝える",
   "pages": "33–34",
   "lesson": "lessons/17.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/17.pdf",
+  "pdf_sha256": "e01439cb062f406ef6110f78c37a0bda271d367366b942a0b74aeeb7a1704e89",
+  "preview": "preview/17.mp4",
+  "preview_seconds": 158.792,
+  "preview_sha256": "9e851fb8883d6cd4e262b9b74f509e406e3b38785b2c54e32ad8f6dbf0a8c362",
+  "preview_chapters": {
+    "0.0": "導入",
+    "9.25": "基本文",
+    "38.542": "ここに注意",
+    "45.0": "覚えたかな",
+    "63.167": "１　選ぶ",
+    "84.125": "２　並べかえ",
+    "109.75": "３　英作文",
+    "136.208": "自分のことを伝える",
+    "152.458": "学校ワークへ"
+  }
 }

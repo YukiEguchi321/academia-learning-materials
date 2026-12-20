@@ -2,12 +2,28 @@
   "id": "EN32-02",
   "number": 2,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 1 Part 2",
   "title": "will でこれからの話をする",
   "pages": "3–4",
   "lesson": "lessons/02.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/02.pdf",
+  "pdf_sha256": "8c8ebf8da5118e9ad205ad09af4104c8ce9f56e53ce54cef9bb2ec5a7a955bd9",
+  "preview": "preview/02.mp4",
+  "preview_seconds": 158.792,
+  "preview_sha256": "f7f028da73e6d2021bc68824846226224f186c4021f09d01e769abdfd3228974",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.5": "基本文",
+    "38.208": "ここに注意",
+    "44.542": "覚えたかな",
+    "63.583": "１　選ぶ",
+    "85.333": "２　並べかえ",
+    "109.792": "３　英作文",
+    "136.125": "自分のことを伝える",
+    "152.458": "学校ワークへ"
+  }
 }

@@ -2,12 +2,14 @@
   "id": "EN32-20",
   "number": 20,
   "Q1": "done",
-  "Q2": "queued",
+  "Q2": "done",
   "Q3": "queued",
   "unit": "Unit 5 Part 1",
   "title": "疑問詞と to で方法や場所を表す",
   "pages": "39–40",
   "lesson": "lessons/20.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/20.pdf",
+  "pdf_sha256": "49b00540b6ae6987fd69cad3a643dc944bbf1d24b8212d3943c8492332f0ad47"
 }

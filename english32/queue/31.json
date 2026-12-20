@@ -2,12 +2,14 @@
   "id": "EN32-31",
   "number": 31,
   "Q1": "done",
-  "Q2": "queued",
+  "Q2": "done",
   "Q3": "queued",
   "unit": "Real Life English 7 / Grammar 6",
   "title": "買い物と受け身の復習",
   "pages": "61–62",
   "lesson": "lessons/31.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/31.pdf",
+  "pdf_sha256": "1b459837f9a21577d9bf322828561455493caf6e90240f0ac538b5ec32983597"
 }

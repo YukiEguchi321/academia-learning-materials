@@ -2,12 +2,28 @@
   "id": "EN32-15",
   "number": 15,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Grammar 3",
   "title": "不定詞の働きを見分ける",
   "pages": "29–30",
   "lesson": "lessons/15.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/15.pdf",
+  "pdf_sha256": "30ceea918c728d730f8bad5ef175d6b98979f7769daacf445adc66ce79fbde58",
+  "preview": "preview/15.mp4",
+  "preview_seconds": 155.917,
+  "preview_sha256": "72bf158105741085a66d77b34947fde250bfe9d470bd51165baf5dfd1ac182be",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.667": "基本文",
+    "35.375": "ここに注意",
+    "40.958": "覚えたかな",
+    "59.583": "１　選ぶ",
+    "81.083": "２　並べかえ",
+    "106.042": "３　英作文",
+    "132.125": "自分のことを伝える",
+    "149.583": "学校ワークへ"
+  }
 }

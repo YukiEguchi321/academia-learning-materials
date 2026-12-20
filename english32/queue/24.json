@@ -2,12 +2,14 @@
   "id": "EN32-24",
   "number": 24,
   "Q1": "done",
-  "Q2": "queued",
+  "Q2": "done",
   "Q3": "queued",
   "unit": "Unit 6 Part 2",
   "title": "more と most で比べる",
   "pages": "47–48",
   "lesson": "lessons/24.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/24.pdf",
+  "pdf_sha256": "3d5b803df3214eef8f35ed88acbcf1a5f40e97968f3c313e2d984f2ad2ab84cb"
 }

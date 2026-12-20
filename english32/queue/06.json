@@ -2,12 +2,28 @@
   "id": "EN32-06",
   "number": 6,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 2 Part 1",
   "title": "when で時を表す",
   "pages": "11–12",
   "lesson": "lessons/06.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/06.pdf",
+  "pdf_sha256": "645c93bffc7f56f443c9f7a6a95c89cb265c3ab341bbfc5e9486a54ffbb03f86",
+  "preview": "preview/06.mp4",
+  "preview_seconds": 166.125,
+  "preview_sha256": "1d7d30258876c0e1b72050577f0f375dceff91ccaba304d88afe7cb7e4795917",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.667": "基本文",
+    "39.708": "ここに注意",
+    "45.458": "覚えたかな",
+    "64.792": "１　選ぶ",
+    "88.958": "２　並べかえ",
+    "115.5": "３　英作文",
+    "141.875": "自分のことを伝える",
+    "159.792": "学校ワークへ"
+  }
 }

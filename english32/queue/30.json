@@ -2,12 +2,14 @@
   "id": "EN32-30",
   "number": 30,
   "Q1": "done",
-  "Q2": "queued",
+  "Q2": "done",
   "Q3": "queued",
   "unit": "Unit 7 Read and Think 2",
   "title": "助動詞と受け身を組み合わせる",
   "pages": "59–60",
   "lesson": "lessons/30.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/30.pdf",
+  "pdf_sha256": "0919c4036d626e4e03737e762f00715cc8fe522f9938dd3371bb8f879686cba6"
 }

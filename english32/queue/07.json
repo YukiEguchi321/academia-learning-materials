@@ -2,12 +2,28 @@
   "id": "EN32-07",
   "number": 7,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 2 Part 2",
   "title": "if で条件を伝える",
   "pages": "13–14",
   "lesson": "lessons/07.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/07.pdf",
+  "pdf_sha256": "e1de25fcf7b1ee3192d66a6a1f5aaafb22cd84752cc105d15c34134492b7732e",
+  "preview": "preview/07.mp4",
+  "preview_seconds": 165.875,
+  "preview_sha256": "29eeb668d2737856f5a2b59ca16b4c69ff183fec09faade5017ea00c00b0d191",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.208": "基本文",
+    "39.375": "ここに注意",
+    "46.0": "覚えたかな",
+    "64.875": "１　選ぶ",
+    "89.458": "２　並べかえ",
+    "115.125": "３　英作文",
+    "142.542": "自分のことを伝える",
+    "159.542": "学校ワークへ"
+  }
 }

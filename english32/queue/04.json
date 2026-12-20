@@ -2,12 +2,28 @@
   "id": "EN32-04",
   "number": 4,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 1 Read and Think 2",
   "title": "call で呼び名を伝える",
   "pages": "7–8",
   "lesson": "lessons/04.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/04.pdf",
+  "pdf_sha256": "2abdc73a8518e48a060472faadf423c7fadd8a30a4fe0e0ab359354793a48b39",
+  "preview": "preview/04.mp4",
+  "preview_seconds": 155.875,
+  "preview_sha256": "5eb65aae69924c8113045dcb8252a91a3f196a45cc19b6eafce013a553b2c2a8",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.542": "基本文",
+    "37.125": "ここに注意",
+    "43.167": "覚えたかな",
+    "62.042": "１　選ぶ",
+    "83.25": "２　並べかえ",
+    "107.125": "３　英作文",
+    "131.833": "自分のことを伝える",
+    "149.542": "学校ワークへ"
+  }
 }

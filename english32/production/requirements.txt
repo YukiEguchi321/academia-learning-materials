@@ -1,0 +1,6 @@
+av==19.1.0
+pyloudnorm==0.2.0
+numpy==2.3.5
+skia-python==144.1
+PyMuPDF==1.26.6
+Pillow==13.0.0

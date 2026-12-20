@@ -2,12 +2,14 @@
   "id": "EN32-22",
   "number": 22,
   "Q1": "done",
-  "Q2": "queued",
+  "Q2": "done",
   "Q3": "queued",
   "unit": "Unit 5 Read and Think 1–2",
   "title": "that で気持ちと理由をつなぐ",
   "pages": "43–44",
   "lesson": "lessons/22.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/22.pdf",
+  "pdf_sha256": "34004611eb5abf9bc35bec527d7f681fbf4f42b0e4a834ce2d0fe409fe01b411"
 }

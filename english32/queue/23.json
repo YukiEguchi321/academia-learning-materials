@@ -2,12 +2,14 @@
   "id": "EN32-23",
   "number": 23,
   "Q1": "done",
-  "Q2": "queued",
+  "Q2": "done",
   "Q3": "queued",
   "unit": "Unit 6 Part 1",
   "title": "比較級と最上級の語尾",
   "pages": "45–46",
   "lesson": "lessons/23.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/23.pdf",
+  "pdf_sha256": "a84a06d3216c6fb06043c07334d0e44533c76ccbcaf6f3e3a76ccb7da4df5a72"
 }

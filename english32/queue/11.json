@@ -2,12 +2,28 @@
   "id": "EN32-11",
   "number": 11,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 3 Part 1",
   "title": "目的を表す to",
   "pages": "21–22",
   "lesson": "lessons/11.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/11.pdf",
+  "pdf_sha256": "75f74513b45e65217c6b8d788e736ea06364df18217b6eb6788091e1dca972e4",
+  "preview": "preview/11.mp4",
+  "preview_seconds": 159.083,
+  "preview_sha256": "021c1abc9b5729c89967811f64a64b1c22082335352ec5de855b5b52d9b370f1",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.375": "基本文",
+    "36.583": "ここに注意",
+    "42.167": "覚えたかな",
+    "60.333": "１　選ぶ",
+    "82.875": "２　並べかえ",
+    "110.167": "３　英作文",
+    "134.958": "自分のことを伝える",
+    "152.75": "学校ワークへ"
+  }
 }

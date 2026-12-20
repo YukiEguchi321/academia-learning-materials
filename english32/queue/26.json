@@ -2,12 +2,14 @@
   "id": "EN32-26",
   "number": 26,
   "Q1": "done",
-  "Q2": "queued",
+  "Q2": "done",
   "Q3": "queued",
   "unit": "Real Life English 6 / Grammar 5",
   "title": "乗りかえを聞いて経路を比べる",
   "pages": "51–52",
   "lesson": "lessons/26.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/26.pdf",
+  "pdf_sha256": "55b16fa0f458ce7bbeb17465dc6b897ad2edde0ee6c0b5dd41e0001739c3070f"
 }

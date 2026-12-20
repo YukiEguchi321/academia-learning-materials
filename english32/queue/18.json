@@ -2,12 +2,14 @@
   "id": "EN32-18",
   "number": 18,
   "Q1": "done",
-  "Q2": "queued",
+  "Q2": "done",
   "Q3": "queued",
   "unit": "Unit 4 Read and Think 1–2",
   "title": "動名詞で「すること」を表す",
   "pages": "35–36",
   "lesson": "lessons/18.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/18.pdf",
+  "pdf_sha256": "46de7140b06fbed1d644ecc49361c84e5585e701e20b44118143fcd98d34c080"
 }

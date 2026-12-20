@@ -2,12 +2,14 @@
   "id": "EN32-19",
   "number": 19,
   "Q1": "done",
-  "Q2": "queued",
+  "Q2": "done",
   "Q3": "queued",
   "unit": "Grammar 4",
   "title": "場面に合わせて助動詞を選ぶ",
   "pages": "37–38",
   "lesson": "lessons/19.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/19.pdf",
+  "pdf_sha256": "7f25a2a75041bbec8d1f3e30bdc4eeae6586e97c5b2aea9965f3c99a236964d3"
 }

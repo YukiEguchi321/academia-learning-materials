@@ -2,12 +2,28 @@
   "id": "EN32-05",
   "number": 5,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Grammar 1",
   "title": "５つの文構造を見分ける",
   "pages": "9–10",
   "lesson": "lessons/05.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/05.pdf",
+  "pdf_sha256": "6b1520f50555a4004db280978c8ccff13831a80b0df724c85b486a5bfbec9bb1",
+  "preview": "preview/05.mp4",
+  "preview_seconds": 155.625,
+  "preview_sha256": "582efe47702e9bc28fbcb09cbea6085730d8a5da3f3fb015021147ee720c0cc3",
+  "preview_chapters": {
+    "0.0": "導入",
+    "9.5": "基本文",
+    "36.833": "ここに注意",
+    "43.167": "覚えたかな",
+    "61.208": "１　選ぶ",
+    "83.083": "２　並べかえ",
+    "107.042": "３　英作文",
+    "131.875": "自分のことを伝える",
+    "149.292": "学校ワークへ"
+  }
 }

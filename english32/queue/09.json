@@ -2,12 +2,28 @@
   "id": "EN32-09",
   "number": 9,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 2 Read and Think 2",
   "title": "that で考えを伝える",
   "pages": "17–18",
   "lesson": "lessons/09.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/09.pdf",
+  "pdf_sha256": "64043b4214e918ac58e0f090b2a7a117e38067dfacb9d4e656cd70926f414cf6",
+  "preview": "preview/09.mp4",
+  "preview_seconds": 155.417,
+  "preview_sha256": "cb74bae0c5abc0b5a8146e9601cd52f33b065b5c23a7720a815ab827e34b4cf3",
+  "preview_chapters": {
+    "0.0": "導入",
+    "7.958": "基本文",
+    "37.167": "ここに注意",
+    "42.917": "覚えたかな",
+    "61.25": "１　選ぶ",
+    "82.458": "２　並べかえ",
+    "105.792": "３　英作文",
+    "131.292": "自分のことを伝える",
+    "149.083": "学校ワークへ"
+  }
 }

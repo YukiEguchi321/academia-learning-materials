@@ -2,12 +2,14 @@
   "id": "EN32-21",
   "number": 21,
   "Q1": "done",
-  "Q2": "queued",
+  "Q2": "done",
   "Q3": "queued",
   "unit": "Unit 5 Part 2",
   "title": "人に方法や場所を教える",
   "pages": "41–42",
   "lesson": "lessons/21.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/21.pdf",
+  "pdf_sha256": "2f59a6dda4aacc52c717df0ce9679dc0eb9fecef884be2ff29a8ce209bbb06df"
 }

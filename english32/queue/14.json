@@ -2,12 +2,28 @@
   "id": "EN32-14",
   "number": 14,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 3 Read and Think 2",
   "title": "It is で感想を言う",
   "pages": "27–28",
   "lesson": "lessons/14.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/14.pdf",
+  "pdf_sha256": "396c1f7233313ff1183689b3d47e55487013e25ca48d7867222143643042799d",
+  "preview": "preview/14.mp4",
+  "preview_seconds": 158.125,
+  "preview_sha256": "54a08397543caef472f082f7b43b0a84d32725e460e85efe8889e677c55c6405",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.208": "基本文",
+    "37.292": "ここに注意",
+    "43.333": "覚えたかな",
+    "61.958": "１　選ぶ",
+    "84.042": "２　並べかえ",
+    "109.125": "３　英作文",
+    "135.208": "自分のことを伝える",
+    "151.792": "学校ワークへ"
+  }
 }

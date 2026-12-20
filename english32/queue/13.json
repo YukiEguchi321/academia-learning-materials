@@ -2,12 +2,28 @@
   "id": "EN32-13",
   "number": 13,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 3 Read and Think 1",
   "title": "名詞を説明する to",
   "pages": "25–26",
   "lesson": "lessons/13.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/13.pdf",
+  "pdf_sha256": "d7b3ddf4f957c2743d6cb735bf9d7a0ad4f51b4b814c4683d10436e1411976c8",
+  "preview": "preview/13.mp4",
+  "preview_seconds": 153.75,
+  "preview_sha256": "63158fe8af75069ee757c09738ad158205d91cf19fce957f8e01e4bcaf940f43",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.5": "基本文",
+    "35.625": "ここに注意",
+    "41.208": "覚えたかな",
+    "59.667": "１　選ぶ",
+    "80.875": "２　並べかえ",
+    "104.917": "３　英作文",
+    "130.25": "自分のことを伝える",
+    "147.417": "学校ワークへ"
+  }
 }

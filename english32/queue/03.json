@@ -2,12 +2,28 @@
   "id": "EN32-03",
   "number": 3,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 1 Read and Think 1",
   "title": "だれに何を渡す？",
   "pages": "5–6",
   "lesson": "lessons/03.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/03.pdf",
+  "pdf_sha256": "3873567616b968d833698ba49803756c5ef9c11311ed7ef574a2b57d223547cf",
+  "preview": "preview/03.mp4",
+  "preview_seconds": 155.5,
+  "preview_sha256": "f469606499937c4afe158dcab3bb17bdfdca2a4d29bb1881c6481c144a6f9de4",
+  "preview_chapters": {
+    "0.0": "導入",
+    "9.208": "基本文",
+    "36.792": "ここに注意",
+    "43.25": "覚えたかな",
+    "62.292": "１　選ぶ",
+    "82.917": "２　並べかえ",
+    "106.542": "３　英作文",
+    "131.833": "自分のことを伝える",
+    "149.167": "学校ワークへ"
+  }
 }

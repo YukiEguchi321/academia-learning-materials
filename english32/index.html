@@ -1,0 +1,981 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fffaef">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-mECMmi61dMvE9gcOoKOpQ55NhSbeFEGOSD+PRQTCiBQ='; media-src 'self'; base-uri 'none'; form-action 'none'">
+<title>中２英語｜基本文マスター32 対応教材｜academia</title>
+<style>
+:root{--ink:#102f43;--muted:#466376;--line:#dbe4e3;--sea:#067565;--mint:#d7f5e7;--cream:#fffaef;--coral:#ff7756;--gold:#ffcf55}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff;font:16px/1.65 system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-feature-settings:"palt" 0}
+h1,h2,h3,p{margin:0}
+a{color:inherit;text-underline-offset:.2em}
+button,input,select{color:inherit;font:inherit;background:white}
+button,select{cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,video:focus-visible{outline:3px solid #1465ae;outline-offset:4px}
+[hidden]{display:none!important}
+.sr{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wrap{width:min(100% - 80px,1020px);margin:auto}
+header{background:var(--cream);border-bottom:1px solid #ece4d4}
+nav,.brand,.btn,.tools,.filters,.name,.actions,.unit,.info{display:flex;align-items:center}
+nav{padding-top:24px;justify-content:space-between}
+.brand{font-size:23px;line-height:1;letter-spacing:-.9px;text-decoration:none;font-weight:900;gap:9px}
+.brand svg{width:31px}
+.home{font-size:14px;color:var(--muted);text-decoration:none;font-weight:600}
+.home:hover,.bookmark:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.57fr 1fr;align-items:center;padding:30px 0 34px;position:relative}
+.kicker{display:flex;align-items:center;gap:13px;color:var(--sea);font-size:15px;letter-spacing:.04em;font-weight:750}
+.kicker b{padding:3px 11px;border-radius:6px;color:#fff;background:var(--ink);font-size:14px}
+h1{padding:.28em 0 .43em;line-height:1.24;font-size:clamp(38px,5.6vw,61px);font-weight:850;letter-spacing:-.04em}
+h1 span{display:inline-block;position:relative;font-size:1.15em;line-height:1;color:var(--sea);padding-left:.045em}
+h1 svg{width:106%;position:absolute;left:0;bottom:-.17em;overflow:visible}
+.intro{font-size:17px;line-height:1.85;color:#2a4a57;max-width:33em}
+.btn{gap:7px;min-height:46px;padding:10px 15px;border-radius:10px;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;line-height:1.25;border:1px solid transparent}
+.btn svg,.search svg{width:19px;height:19px;flex-shrink:0}
+.bundle{display:inline-flex;margin-top:22px;min-height:49px;padding:11px 20px;color:white;background:var(--ink)}
+.bundle:hover{background:#245066}
+.illustration{width:100%;max-width:405px;justify-self:end}
+.tools{margin:36px 0 19px;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h2{display:inline-flex;align-items:center;line-height:1.2;font-size:26px;gap:14px}
+#count{font-weight:650;letter-spacing:.03em;font-size:14px;color:var(--sea);background:var(--mint);padding:5px 12px;border-radius:18px;white-space:nowrap}
+.filters{gap:10px}
+.search{position:relative;flex:1}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--muted)}
+input,select{min-height:46px;padding:9px 13px;border:1px solid #b7cac9;border-radius:10px;font-size:16px}
+input{width:100%;max-width:300px;padding-left:44px}
+input::placeholder{color:#5d747f;opacity:1}
+select{width:165px}
+.list{border-top:2px solid var(--ink)}
+article{border-bottom:1px solid var(--line);scroll-margin-top:10px}
+article.selected{box-shadow:inset 0 3px 0 var(--sea)}
+.row{display:grid;align-items:center;grid-template-columns:56px 1fr auto;gap:23px;padding:24px 8px}
+.num{display:grid;place-items:center;width:53px;height:53px;background:var(--mint);color:#006455;border-radius:50%;font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.name{align-items:flex-start;flex-direction:column;gap:3px;overflow-wrap:anywhere}
+.unit{flex-wrap:wrap;column-gap:12px;font-size:14px;color:var(--sea);font-weight:700;letter-spacing:.01em}
+.pages{font-size:13px;line-height:1.1;border-left:1px solid #b3c5c4;padding-left:12px;color:var(--muted);font-weight:500}
+h3{font-size:21px;line-height:1.5;letter-spacing:.005em}
+.bookmark{text-decoration:none}
+.actions{gap:12px}
+.play{background:var(--sea);color:white}
+.play:hover,.selected .play{background:#00594e}
+.pdf{background:white;color:var(--ink);border-color:#a8bdbf}
+.pdf:hover{border-color:var(--sea);background:#f0faf6}
+.watch{margin:0 8px 24px}
+.video{background:#102b3c;overflow:hidden;border-radius:14px}
+video{display:block;width:100%;max-height:68vh;aspect-ratio:16/9;background:#102b3c;margin:auto}
+.info{padding:15px 0 0;gap:12px 20px;flex-wrap:wrap}
+.info a{font-size:14px;color:var(--sea);font-weight:700}
+.prompt{flex:1 1 260px;font-weight:600}
+.close,#reset{border:1px solid #a8bdbf;padding:9px 13px;border-radius:9px;font-size:14px;font-weight:650}
+.close:hover,#reset:hover{background:var(--mint)}
+#empty{text-align:center;padding:48px 5px}
+#reset{margin-top:18px}
+footer{margin-top:40px;padding:32px 0 50px;background:#f4f8f7;font-size:14px;line-height:1.9;color:var(--muted)}
+footer a{display:inline-block;color:var(--sea);margin-top:14px;font-weight:650}
+@media(max-width:820px){
+.wrap{width:calc(100% - 48px)}
+.hero{grid-template-columns:1.65fr 1fr}
+.intro{font-size:16px}
+.row{gap:14px;padding:19px 0;grid-template-columns:47px 1fr auto}
+.num{width:46px;height:46px;font-size:20px}
+.actions{gap:8px}
+h3{font-size:19px}
+.watch{margin-inline:0}
+input{max-width:270px}
+select{width:150px}
+}
+@media(max-width:650px){
+.wrap{width:calc(100% - 36px)}
+nav{padding-top:17px}
+.brand{font-size:20px;gap:7px}
+.brand svg{width:26px}
+.home{font-size:13px}
+.hero{display:block;padding:25px 0 24px}
+.kicker{gap:8px;font-size:12px}
+.kicker b{font-size:12px;padding:2px 7px}
+h1{font-size:clamp(23px,6.55vw,41px);letter-spacing:-.055em;padding:.49em 0 .68em}
+.illustration{position:absolute;width:29%;right:-4px;top:14px;pointer-events:none}
+.intro{font-size:14px;line-height:1.65}
+.bundle{margin-top:14px;font-size:14px;padding:9px 14px;min-height:43px}
+.tools{display:block;margin:23px 0 15px}
+h2{font-size:22px;gap:11px}
+#count{font-size:13px;padding:4px 11px}
+.filters{gap:7px;margin-top:12px}
+.search{min-width:0}
+.search svg{left:10px;width:17px}
+input,select{min-height:44px;padding:7px}
+input{max-width:none;padding-left:34px}
+input::placeholder{font-size:14px}
+select{width:124px}
+.row{grid-template-columns:40px 1fr;align-items:start;gap:12px;padding:19px 0}
+.num{width:39px;height:39px;font-size:17px}
+.name{gap:4px}
+h3{font-size:18px;line-height:1.42}
+.unit{column-gap:8px;font-size:12px;line-height:1.35;row-gap:3px}
+.pages{font-size:12px;padding-left:8px}
+.actions{grid-column:2;display:grid;grid-template-columns:1.35fr 1fr;gap:8px}
+.actions .btn:only-child{grid-column:1/-1}
+.actions a{font-size:14px;gap:4px;padding:9px 6px;min-height:44px}
+.video{border-radius:9px}
+.info{gap:12px;padding-top:10px}
+.prompt{flex-basis:100%;font-size:15px}
+.watch{margin-bottom:18px}
+.close{margin-left:auto}
+footer{font-size:13px}
+}
+@media(max-width:420px){
+.wrap{width:calc(100% - 28px)}
+.illustration{top:21px;width:26%}
+.kicker{font-size:11px}
+.actions{grid-column:1/-1}
+.play{white-space:normal}
+input::placeholder{font-size:12px}
+select{width:114px}
+}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 3 Q4.5 2.5 4.5 5V19Q4.5 21.5 6.5 21L20 13.5Q22 12 20 10.5Z" fill="currentColor"/></symbol>
+  <symbol id="sheet" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7L14 2v6h5M9 12h6m-6 4h5" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9"/></symbol>
+</svg>
+<header>
+  <div class="wrap">
+    <nav aria-label="教材一覧">
+      <a class="brand" href="../" lang="en">
+        <svg viewBox="0 0 52 41" fill="#067565" aria-hidden="true">
+          <path d="M24 9Q16 1 1 2V33Q15 32 24 39ZM28 9Q36 1 51 2V33Q37 32 28 39Z"/>
+          <path d="M7 11l11 3M7 19l11 3M45 11l-11 3m11 5-11 3" fill="none" stroke="#fffaef" stroke-width="3" stroke-linecap="round"/>
+        </svg>academia
+      </a>
+      <a class="home" href="../">← 公開教材一覧</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <p class="kicker"><b>中２英語</b>NEW HORIZON 対応</p>
+        <h1>基本文マスター<span>32<svg viewBox="0 0 100 14" aria-hidden="true"><path d="M3 11Q42 1 97 6" stroke="#ff7756" fill="none" stroke-width="7" stroke-linecap="round"/></svg></span></h1>
+        <p class="intro">動画で文のしくみをつかんで、プリントで練習しよう。</p>
+        <a class="btn bundle" href="pdf/all.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#sheet"/></svg>全32回のプリントを開く（PDF）</a>
+      </div>
+      <svg class="illustration" viewBox="0 0 425 299" aria-hidden="true" fill="none" stroke="#102f43" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <ellipse cx="215" cy="154" rx="173" ry="126" fill="#c9f2e1" stroke="none" transform="rotate(-14 215 154)"/>
+        <g fill="#067565" stroke="none">
+          <circle cx="342" cy="31" r="2.6"/><circle cx="360" cy="31" r="2.6"/><circle cx="378" cy="31" r="2.6"/>
+          <circle cx="342" cy="49" r="2.6"/><circle cx="360" cy="49" r="2.6"/><circle cx="378" cy="49" r="2.6"/>
+          <circle cx="342" cy="67" r="2.6"/><circle cx="360" cy="67" r="2.6"/><circle cx="378" cy="67" r="2.6"/>
+        </g>
+        <path d="M29 195C-10 133 58 129 47 174C37 212 85 236 120 161" stroke-width="3" stroke-dasharray="6 9" stroke="#087666"/>
+        <g transform="rotate(-8 192 178)">
+          <path d="M152 228h83l22 31h-125Z" fill="#ffcf55"/>
+          <rect x="63" y="57" width="269" height="180" rx="19" fill="#102f43"/>
+          <rect x="58" y="50" width="269" height="180" rx="19" fill="#fffdf7"/>
+          <path d="M58 84h269"/>
+          <circle cx="81" cy="67" r="5" fill="#ff7756" stroke="none"/><circle cx="99" cy="67" r="5" fill="#ffcf55" stroke="none"/><circle cx="117" cy="67" r="5" fill="#10a793" stroke="none"/>
+          <rect x="75" y="96" width="235" height="117" rx="10" fill="#aee8f0" stroke="none"/>
+          <path d="M218 185h54a9 9 0 0 0-8-13a17 17 0 0 0-32 0q-12-3-14 13M83 131h56q4-11-11-12q-18-29-33 0q-12 0-12 12" stroke="none" fill="white"/>
+          <circle cx="187" cy="153" r="46" fill="#ff7756"/>
+          <path d="M176 131v44l35-22Z" fill="white"/>
+          <path d="M97 259h179" stroke-width="11"/>
+        </g>
+        <g transform="translate(317 177) rotate(18)">
+          <path d="M-65 23H65v73H-65z" fill="#087666"/>
+          <path d="M-59 15q38-5 59 14q21-19 59-14v72q-37-6-59 9q-22-15-59-9Z" fill="#fffdf7"/>
+          <path d="M0 29v66"/>
+          <path d="M-46 33q21 0 33 7M-46 47q21 0 33 7M-46 61q21 0 33 7m27-28q20-8 32-7M14 54q20-8 32-7M14 68q20-8 32-7" stroke="#629693" stroke-width="3"/>
+          <path d="M25 16V54l8-8 8 5V14Z" fill="#ffcf55" stroke-width="3"/>
+        </g>
+        <g transform="translate(294 63) rotate(-13)">
+          <path d="M-44 67q-3 11-11 17l26-2q13 9 39 8c88-4 86-91-6-91Q-58-1-60 42q-2 15 16 25Z" fill="#ffcf55"/>
+          <text x="7" y="61" font-weight="900" font-size="48" text-anchor="middle" fill="#102f43" stroke="none">Hi!</text>
+        </g>
+        <path d="M64 24q2 21 19 24q-17 4-19 24q-3-20-18-24q15-3 18-24Z" fill="#ffcf55" stroke="none"/>
+        <path d="M32 62q1 12 12 14q-11 2-12 14q-2-12-12-14q10-2 12-14M388 134q1 16 14 18q-13 2-14 18q-2-16-14-18q12-2 14-18" fill="#ff7756" stroke="none"/>
+      </svg>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="tools">
+    <h2>授業一覧<span id="count" aria-live="polite">32 件</span></h2>
+    <div class="filters" hidden>
+      <label class="search"><span class="sr">タイトル、文法、本誌ページで検索</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+        <input id="search" type="search" placeholder="will、受け身、p.5">
+      </label>
+      <select id="scope" aria-label="単元で絞り込む">
+        <option value="">全単元</option>
+        <option value="1">Unit 1</option><option value="2">Unit 2</option>
+        <option value="3">Unit 3</option><option value="4">Unit 4</option>
+        <option value="5">Unit 5</option><option value="6">Unit 6</option>
+        <option value="7">Unit 7</option><option value="other">まとめ・実践</option>
+      </select>
+    </div>
+  </div>
+  <p id="empty" hidden>あてはまる授業が見つかりませんでした。<br><button id="reset" type="button">全32回を表示</button></p>
+  <div class="list">
+<article id="01" data-key="主語 ＋ be動詞 ＋ going to ＋ 動詞の原形 未来形 予定 am going to cook Is she going to are not going to" aria-labelledby="title01">
+  <div class="row">
+    <span class="num" aria-hidden="true">01</span>
+    <div class="name">
+      <p class="unit">Unit 1 Part 1<span class="pages">本誌 1–2 ページ</span></p>
+      <h3 id="title01"><a href="#01" class="bookmark"><span class="sr">第1回　</span>be going to で予定を話す</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/01.mp4" aria-label="第1回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/01.pdf" target="_blank" rel="noopener" aria-label="第1回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch01" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">これからの予定を伝えたり、たずねたりしよう。</p>
+      <a href="preview/01.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="02" data-key="主語 ＋ will ＋ 動詞の原形 助動詞 未来形 will clean will not rain Will you be" aria-labelledby="title02">
+  <div class="row">
+    <span class="num" aria-hidden="true">02</span>
+    <div class="name">
+      <p class="unit">Unit 1 Part 2<span class="pages">本誌 3–4 ページ</span></p>
+      <h3 id="title02"><a href="#02" class="bookmark"><span class="sr">第2回　</span>will でこれからの話をする</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/02.mp4" aria-label="第2回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/02.pdf" target="_blank" rel="noopener" aria-label="第2回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch02" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">自分がすることや未来の予想を伝えよう。</p>
+      <a href="preview/02.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="03" data-key="show など ＋ 人 ＋ もの 第4文型 SVOO give you the map gave us new shirts makes me lunch" aria-labelledby="title03">
+  <div class="row">
+    <span class="num" aria-hidden="true">03</span>
+    <div class="name">
+      <p class="unit">Unit 1 Read and Think 1<span class="pages">本誌 5–6 ページ</span></p>
+      <h3 id="title03"><a href="#03" class="bookmark"><span class="sr">第3回　</span>だれに何を渡す？</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/03.mp4" aria-label="第3回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/03.pdf" target="_blank" rel="noopener" aria-label="第3回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch03" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">動詞のあとに、相手と物を順に並べよう。</p>
+      <a href="preview/03.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="04" data-key="call ＋ 人・もの ＋ 呼び名 第5文型 SVOC our robot Star calls me Ace What do you call" aria-labelledby="title04">
+  <div class="row">
+    <span class="num" aria-hidden="true">04</span>
+    <div class="name">
+      <p class="unit">Unit 1 Read and Think 2<span class="pages">本誌 7–8 ページ</span></p>
+      <h3 id="title04"><a href="#04" class="bookmark"><span class="sr">第4回　</span>call で呼び名を伝える</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/04.mp4" aria-label="第4回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/04.pdf" target="_blank" rel="noopener" aria-label="第4回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch04" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">だれを何と呼ぶかを伝えよう。</p>
+      <a href="preview/04.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="05" data-key="SV・SVC・SVO・SVOO・SVOC 第1文型 第2文型 第3文型 第4文型 第5文型 My brother runs is a cook makes cakes" aria-labelledby="title05">
+  <div class="row">
+    <span class="num" aria-hidden="true">05</span>
+    <div class="name">
+      <p class="unit">Grammar 1<span class="pages">本誌 9–10 ページ</span></p>
+      <h3 id="title05"><a href="#05" class="bookmark"><span class="sr">第5回　</span>５つの文構造を見分ける</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/05.mp4" aria-label="第5回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/05.pdf" target="_blank" rel="noopener" aria-label="第5回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch05" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">動詞のあとの語の働きから、文の型を見分けよう。</p>
+      <a href="preview/05.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="06" data-key="When ＋ 主語 ＋ 動詞 …, 主語 ＋ 動詞 … 接続詞 時 When the bell rings when the bell rings was drawing" aria-labelledby="title06">
+  <div class="row">
+    <span class="num" aria-hidden="true">06</span>
+    <div class="name">
+      <p class="unit">Unit 2 Part 1<span class="pages">本誌 11–12 ページ</span></p>
+      <h3 id="title06"><a href="#06" class="bookmark"><span class="sr">第6回　</span>when で時を表す</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/06.mp4" aria-label="第6回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/06.pdf" target="_blank" rel="noopener" aria-label="第6回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch06" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">いつ、何が起きるのかを一文にまとめよう。</p>
+      <a href="preview/06.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="07" data-key="If ＋ 主語 ＋ 動詞 …, 主語＋will＋原形 … 接続詞 条件 If it rains if you feel cold let&#x27;s draw together" aria-labelledby="title07">
+  <div class="row">
+    <span class="num" aria-hidden="true">07</span>
+    <div class="name">
+      <p class="unit">Unit 2 Part 2<span class="pages">本誌 13–14 ページ</span></p>
+      <h3 id="title07"><a href="#07" class="bookmark"><span class="sr">第7回　</span>if で条件を伝える</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/07.mp4" aria-label="第7回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/07.pdf" target="_blank" rel="noopener" aria-label="第7回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch07" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">もしそうなったらどうするかを伝えよう。</p>
+      <a href="preview/07.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="08" data-key="結果 ＋ because ＋ 主語 ＋ 動詞 … 接続詞 理由 because I was late Because I was late because he likes the view" aria-labelledby="title08">
+  <div class="row">
+    <span class="num" aria-hidden="true">08</span>
+    <div class="name">
+      <p class="unit">Unit 2 Read and Think 1<span class="pages">本誌 15–16 ページ</span></p>
+      <h3 id="title08"><a href="#08" class="bookmark"><span class="sr">第8回　</span>because で理由を添える</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/08.mp4" aria-label="第8回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/08.pdf" target="_blank" rel="noopener" aria-label="第8回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch08" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">なぜそうするのか、理由を添えて伝えよう。</p>
+      <a href="preview/08.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="09" data-key="主語 ＋ 動詞 ＋ that ＋ 主語 ＋ 動詞 … 接続詞 意見 that this game is fun knows that many people will come" aria-labelledby="title09">
+  <div class="row">
+    <span class="num" aria-hidden="true">09</span>
+    <div class="name">
+      <p class="unit">Unit 2 Read and Think 2<span class="pages">本誌 17–18 ページ</span></p>
+      <h3 id="title09"><a href="#09" class="bookmark"><span class="sr">第9回　</span>that で考えを伝える</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/09.mp4" aria-label="第9回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/09.pdf" target="_blank" rel="noopener" aria-label="第9回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch09" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">思うことや願いを文で伝えよう。</p>
+      <a href="preview/09.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="10" data-key="May I …? ／ Could you …? 依頼 許可 May I Could you because" aria-labelledby="title10">
+  <div class="row">
+    <span class="num" aria-hidden="true">10</span>
+    <div class="name">
+      <p class="unit">Real Life English 2 / Grammar 2<span class="pages">本誌 19–20 ページ</span></p>
+      <h3 id="title10"><a href="#10" class="bookmark"><span class="sr">第10回　</span>許可と依頼・接続詞</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/10.mp4" aria-label="第10回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/10.pdf" target="_blank" rel="noopener" aria-label="第10回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch10" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">許可や依頼を表し、理由や条件を添えよう。</p>
+      <a href="preview/10.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="11" data-key="行動を表す文 ＋ to ＋ 動詞の原形 不定詞 副詞的用法 to swim to stay healthy to take a picture" aria-labelledby="title11">
+  <div class="row">
+    <span class="num" aria-hidden="true">11</span>
+    <div class="name">
+      <p class="unit">Unit 3 Part 1<span class="pages">本誌 21–22 ページ</span></p>
+      <h3 id="title11"><a href="#11" class="bookmark"><span class="sr">第11回　</span>目的を表す to</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/11.mp4" aria-label="第11回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/11.pdf" target="_blank" rel="noopener" aria-label="第11回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch11" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">何のために行動するのか伝えよう。</p>
+      <a href="preview/11.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="12" data-key="主語 ＋ be動詞 ＋ 感情の形容詞 ＋ to ＋ 原形 不定詞 副詞的用法 理由 to win the game were surprised to hear that you are well" aria-labelledby="title12">
+  <div class="row">
+    <span class="num" aria-hidden="true">12</span>
+    <div class="name">
+      <p class="unit">Unit 3 Part 2<span class="pages">本誌 23–24 ページ</span></p>
+      <h3 id="title12"><a href="#12" class="bookmark"><span class="sr">第12回　</span>気持ちの理由を表す to</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/12.mp4" aria-label="第12回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/12.pdf" target="_blank" rel="noopener" aria-label="第12回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch12" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">気持ちとそのきっかけを一文で伝えよう。</p>
+      <a href="preview/12.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="13" data-key="名詞 ＋ to ＋ 動詞の原形 不定詞 形容詞的用法 clothes to pack something to wear time to rest" aria-labelledby="title13">
+  <div class="row">
+    <span class="num" aria-hidden="true">13</span>
+    <div class="name">
+      <p class="unit">Unit 3 Read and Think 1<span class="pages">本誌 25–26 ページ</span></p>
+      <h3 id="title13"><a href="#13" class="bookmark"><span class="sr">第13回　</span>名詞を説明する to</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/13.mp4" aria-label="第13回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/13.pdf" target="_blank" rel="noopener" aria-label="第13回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch13" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">ものを表す名詞に、あとから説明を加えよう。</p>
+      <a href="preview/13.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="14" data-key="It is ＋ 形容詞 ＋ to ＋ 動詞の原形 不定詞 形式主語 to bring water It was difficult Is it safe" aria-labelledby="title14">
+  <div class="row">
+    <span class="num" aria-hidden="true">14</span>
+    <div class="name">
+      <p class="unit">Unit 3 Read and Think 2<span class="pages">本誌 27–28 ページ</span></p>
+      <h3 id="title14"><a href="#14" class="bookmark"><span class="sr">第14回　</span>It is で感想を言う</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/14.mp4" aria-label="第14回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/14.pdf" target="_blank" rel="noopener" aria-label="第14回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch14" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">何をすることが大切か、英語で伝えよう。</p>
+      <a href="preview/14.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="15" data-key="to ＋ 動詞の原形 不定詞 to write letters a letter to write to write a letter" aria-labelledby="title15">
+  <div class="row">
+    <span class="num" aria-hidden="true">15</span>
+    <div class="name">
+      <p class="unit">Grammar 3<span class="pages">本誌 29–30 ページ</span></p>
+      <h3 id="title15"><a href="#15" class="bookmark"><span class="sr">第15回　</span>不定詞の働きを見分ける</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/15.mp4" aria-label="第15回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/15.pdf" target="_blank" rel="noopener" aria-label="第15回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch15" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">同じ不定詞でも、前後を見て訳し分けよう。</p>
+      <a href="preview/15.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="16" data-key="主語 ＋ have to / has to ＋ 動詞の原形 義務 助動詞 have to wear has to bring don&#x27;t have to" aria-labelledby="title16">
+  <div class="row">
+    <span class="num" aria-hidden="true">16</span>
+    <div class="name">
+      <p class="unit">Unit 4 Part 1<span class="pages">本誌 31–32 ページ</span></p>
+      <h3 id="title16"><a href="#16" class="bookmark"><span class="sr">第16回　</span>have to で必要性を伝える</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/16.mp4" aria-label="第16回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/16.pdf" target="_blank" rel="noopener" aria-label="第16回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch16" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">する必要があることと、ないことを伝えよう。</p>
+      <a href="preview/16.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="17" data-key="主語 ＋ must ＋ 動詞の原形 義務 禁止 助動詞 must wear must not touch don&#x27;t have to pay" aria-labelledby="title17">
+  <div class="row">
+    <span class="num" aria-hidden="true">17</span>
+    <div class="name">
+      <p class="unit">Unit 4 Part 2<span class="pages">本誌 33–34 ページ</span></p>
+      <h3 id="title17"><a href="#17" class="bookmark"><span class="sr">第17回　</span>must でルールを伝える</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn play" href="preview/17.mp4" aria-label="第17回　字幕版・音声なし"><svg aria-hidden="true"><use href="#play"/></svg>字幕版・音声なし</a>
+      <a class="btn pdf" href="pdf/17.pdf" target="_blank" rel="noopener" aria-label="第17回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch17" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">義務と禁止と、しなくてよいことを区別しよう。</p>
+      <a href="preview/17.mp4" download>動画を保存（MP4）</a>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="18" data-key="動詞の ing 形 ＋ 目的語など 動名詞 baking cakes finished making Washing dishes" aria-labelledby="title18">
+  <div class="row">
+    <span class="num" aria-hidden="true">18</span>
+    <div class="name">
+      <p class="unit">Unit 4 Read and Think 1–2<span class="pages">本誌 35–36 ページ</span></p>
+      <h3 id="title18"><a href="#18" class="bookmark"><span class="sr">第18回　</span>動名詞で「すること」を表す</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/18.pdf" target="_blank" rel="noopener" aria-label="第18回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch18" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">動作をひとまとまりにして主語や目的語にしよう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="19" data-key="助動詞 ＋ 主語 ＋ 動詞の原形 …？ 助動詞 May I Can you will carry" aria-labelledby="title19">
+  <div class="row">
+    <span class="num" aria-hidden="true">19</span>
+    <div class="name">
+      <p class="unit">Grammar 4<span class="pages">本誌 37–38 ページ</span></p>
+      <h3 id="title19"><a href="#19" class="bookmark"><span class="sr">第19回　</span>場面に合わせて助動詞を選ぶ</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/19.pdf" target="_blank" rel="noopener" aria-label="第19回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch19" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">誰が何をするのかを考えて助動詞を使い分けよう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="20" data-key="疑問詞 ＋ to ＋ 動詞の原形 疑問詞 不定詞 how to how to put up a tent where to put it when to leave" aria-labelledby="title20">
+  <div class="row">
+    <span class="num" aria-hidden="true">20</span>
+    <div class="name">
+      <p class="unit">Unit 5 Part 1<span class="pages">本誌 39–40 ページ</span></p>
+      <h3 id="title20"><a href="#20" class="bookmark"><span class="sr">第20回　</span>疑問詞と to で方法や場所を表す</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/20.pdf" target="_blank" rel="noopener" aria-label="第20回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch20" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">方法や場所を、文の中に組み込もう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="21" data-key="動詞 ＋ 人 ＋ 疑問詞 ＋ to ＋ 動詞の原形 疑問詞 不定詞 how to show me how to cut told us when to add taught me how to bake" aria-labelledby="title21">
+  <div class="row">
+    <span class="num" aria-hidden="true">21</span>
+    <div class="name">
+      <p class="unit">Unit 5 Part 2<span class="pages">本誌 41–42 ページ</span></p>
+      <h3 id="title21"><a href="#21" class="bookmark"><span class="sr">第21回　</span>人に方法や場所を教える</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/21.pdf" target="_blank" rel="noopener" aria-label="第21回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch21" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">教える相手と内容の順序をつかもう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="22" data-key="主語 ＋ be動詞 ＋ 形容詞 ＋ that ＋ 文 接続詞 感情 glad that were surprised that Are you sure that" aria-labelledby="title22">
+  <div class="row">
+    <span class="num" aria-hidden="true">22</span>
+    <div class="name">
+      <p class="unit">Unit 5 Read and Think 1–2<span class="pages">本誌 43–44 ページ</span></p>
+      <h3 id="title22"><a href="#22" class="bookmark"><span class="sr">第22回　</span>that で気持ちと理由をつなぐ</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/22.pdf" target="_blank" rel="noopener" aria-label="第22回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch22" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">気持ちを伝えてから、その理由を説明しよう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="23" data-key="比較級 ＋ than … ／ the ＋ 最上級 比較級 最上級 longer than the longest the heaviest" aria-labelledby="title23">
+  <div class="row">
+    <span class="num" aria-hidden="true">23</span>
+    <div class="name">
+      <p class="unit">Unit 6 Part 1<span class="pages">本誌 45–46 ページ</span></p>
+      <h3 id="title23"><a href="#23" class="bookmark"><span class="sr">第23回　</span>比較級と最上級の語尾</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/23.pdf" target="_blank" rel="noopener" aria-label="第23回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch23" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">二つを比べる言い方と、一番を表す言い方を使おう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="24" data-key="more … than ～ ／ the most … 比較級 最上級 more popular than the most popular Which is more popular" aria-labelledby="title24">
+  <div class="row">
+    <span class="num" aria-hidden="true">24</span>
+    <div class="name">
+      <p class="unit">Unit 6 Part 2<span class="pages">本誌 47–48 ページ</span></p>
+      <h3 id="title24"><a href="#24" class="bookmark"><span class="sr">第24回　</span>more と most で比べる</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/24.pdf" target="_blank" rel="noopener" aria-label="第24回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch24" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">形容詞の前に語を足して、比べた結果を表そう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="25" data-key="better than / the best / as…as 比較級 最上級 同等比較 原級 better than the best as sweet as" aria-labelledby="title25">
+  <div class="row">
+    <span class="num" aria-hidden="true">25</span>
+    <div class="name">
+      <p class="unit">Unit 6 Read and Think 1・2<span class="pages">本誌 49–50 ページ</span></p>
+      <h3 id="title25"><a href="#25" class="bookmark"><span class="sr">第25回　</span>好みや程度を比べる</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/25.pdf" target="_blank" rel="noopener" aria-label="第25回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch25" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">比べるものに合わせて、表現を使い分けよう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="26" data-key="how to get to … / 比較級 ＋ than 比較級 最上級 how to get to change at faster than" aria-labelledby="title26">
+  <div class="row">
+    <span class="num" aria-hidden="true">26</span>
+    <div class="name">
+      <p class="unit">Real Life English 6 / Grammar 5<span class="pages">本誌 51–52 ページ</span></p>
+      <h3 id="title26"><a href="#26" class="bookmark"><span class="sr">第26回　</span>乗りかえを聞いて経路を比べる</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/26.pdf" target="_blank" rel="noopener" aria-label="第26回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch26" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">道をたずねて、行き方の違いを伝えよう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="27" data-key="主語 ＋ be動詞 ＋ 過去分詞 受け身 受動態 is made are checked were painted" aria-labelledby="title27">
+  <div class="row">
+    <span class="num" aria-hidden="true">27</span>
+    <div class="name">
+      <p class="unit">Unit 7 Part 1<span class="pages">本誌 53–54 ページ</span></p>
+      <h3 id="title27"><a href="#27" class="bookmark"><span class="sr">第27回　</span>受け身で伝える「～される」</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/27.pdf" target="_blank" rel="noopener" aria-label="第27回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch27" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">ものを主語にして、何をされるか伝えよう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="28" data-key="be動詞 ＋ 主語 ＋ 過去分詞 …? 受け身 受動態 Are tickets sold they are Where was" aria-labelledby="title28">
+  <div class="row">
+    <span class="num" aria-hidden="true">28</span>
+    <div class="name">
+      <p class="unit">Unit 7 Part 2<span class="pages">本誌 55–56 ページ</span></p>
+      <h3 id="title28"><a href="#28" class="bookmark"><span class="sr">第28回　</span>受け身でたずねる</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/28.pdf" target="_blank" rel="noopener" aria-label="第28回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch28" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">されるかどうかや、その時や場所をたずねよう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="29" data-key="主語 ＋ be動詞 ＋ 過去分詞 ＋ by ＋ 人 受け身 受動態 by my sister were taken by her used by the art club" aria-labelledby="title29">
+  <div class="row">
+    <span class="num" aria-hidden="true">29</span>
+    <div class="name">
+      <p class="unit">Unit 7 Read and Think 1<span class="pages">本誌 57–58 ページ</span></p>
+      <h3 id="title29"><a href="#29" class="bookmark"><span class="sr">第29回　</span>by で動作をした人を示す</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/29.pdf" target="_blank" rel="noopener" aria-label="第29回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch29" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">作品を主語にして、作った人を紹介しよう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="30" data-key="主語 ＋ 助動詞 ＋ be ＋ 過去分詞 受け身 受動態 can be moved will be built must be cleaned" aria-labelledby="title30">
+  <div class="row">
+    <span class="num" aria-hidden="true">30</span>
+    <div class="name">
+      <p class="unit">Unit 7 Read and Think 2<span class="pages">本誌 59–60 ページ</span></p>
+      <h3 id="title30"><a href="#30" class="bookmark"><span class="sr">第30回　</span>助動詞と受け身を組み合わせる</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/30.pdf" target="_blank" rel="noopener" aria-label="第30回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch30" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">できることや決まりを、ものを主語にして伝えよう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="31" data-key="I&#x27;m looking for … / be ＋ 過去分詞 受け身 受動態 looking for was this cup made by a local artist" aria-labelledby="title31">
+  <div class="row">
+    <span class="num" aria-hidden="true">31</span>
+    <div class="name">
+      <p class="unit">Real Life English 7 / Grammar 6<span class="pages">本誌 61–62 ページ</span></p>
+      <h3 id="title31"><a href="#31" class="bookmark"><span class="sr">第31回　</span>買い物と受け身の復習</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/31.pdf" target="_blank" rel="noopener" aria-label="第31回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch31" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">探している品を伝え、作られた場所を聞こう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+<article id="32" data-key="疑問詞のまとまり／人と物／理由を表す節 復習 文法 What music gave me a guitar because I had a concert" aria-labelledby="title32">
+  <div class="row">
+    <span class="num" aria-hidden="true">32</span>
+    <div class="name">
+      <p class="unit">１・２年の復習<span class="pages">本誌 63–64 ページ</span></p>
+      <h3 id="title32"><a href="#32" class="bookmark"><span class="sr">第32回　</span>語順の総復習</a></h3>
+    </div>
+    <div class="actions">
+      <a class="btn pdf" href="pdf/32.pdf" target="_blank" rel="noopener" aria-label="第32回のプリントを開く（PDF）"><svg aria-hidden="true"><use href="#sheet"/></svg>プリント</a>
+    </div>
+  </div>
+  <div class="watch" id="watch32" hidden>
+    <div class="video"></div>
+    <div class="info">
+      <p class="prompt">語をまとまりに分けて、正しい順に並べよう。</p>
+      <button class="close" type="button">閉じる</button>
+    </div>
+  </div>
+</article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>浜島書店『基本文マスター32』中２英語 NEW HORIZON 対応版に沿って、academia が作成した自主学習用教材です。</p>
+    <p>ページ番号はワーク本誌のものです。</p>
+    <a href="../">公開教材一覧に戻る</a>
+  </div>
+</footer>
+<script>
+'use strict';
+const lessons = [...document.querySelectorAll('article')];
+const search = document.querySelector('#search');
+const scope = document.querySelector('#scope');
+const count = document.querySelector('#count');
+const empty = document.querySelector('#empty');
+const norm = s => s.normalize('NFKC').toLowerCase().replace(/[\s・-]+/gu, '');
+let current = null;
+
+function hide() {
+  if (!current) return;
+  const el = current;
+  const video = el.querySelector('video');
+  if (video) {
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+    video.remove();
+  }
+  el.querySelector('.watch').hidden = true;
+  el.querySelector('.bookmark').setAttribute('aria-expanded', 'false');
+  el.classList.remove('selected');
+  current = null;
+}
+
+function clearHash() {
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+}
+
+function filter() {
+  const value = search.value.normalize('NFKC').trim();
+  const page = value.match(/^(?:p\.?\s*|本誌\s*)(\d{1,2})(?:ページ)?$/i);
+  const number = value.match(/^(?:第)?(\d{1,2})(?:回)?$/);
+  const terms = value.split(/\s+/).map(norm);
+  let found = 0;
+  for (const el of lessons) {
+    const pageRange = el.querySelector('.pages').textContent.match(/\d+/g).map(Number);
+    const contains = page ? +page[1] >= pageRange[0] && +page[1] <= pageRange[pageRange.length - 1]
+      : number ? +el.id === +number[1]
+      : terms.every(x => el.searchWords.includes(x));
+    el.hidden = !(contains && (scope.value === '' || scope.value === el.group));
+    if (!el.hidden) found++;
+  }
+  if (current && current.hidden) {hide(); clearHash();}
+  count.textContent = found + ' 件';
+  empty.hidden = !!found;
+}
+
+function reset() {search.value = ''; scope.value = ''; filter();}
+
+function openLesson(el, play, scroll) {
+  if (el.hidden) reset();
+  if (current !== el) {
+    hide();
+    current = el;
+    el.classList.add('selected');
+    el.querySelector('.watch').hidden = false;
+    const btn = el.querySelector('.play');
+    el.querySelector('.bookmark').setAttribute('aria-expanded', 'true');
+    if (btn) {
+      const video = document.createElement('video');
+      video.controls = true;
+      video.playsInline = true;
+      video.preload = 'metadata';
+      video.setAttribute('aria-label', el.querySelector('h3').textContent + ' ' + btn.textContent);
+      video.src = btn.href;
+      el.querySelector('.video').append(video);
+    }
+  }
+  const video = el.querySelector('video');
+  if (play && video) {
+    video.play().catch(() => {});  // Native controls remain usable without autoplay.
+    video.focus({preventScroll: true});
+  }
+  if (scroll) el.scrollIntoView({block: 'start'});
+}
+
+function restore() {
+  const el = lessons.find(row => '#' + row.id === location.hash);
+  if (el) openLesson(el, false, true);
+  else hide();
+}
+
+for (const el of lessons) {
+  const title = el.querySelector('.bookmark');
+  const unit = el.querySelector('.unit').firstChild.textContent;
+  el.searchWords = norm([el.id, title.textContent, unit, el.dataset.key, el.querySelector('.prompt').textContent].join(' '));
+  el.group = (unit.match(/^Unit\s*([1-7])\b/i) || [null, 'other'])[1];
+  const btn = el.querySelector('.play');
+  title.setAttribute('aria-controls', 'watch' + el.id);
+  title.setAttribute('aria-expanded', 'false');
+  for (const trigger of [btn, title].filter(Boolean)) {
+    trigger.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || event.button !== 0) return;
+      event.preventDefault();
+      if (location.hash !== '#' + el.id) history.pushState(null, '', '#' + el.id);
+      openLesson(el, trigger === btn, true);
+    });
+  }
+  el.querySelector('.close').addEventListener('click', () => {
+    hide(); clearHash(); (btn || title).focus();
+  });
+}
+search.addEventListener('input', filter);
+scope.addEventListener('change', filter);
+document.querySelector('#reset').addEventListener('click', () => {reset(); search.focus();});
+window.addEventListener('hashchange', restore);
+document.querySelector('.filters').hidden = false;
+filter();
+restore();
+</script>
+</body>
+</html>

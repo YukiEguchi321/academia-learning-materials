@@ -2,12 +2,28 @@
   "id": "EN32-12",
   "number": 12,
   "Q1": "done",
-  "Q2": "queued",
-  "Q3": "queued",
+  "Q2": "done",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 3 Part 2",
   "title": "気持ちの理由を表す to",
   "pages": "23–24",
   "lesson": "lessons/12.json",
   "voice": "Charon",
-  "model": "gemini-3.8-flash-lite-tts"
+  "model": "gemini-3.8-flash-lite-tts",
+  "pdf": "pdf/12.pdf",
+  "pdf_sha256": "fb73e5ec206fe27822306c39c20de261397350ed79bfff044f6215aaa28b4f39",
+  "preview": "preview/12.mp4",
+  "preview_seconds": 159.458,
+  "preview_sha256": "0e8aa1e4bdb83255436c5dc6b7b0daf21beb6b424261192ef55374a9570fd261",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.5": "基本文",
+    "38.667": "ここに注意",
+    "44.25": "覚えたかな",
+    "62.583": "１　選ぶ",
+    "85.083": "２　並べかえ",
+    "110.333": "３　英作文",
+    "135.958": "自分のことを伝える",
+    "153.125": "学校ワークへ"
+  }
 }
