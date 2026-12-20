@@ -3,7 +3,7 @@
   "number": 31,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Real Life English 7 / Grammar 6",
   "title": "買い物と受け身の復習",
   "pages": "61–62",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/31.pdf",
-  "pdf_sha256": "1b459837f9a21577d9bf322828561455493caf6e90240f0ac538b5ec32983597"
+  "pdf_sha256": "1b459837f9a21577d9bf322828561455493caf6e90240f0ac538b5ec32983597",
+  "preview": "preview/31.mp4",
+  "preview_seconds": 162.958,
+  "preview_sha256": "05cffcdcc15b2ae4b6e8554812e1cd4779cf288912fa807faf9a7487d0cfa944",
+  "preview_chapters": {
+    "0.0": "導入",
+    "9.375": "基本文",
+    "41.417": "ここに注意",
+    "47.292": "覚えたかな",
+    "66.167": "１　選ぶ",
+    "87.375": "２　並べかえ",
+    "112.292": "３　英作文",
+    "138.833": "自分のことを伝える",
+    "156.625": "学校ワークへ"
+  }
 }

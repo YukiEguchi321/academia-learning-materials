@@ -3,7 +3,7 @@
   "number": 20,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 5 Part 1",
   "title": "疑問詞と to で方法や場所を表す",
   "pages": "39–40",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/20.pdf",
-  "pdf_sha256": "49b00540b6ae6987fd69cad3a643dc944bbf1d24b8212d3943c8492332f0ad47"
+  "pdf_sha256": "49b00540b6ae6987fd69cad3a643dc944bbf1d24b8212d3943c8492332f0ad47",
+  "preview": "preview/20.mp4",
+  "preview_seconds": 159.708,
+  "preview_sha256": "b0e386838ba55a94d3bd6d4aa36eecef3a710291e39b16885a086fb6f182f330",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.625": "基本文",
+    "38.625": "ここに注意",
+    "45.25": "覚えたかな",
+    "63.708": "１　選ぶ",
+    "84.292": "２　並べかえ",
+    "109.333": "３　英作文",
+    "135.5": "自分のことを伝える",
+    "153.375": "学校ワークへ"
+  }
 }

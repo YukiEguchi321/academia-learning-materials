@@ -3,7 +3,7 @@
   "number": 32,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "１・２年の復習",
   "title": "語順の総復習",
   "pages": "63–64",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/32.pdf",
-  "pdf_sha256": "9724faa7ca64292eabb2b298ec5a3bbe31069457dab9e1cbcc68f18d7fe4cd9b"
+  "pdf_sha256": "9724faa7ca64292eabb2b298ec5a3bbe31069457dab9e1cbcc68f18d7fe4cd9b",
+  "preview": "preview/32.mp4",
+  "preview_seconds": 161.333,
+  "preview_sha256": "fa8ef1d75a6a6d078c15e5d2f3e66511d1239fc565dba0cb749fcff855055909",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.333": "基本文",
+    "38.458": "ここに注意",
+    "44.208": "覚えたかな",
+    "63.375": "１　選ぶ",
+    "85.875": "２　並べかえ",
+    "110.667": "３　英作文",
+    "137.958": "自分のことを伝える",
+    "155.0": "学校ワークへ"
+  }
 }

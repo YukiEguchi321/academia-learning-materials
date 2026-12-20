@@ -3,7 +3,7 @@
   "number": 21,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 5 Part 2",
   "title": "人に方法や場所を教える",
   "pages": "41–42",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/21.pdf",
-  "pdf_sha256": "2f59a6dda4aacc52c717df0ce9679dc0eb9fecef884be2ff29a8ce209bbb06df"
+  "pdf_sha256": "2f59a6dda4aacc52c717df0ce9679dc0eb9fecef884be2ff29a8ce209bbb06df",
+  "preview": "preview/21.mp4",
+  "preview_seconds": 167.167,
+  "preview_sha256": "8d9a5e08eca8f3a56f210a48a4e119a2a2a20294d53959cf02e1f9f9069e3eed",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.5": "基本文",
+    "41.0": "ここに注意",
+    "47.333": "覚えたかな",
+    "65.958": "１　選ぶ",
+    "88.458": "２　並べかえ",
+    "115.292": "３　英作文",
+    "142.625": "自分のことを伝える",
+    "160.833": "学校ワークへ"
+  }
 }

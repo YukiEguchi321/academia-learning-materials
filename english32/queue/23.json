@@ -3,7 +3,7 @@
   "number": 23,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 6 Part 1",
   "title": "比較級と最上級の語尾",
   "pages": "45–46",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/23.pdf",
-  "pdf_sha256": "a84a06d3216c6fb06043c07334d0e44533c76ccbcaf6f3e3a76ccb7da4df5a72"
+  "pdf_sha256": "a84a06d3216c6fb06043c07334d0e44533c76ccbcaf6f3e3a76ccb7da4df5a72",
+  "preview": "preview/23.mp4",
+  "preview_seconds": 165.042,
+  "preview_sha256": "e28ed23d624c83b3fd1d60e1d6c3ca3bba13263c2102796de72c791b62a71714",
+  "preview_chapters": {
+    "0.0": "導入",
+    "9.958": "基本文",
+    "42.625": "ここに注意",
+    "49.083": "覚えたかな",
+    "67.833": "１　選ぶ",
+    "89.667": "２　並べかえ",
+    "114.75": "３　英作文",
+    "140.958": "自分のことを伝える",
+    "158.708": "学校ワークへ"
+  }
 }

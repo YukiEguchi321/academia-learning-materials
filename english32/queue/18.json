@@ -3,7 +3,7 @@
   "number": 18,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 4 Read and Think 1–2",
   "title": "動名詞で「すること」を表す",
   "pages": "35–36",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/18.pdf",
-  "pdf_sha256": "46de7140b06fbed1d644ecc49361c84e5585e701e20b44118143fcd98d34c080"
+  "pdf_sha256": "46de7140b06fbed1d644ecc49361c84e5585e701e20b44118143fcd98d34c080",
+  "preview": "preview/18.mp4",
+  "preview_seconds": 156.667,
+  "preview_sha256": "a0b19d73d0b29895626565e157ab9e0c250f5d8687ac2003af3dcb07c9200460",
+  "preview_chapters": {
+    "0.0": "導入",
+    "9.083": "基本文",
+    "37.083": "ここに注意",
+    "43.25": "覚えたかな",
+    "61.708": "１　選ぶ",
+    "82.667": "２　並べかえ",
+    "108.333": "３　英作文",
+    "134.375": "自分のことを伝える",
+    "150.333": "学校ワークへ"
+  }
 }

@@ -3,7 +3,7 @@
   "number": 28,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 7 Part 2",
   "title": "受け身でたずねる",
   "pages": "55–56",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/28.pdf",
-  "pdf_sha256": "e2f500e05a8bfa12b6d97b5074e24e68ed86df0d91005a829460203cab1aca75"
+  "pdf_sha256": "e2f500e05a8bfa12b6d97b5074e24e68ed86df0d91005a829460203cab1aca75",
+  "preview": "preview/28.mp4",
+  "preview_seconds": 155.375,
+  "preview_sha256": "22f37322b8ffaae693ad5b2f182d7558314ee454a4c2deea95b44666376547b6",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.667": "基本文",
+    "35.75": "ここに注意",
+    "41.917": "覚えたかな",
+    "60.25": "１　選ぶ",
+    "81.458": "２　並べかえ",
+    "106.167": "３　英作文",
+    "131.625": "自分のことを伝える",
+    "149.042": "学校ワークへ"
+  }
 }

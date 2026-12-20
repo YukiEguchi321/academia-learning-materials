@@ -3,7 +3,7 @@
   "number": 25,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 6 Read and Think 1・2",
   "title": "好みや程度を比べる",
   "pages": "49–50",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/25.pdf",
-  "pdf_sha256": "7ef69950aa45d9d5320d1efa02e58d368444c3e459abfc7268475e1fe00c3585"
+  "pdf_sha256": "7ef69950aa45d9d5320d1efa02e58d368444c3e459abfc7268475e1fe00c3585",
+  "preview": "preview/25.mp4",
+  "preview_seconds": 161.917,
+  "preview_sha256": "03b5fb8f7bd7b674db512a160ec63da1410a1fcd82ab4415b0cbcfe5ff0ebea2",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.333": "基本文",
+    "40.25": "ここに注意",
+    "46.708": "覚えたかな",
+    "65.167": "１　選ぶ",
+    "86.25": "２　並べかえ",
+    "111.75": "３　英作文",
+    "138.583": "自分のことを伝える",
+    "155.583": "学校ワークへ"
+  }
 }

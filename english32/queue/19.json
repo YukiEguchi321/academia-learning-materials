@@ -3,7 +3,7 @@
   "number": 19,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Grammar 4",
   "title": "場面に合わせて助動詞を選ぶ",
   "pages": "37–38",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/19.pdf",
-  "pdf_sha256": "7f25a2a75041bbec8d1f3e30bdc4eeae6586e97c5b2aea9965f3c99a236964d3"
+  "pdf_sha256": "7f25a2a75041bbec8d1f3e30bdc4eeae6586e97c5b2aea9965f3c99a236964d3",
+  "preview": "preview/19.mp4",
+  "preview_seconds": 154.375,
+  "preview_sha256": "3db2f4a8a5771bd76dc5335909160278cb313a044096d40262559d71c0111602",
+  "preview_chapters": {
+    "0.0": "導入",
+    "9.792": "基本文",
+    "37.042": "ここに注意",
+    "43.083": "覚えたかな",
+    "60.958": "１　選ぶ",
+    "81.5": "２　並べかえ",
+    "105.958": "３　英作文",
+    "131.333": "自分のことを伝える",
+    "148.042": "学校ワークへ"
+  }
 }

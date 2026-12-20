@@ -3,7 +3,7 @@
   "number": 24,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 6 Part 2",
   "title": "more と most で比べる",
   "pages": "47–48",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/24.pdf",
-  "pdf_sha256": "3d5b803df3214eef8f35ed88acbcf1a5f40e97968f3c313e2d984f2ad2ab84cb"
+  "pdf_sha256": "3d5b803df3214eef8f35ed88acbcf1a5f40e97968f3c313e2d984f2ad2ab84cb",
+  "preview": "preview/24.mp4",
+  "preview_seconds": 168.667,
+  "preview_sha256": "fb3289be39677afec65957219d208e7658dcf1633346fb878def1dd531421643",
+  "preview_chapters": {
+    "0.0": "導入",
+    "9.083": "基本文",
+    "44.417": "ここに注意",
+    "50.583": "覚えたかな",
+    "69.208": "１　選ぶ",
+    "92.042": "２　並べかえ",
+    "118.917": "３　英作文",
+    "144.583": "自分のことを伝える",
+    "162.333": "学校ワークへ"
+  }
 }

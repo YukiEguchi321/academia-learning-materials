@@ -3,7 +3,7 @@
   "number": 29,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 7 Read and Think 1",
   "title": "by で動作をした人を示す",
   "pages": "57–58",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/29.pdf",
-  "pdf_sha256": "759430b0fe4aff85f658d5fe8faec7878f82885b4f2ba788f894e96388cb345a"
+  "pdf_sha256": "759430b0fe4aff85f658d5fe8faec7878f82885b4f2ba788f894e96388cb345a",
+  "preview": "preview/29.mp4",
+  "preview_seconds": 161.708,
+  "preview_sha256": "ec040cb7b00cf7842ca39c27a855a2d9a59f87f622d244afc0601e7c9aa5f898",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.792": "基本文",
+    "39.917": "ここに注意",
+    "46.25": "覚えたかな",
+    "64.708": "１　選ぶ",
+    "86.625": "２　並べかえ",
+    "111.375": "３　英作文",
+    "137.75": "自分のことを伝える",
+    "155.375": "学校ワークへ"
+  }
 }

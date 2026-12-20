@@ -3,7 +3,7 @@
   "number": 27,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 7 Part 1",
   "title": "受け身で伝える「～される」",
   "pages": "53–54",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/27.pdf",
-  "pdf_sha256": "2e297c456ce80d4cda4e858abcc9ccd4a330fa5301be30d1bd32cbee3ac671d3"
+  "pdf_sha256": "2e297c456ce80d4cda4e858abcc9ccd4a330fa5301be30d1bd32cbee3ac671d3",
+  "preview": "preview/27.mp4",
+  "preview_seconds": 157.417,
+  "preview_sha256": "3fbc3ea3b434866000e67f6c19b45308bb4260e67b696bfc099691a5f89356e2",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.958": "基本文",
+    "38.417": "ここに注意",
+    "44.583": "覚えたかな",
+    "62.625": "１　選ぶ",
+    "83.667": "２　並べかえ",
+    "108.583": "３　英作文",
+    "134.083": "自分のことを伝える",
+    "151.083": "学校ワークへ"
+  }
 }

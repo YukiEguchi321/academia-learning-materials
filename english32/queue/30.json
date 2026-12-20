@@ -3,7 +3,7 @@
   "number": 30,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 7 Read and Think 2",
   "title": "助動詞と受け身を組み合わせる",
   "pages": "59–60",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/30.pdf",
-  "pdf_sha256": "0919c4036d626e4e03737e762f00715cc8fe522f9938dd3371bb8f879686cba6"
+  "pdf_sha256": "0919c4036d626e4e03737e762f00715cc8fe522f9938dd3371bb8f879686cba6",
+  "preview": "preview/30.mp4",
+  "preview_seconds": 159.375,
+  "preview_sha256": "53cde993fe0053904b9f81a11ac25dd38b69b6a21f028c0aedd96f2c4d010d77",
+  "preview_chapters": {
+    "0.0": "導入",
+    "9.375": "基本文",
+    "39.708": "ここに注意",
+    "45.583": "覚えたかな",
+    "64.333": "１　選ぶ",
+    "85.792": "２　並べかえ",
+    "110.833": "３　英作文",
+    "136.333": "自分のことを伝える",
+    "153.042": "学校ワークへ"
+  }
 }

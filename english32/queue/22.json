@@ -3,7 +3,7 @@
   "number": 22,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Unit 5 Read and Think 1–2",
   "title": "that で気持ちと理由をつなぐ",
   "pages": "43–44",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/22.pdf",
-  "pdf_sha256": "34004611eb5abf9bc35bec527d7f681fbf4f42b0e4a834ce2d0fe409fe01b411"
+  "pdf_sha256": "34004611eb5abf9bc35bec527d7f681fbf4f42b0e4a834ce2d0fe409fe01b411",
+  "preview": "preview/22.mp4",
+  "preview_seconds": 166.0,
+  "preview_sha256": "84d42e1d7f66d78e5f33a934143b7d65b90c2259680269ac9ba6e15829778614",
+  "preview_chapters": {
+    "0.0": "導入",
+    "9.667": "基本文",
+    "42.333": "ここに注意",
+    "47.667": "覚えたかな",
+    "66.417": "１　選ぶ",
+    "88.958": "２　並べかえ",
+    "114.333": "３　英作文",
+    "142.042": "自分のことを伝える",
+    "159.667": "学校ワークへ"
+  }
 }

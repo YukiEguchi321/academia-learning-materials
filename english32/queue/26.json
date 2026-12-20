@@ -3,7 +3,7 @@
   "number": 26,
   "Q1": "done",
   "Q2": "done",
-  "Q3": "queued",
+  "Q3": "waiting_for_gemini",
   "unit": "Real Life English 6 / Grammar 5",
   "title": "乗りかえを聞いて経路を比べる",
   "pages": "51–52",
@@ -11,5 +11,19 @@
   "voice": "Charon",
   "model": "gemini-3.8-flash-lite-tts",
   "pdf": "pdf/26.pdf",
-  "pdf_sha256": "55b16fa0f458ce7bbeb17465dc6b897ad2edde0ee6c0b5dd41e0001739c3070f"
+  "pdf_sha256": "55b16fa0f458ce7bbeb17465dc6b897ad2edde0ee6c0b5dd41e0001739c3070f",
+  "preview": "preview/26.mp4",
+  "preview_seconds": 165.75,
+  "preview_sha256": "5a737e53058dd192ccdf8795951d51acc1753857adc5fc0dc674ad4d0281cb82",
+  "preview_chapters": {
+    "0.0": "導入",
+    "8.625": "基本文",
+    "42.208": "ここに注意",
+    "48.25": "覚えたかな",
+    "66.875": "１　選ぶ",
+    "89.708": "２　並べかえ",
+    "115.417": "３　英作文",
+    "140.583": "自分のことを伝える",
+    "159.417": "学校ワークへ"
+  }
 }

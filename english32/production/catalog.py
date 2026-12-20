@@ -427,3 +427,22 @@ if __name__ == '__main__':
     html = TEMPLATE.replace('@HASH@', digest).replace('@INTRO@', intro).replace('@BUNDLE@', bundle).replace('@CARDS@', cards)
     html = '\n'.join(line for line in html.splitlines() if line.strip()) + '\n'
     (ROOT / 'index.html').write_text(html.replace('@APP@', SCRIPT), encoding='utf-8', newline='\n')
+    # Keep direct download links usable from the repository browser.
+    book = ROOT / 'README.md'
+    header = '## 回別ファイル'
+    rows = [book.read_text().split(header)[0].rstrip(), '', header, '',
+            '回と制作記録 | 本誌 | テーマ | プリント | 映像 | 音声',
+            ':---: | :---: | :--- | :---: | :---: | :---:']
+    for n in range(1, 33):
+        code = f'{n:02}'
+        q = json.loads((ROOT/f'queue/{code}.json').read_text())
+        media = 'movie' if q['Q3']=='done' else 'preview'
+        label = '音声付き' if media=='movie' else '字幕版'
+        state = '収録済み' if media=='movie' else '収録待ち'
+        video = '準備中'
+        if media in q and available(q[media]):
+            mins, secs = divmod(int(q[media+'_seconds']+.5), 60)
+            video = f"[{label} {mins}:{secs:02}]({q[media]})"
+        pdf = f"[PDF](pdf/{code}.pdf)" if available(f'pdf/{code}.pdf') else '準備中'
+        rows.append(f"[{code}](queue/{code}.json) | {q['pages']} | {q['title']} | {pdf} | {video} | {state}")
+    book.write_text('\n'.join(rows)+'\n')
