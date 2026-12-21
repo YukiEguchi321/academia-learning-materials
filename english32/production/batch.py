@@ -48,26 +48,56 @@ def score(samples, line):
 
 
 def split(pcm, lines):
+    """Find a monotone assignment of pauses with plausible line durations."""
     samples = np.frombuffer(pcm, dtype='<i2')
     hop = r.RATE // 100
     rms = np.sqrt(np.mean(samples[:samples.size//hop*hop].astype(float).reshape(-1, hop)**2, axis=1))
     active = np.flatnonzero(rms > max(45, np.percentile(rms, 95)*.022))
-    gaps = sorted(((b-a-1, a+1, b) for a, b in zip(active, active[1:])
-                   if b-a > 16), reverse=True)
+    gaps = [(int(a)+1, int(b)) for a, b in zip(active, active[1:]) if b-a > 12]
     if len(gaps) < len(lines)-1 or not len(active):
         raise r.RecordingError('Insufficient pauses for batch split')
-    edges = [(0, int(active[0]))]
-    edges.extend(sorted((int(a), int(b)) for _, a, b in gaps[:len(lines)-1]))
-    edges.append((int(active[-1])+1, len(rms)))
+    edges = [(0, int(active[0])), *gaps, (int(active[-1])+1, len(rms))]
+    durations = []
+    for line in lines:
+        text = line['voice']
+        length = len(normalize(text, line['lang']))
+        if line['lang'] == 'ja':
+            durations.append(10*length+13*sum(text.count(c) for c in '、。')+12)
+        else:
+            durations.append(5.5*length+40)
+    # Estimate overall speech rate after removing the longest inter-line gaps.
+    pauses = sorted((b-a for a, b in gaps), reverse=True)
+    scale = (int(active[-1])-int(active[0])+1-sum(pauses[:len(lines)-1])) / sum(durations)
+    states = {0: (0.0, [0])}
+    for i, duration in enumerate(durations):
+        remaining = len(lines)-1-i
+        paths = {}
+        for j, (cost, path) in states.items():
+            for k in range(j+1, len(edges)-remaining):
+                if not remaining and k != len(edges)-1:
+                    continue
+                span = edges[k][0]-edges[j][1]
+                if span > 1950:
+                    break
+                if span < 22:
+                    continue
+                pause = min(edges[k][1]-edges[k][0], 95)
+                weight = (np.log(span/(duration*scale))/.25)**2 - pause*.06
+                if k not in paths or paths[k][0] > cost + weight:
+                    paths[k] = (cost + weight, path+[k])
+        states = paths
+    if not states:
+        raise r.RecordingError('Cannot align take to script')
+    chosen = [edges[k] for k in states[len(edges)-1][1]]
     report = []
-    for line, (prev, start), (end, nxt) in zip(lines, edges, edges[1:]):
+    for line, (prev, start), (end, nxt) in zip(lines, chosen, chosen[1:]):
         left = max((prev+start)//2, start-14)*hop
         right = min((end+nxt)//2, end+18)*hop
         clip = samples[left:right]
         if len(clip) < .4*r.RATE or len(clip) > 20*r.RATE:
             raise r.RecordingError('Unexpected clip length')
         heard, similarity = score(clip, line)
-        report.append(dict(lang=line["lang"], audio=line['audio'], start=left, end=right,
+        report.append(dict(lang=line['lang'], audio=line['audio'], start=left, end=right,
                            heard=heard, similarity=similarity))
     return report
 
