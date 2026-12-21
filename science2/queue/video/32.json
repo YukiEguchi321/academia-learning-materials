@@ -15,17 +15,30 @@
   "lesson": "lessons/32.json",
   "output": "video/32.mp4",
   "status": "done",
-  "input_sha256": "b348199fb5a0c4e7c36961850a0fdfab38516c4cffe811576a01317f5ceb3932",
-  "sha256": "726faba75f81d43e99f9f8ec3816e6dca4e73d2b24febe852a8142ddf733133b",
-  "seconds": 80.4,
+  "input_sha256": "1b39d741ab1f2006cfec7f287144ab006c1da251e4fd1d9a86b46e9fb495f2b7",
+  "sha256": "934f19ae4e04014e172c22e1efc89a26229fc3e5d17399d9d9d938df15a9c9f0",
+  "seconds": 92.8,
   "chapters": [
     0.0,
-    7.2,
-    18.7,
-    30.6,
-    41.1,
-    52.5,
-    68.1
+    8.2,
+    21.2,
+    34.8,
+    46.8,
+    60.8,
+    77.4
   ],
-  "voice": "VOICEVOX:四国めたん"
+  "voice": "Gemini 3.8 Flash-Lite TTS  /  Charon",
+  "model": "gemini-3.8-flash-lite-tts",
+  "speaker": "Charon",
+  "take_sha256": "c3d35467c4d2aec7748975c5d5831bea3c4940024f1edf63a32f4a816c275236",
+  "request_sha256": "0656e6d40ad4c558b978357cd457a1803fadd99cb44899be08c7e9c092ee094f",
+  "similarities": [
+    1.0,
+    1.0,
+    1.0,
+    0.9796,
+    0.95,
+    1.0,
+    1.0
+  ]
 }
