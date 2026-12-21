@@ -14,5 +14,8 @@
   ],
   "lesson": "lessons/04.json",
   "output": "print/04.pdf",
-  "status": "queued"
+  "status": "done",
+  "input_sha256": "08e89af76ad21ab3dfdf71b8821a175c0f48f6336faf16db9f31b5f24e4fb16e",
+  "sha256": "50c5f0681d4e4693b6dcde1b267a9fe1671ade8247a2578fdd4b9b2fd7f5d5f3",
+  "pages": 2
 }
