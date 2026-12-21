@@ -14,5 +14,18 @@
   ],
   "lesson": "lessons/04.json",
   "output": "video/04.mp4",
-  "status": "queued"
+  "status": "done",
+  "input_sha256": "742869d6fd299348ec5a7faef405fd3e6f7e1be33a4ea4c3dfc3a447bc5c78dc",
+  "sha256": "075eb03baabcf3901fbf1742516c4d1efea610ae3919897890c61638f36d5089",
+  "seconds": 75.4,
+  "chapters": [
+    0.0,
+    4.9,
+    14.7,
+    25.5,
+    36.3,
+    49.4,
+    63.8
+  ],
+  "voice": "VOICEVOX:四国めたん"
 }
