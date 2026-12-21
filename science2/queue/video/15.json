@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-VIDEO-15",
+  "sequence": 15,
+  "unit": "D",
+  "subject": "生物のからだ",
+  "topic": "用語　6～11",
+  "book_pages": [
+    29,
+    30
+  ],
+  "pdf_pages": [
+    30,
+    31
+  ],
+  "lesson": "lessons/15.json",
+  "output": "video/15.mp4",
+  "status": "queued"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-PRINT-21",
+  "sequence": 21,
+  "unit": "15",
+  "subject": "気象と天気",
+  "topic": "大気の動きと日本の天気（1）",
+  "book_pages": [
+    41,
+    42
+  ],
+  "pdf_pages": [
+    42,
+    43
+  ],
+  "lesson": "lessons/21.json",
+  "output": "print/21.pdf",
+  "status": "queued"
+}

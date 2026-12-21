@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-PRINT-01",
+  "sequence": 1,
+  "unit": "1",
+  "subject": "化学変化",
+  "topic": "物質のなり立ち",
+  "book_pages": [
+    1,
+    2
+  ],
+  "pdf_pages": [
+    2,
+    3
+  ],
+  "lesson": "lessons/01.json",
+  "output": "print/01.pdf",
+  "status": "queued"
+}

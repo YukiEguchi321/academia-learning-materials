@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-VIDEO-28",
+  "sequence": 28,
+  "unit": "19",
+  "subject": "電流と磁界",
+  "topic": "電気エネルギー",
+  "book_pages": [
+    55,
+    56
+  ],
+  "pdf_pages": [
+    56,
+    57
+  ],
+  "lesson": "lessons/28.json",
+  "output": "video/28.mp4",
+  "status": "queued"
+}

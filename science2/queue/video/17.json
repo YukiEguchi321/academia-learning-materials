@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-VIDEO-17",
+  "sequence": 17,
+  "unit": "12",
+  "subject": "気象と天気",
+  "topic": "気象の観測、大気圧と圧力",
+  "book_pages": [
+    33,
+    34
+  ],
+  "pdf_pages": [
+    34,
+    35
+  ],
+  "lesson": "lessons/17.json",
+  "output": "video/17.mp4",
+  "status": "queued"
+}

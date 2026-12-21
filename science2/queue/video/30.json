@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-VIDEO-30",
+  "sequence": 30,
+  "unit": "20",
+  "subject": "電流と磁界",
+  "topic": "静電気と電流",
+  "book_pages": [
+    59,
+    60
+  ],
+  "pdf_pages": [
+    60,
+    61
+  ],
+  "lesson": "lessons/30.json",
+  "output": "video/30.mp4",
+  "status": "queued"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-PRINT-25",
+  "sequence": 25,
+  "unit": "H",
+  "subject": "電流と磁界",
+  "topic": "作図・計算　回路図、回路と電流・電圧",
+  "book_pages": [
+    49,
+    50
+  ],
+  "pdf_pages": [
+    50,
+    51
+  ],
+  "lesson": "lessons/25.json",
+  "output": "print/25.pdf",
+  "status": "queued"
+}

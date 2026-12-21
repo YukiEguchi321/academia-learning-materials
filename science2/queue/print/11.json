@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-PRINT-11",
+  "sequence": 11,
+  "unit": "8",
+  "subject": "生物のからだ",
+  "topic": "植物のからだと蒸散",
+  "book_pages": [
+    21,
+    22
+  ],
+  "pdf_pages": [
+    22,
+    23
+  ],
+  "lesson": "lessons/11.json",
+  "output": "print/11.pdf",
+  "status": "queued"
+}

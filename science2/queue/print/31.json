@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-PRINT-31",
+  "sequence": 31,
+  "unit": "21",
+  "subject": "電流と磁界",
+  "topic": "電流と磁界",
+  "book_pages": [
+    61,
+    62
+  ],
+  "pdf_pages": [
+    62,
+    63
+  ],
+  "lesson": "lessons/31.json",
+  "output": "print/31.pdf",
+  "status": "queued"
+}

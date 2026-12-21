@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-VIDEO-24",
+  "sequence": 24,
+  "unit": "17",
+  "subject": "電流と磁界",
+  "topic": "回路と電流・電圧",
+  "book_pages": [
+    47,
+    48
+  ],
+  "pdf_pages": [
+    48,
+    49
+  ],
+  "lesson": "lessons/24.json",
+  "output": "video/24.mp4",
+  "status": "queued"
+}

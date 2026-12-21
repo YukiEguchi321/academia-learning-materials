@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-VIDEO-03",
+  "sequence": 3,
+  "unit": "3",
+  "subject": "化学変化",
+  "topic": "酸素がかかわる化学変化",
+  "book_pages": [
+    5,
+    6
+  ],
+  "pdf_pages": [
+    6,
+    7
+  ],
+  "lesson": "lessons/03.json",
+  "output": "video/03.mp4",
+  "status": "queued"
+}

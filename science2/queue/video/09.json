@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-VIDEO-09",
+  "sequence": 9,
+  "unit": "6",
+  "subject": "生物のからだ",
+  "topic": "生物と細胞",
+  "book_pages": [
+    17,
+    18
+  ],
+  "pdf_pages": [
+    18,
+    19
+  ],
+  "lesson": "lessons/09.json",
+  "output": "video/09.mp4",
+  "status": "queued"
+}

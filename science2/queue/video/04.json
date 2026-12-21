@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-VIDEO-04",
+  "sequence": 4,
+  "unit": "A",
+  "subject": "化学変化",
+  "topic": "要点　化学式・化学反応式",
+  "book_pages": [
+    7,
+    8
+  ],
+  "pdf_pages": [
+    8,
+    9
+  ],
+  "lesson": "lessons/04.json",
+  "output": "video/04.mp4",
+  "status": "queued"
+}

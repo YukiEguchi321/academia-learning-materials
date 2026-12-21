@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-VIDEO-27",
+  "sequence": 27,
+  "unit": "I",
+  "subject": "電流と磁界",
+  "topic": "計算　オームの法則",
+  "book_pages": [
+    53,
+    54
+  ],
+  "pdf_pages": [
+    54,
+    55
+  ],
+  "lesson": "lessons/27.json",
+  "output": "video/27.mp4",
+  "status": "queued"
+}

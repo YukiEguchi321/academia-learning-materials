@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-PRINT-13",
+  "sequence": 13,
+  "unit": "10",
+  "subject": "生物のからだ",
+  "topic": "動物のからだと呼吸・血液の循環",
+  "book_pages": [
+    25,
+    26
+  ],
+  "pdf_pages": [
+    26,
+    27
+  ],
+  "lesson": "lessons/13.json",
+  "output": "print/13.pdf",
+  "status": "queued"
+}

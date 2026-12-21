@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-PRINT-32",
+  "sequence": 32,
+  "unit": "K",
+  "subject": "電流と磁界",
+  "topic": "しあげ　17～21",
+  "book_pages": [
+    63,
+    64
+  ],
+  "pdf_pages": [
+    64,
+    65
+  ],
+  "lesson": "lessons/32.json",
+  "output": "print/32.pdf",
+  "status": "queued"
+}

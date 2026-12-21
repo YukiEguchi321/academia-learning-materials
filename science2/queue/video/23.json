@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-VIDEO-23",
+  "sequence": 23,
+  "unit": "G",
+  "subject": "気象と天気",
+  "topic": "しあげ　12～16",
+  "book_pages": [
+    45,
+    46
+  ],
+  "pdf_pages": [
+    46,
+    47
+  ],
+  "lesson": "lessons/23.json",
+  "output": "video/23.mp4",
+  "status": "queued"
+}

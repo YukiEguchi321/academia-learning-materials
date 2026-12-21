@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-PRINT-14",
+  "sequence": 14,
+  "unit": "11",
+  "subject": "生物のからだ",
+  "topic": "動物のからだと刺激・反応",
+  "book_pages": [
+    27,
+    28
+  ],
+  "pdf_pages": [
+    28,
+    29
+  ],
+  "lesson": "lessons/14.json",
+  "output": "print/14.pdf",
+  "status": "queued"
+}

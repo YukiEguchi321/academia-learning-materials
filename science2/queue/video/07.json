@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-VIDEO-07",
+  "sequence": 7,
+  "unit": "B",
+  "subject": "化学変化",
+  "topic": "計算・作図　化学変化と物質の質量",
+  "book_pages": [
+    13,
+    14
+  ],
+  "pdf_pages": [
+    14,
+    15
+  ],
+  "lesson": "lessons/07.json",
+  "output": "video/07.mp4",
+  "status": "queued"
+}

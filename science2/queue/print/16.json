@@ -1,0 +1,18 @@
+{
+  "id": "SCI2-PRINT-16",
+  "sequence": 16,
+  "unit": "E",
+  "subject": "生物のからだ",
+  "topic": "しあげ　6～11",
+  "book_pages": [
+    31,
+    32
+  ],
+  "pdf_pages": [
+    32,
+    33
+  ],
+  "lesson": "lessons/16.json",
+  "output": "print/16.pdf",
+  "status": "queued"
+}
