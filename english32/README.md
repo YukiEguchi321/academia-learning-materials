@@ -17,7 +17,7 @@
 :---: | :---: | :--- | :---: | :---: | :---:
 [01](queue/01.json) | 1–2 | be going to で予定を話す | [PDF](pdf/01.pdf) | [音声付き 4:51](movie/01.mp4) | 収録済み
 [02](queue/02.json) | 3–4 | will でこれからの話をする | [PDF](pdf/02.pdf) | [音声付き 2:30](movie/02.mp4) | 収録済み
-[03](queue/03.json) | 5–6 | だれに何を渡す？ | [PDF](pdf/03.pdf) | [字幕版 2:36](preview/03.mp4) | 収録待ち
+[03](queue/03.json) | 5–6 | だれに何を渡す？ | [PDF](pdf/03.pdf) | [音声付き 2:24](movie/03.mp4) | 収録済み
 [04](queue/04.json) | 7–8 | call で呼び名を伝える | [PDF](pdf/04.pdf) | [字幕版 2:36](preview/04.mp4) | 収録待ち
 [05](queue/05.json) | 9–10 | ５つの文構造を見分ける | [PDF](pdf/05.pdf) | [字幕版 2:36](preview/05.mp4) | 収録待ち
 [06](queue/06.json) | 11–12 | when で時を表す | [PDF](pdf/06.pdf) | [字幕版 2:46](preview/06.mp4) | 収録待ち
