@@ -1,10 +1,12 @@
 """Chaptered 720p short lessons with a pause before the worked answer."""
 import math, subprocess, tempfile
 from design import *
-from narration import SR, CREDIT, script, voice, np, wavfile
+from narration import SR, CREDIT, segments
+import numpy as np
+from scipy.io import wavfile
 from jobs import WORK
 
-FPS=10
+FPS=5
 W,H=1280,720
 CHAPTERS=['考えてみよう','要点 1','要点 2','要点 3','資料を読む','力だめし','解答と解説']
 
@@ -73,7 +75,7 @@ def render(n,d,path):
     WORK.mkdir(exist_ok=True,parents=True)
     with tempfile.TemporaryDirectory(dir=WORK) as folder:
         root=Path(folder)
-        clips=[voice(t) for t in script(d)]
+        clips,receipt=segments(n,d)
         timeline=['ffconcat version 1.0']
         chapters=[';FFMETADATA1']
         audio=[]
@@ -122,4 +124,4 @@ def render(n,d,path):
             assert np.max(abs(decoded[u:u+len(clips[j])]))>400
         end=int(offsets[6]*SR)
         assert np.max(abs(decoded[end-5*SR:end-SR]))<100
-        return dict(seconds=ticks/FPS,chapters=offsets,voice=CREDIT)
+        return dict(seconds=ticks/FPS,chapters=offsets,voice=CREDIT,**receipt)

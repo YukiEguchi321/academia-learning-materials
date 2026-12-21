@@ -24,10 +24,8 @@ def push():
             delay=min(900,delay*2)
 
 def ready(n):
-    from narration import script
-    cache=WORK/'voice'
-    return all((cache/(hashlib.sha256(('metan2-1.03-'+s).encode()).hexdigest()+'.wav')).exists()
-               for s in script(lesson(n)))
+    report=WORK/f'gemini/{n:02}.cuts.json'
+    return report.is_file() and read(report)['status']=='verified'
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)

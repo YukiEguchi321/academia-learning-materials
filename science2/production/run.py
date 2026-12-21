@@ -13,8 +13,14 @@ def run(kind,n,force):
         job=read(p)
         out=ROOT/job['output']
         code=['design','ill_a' if n<=16 else 'ill_b','jobs']
-        code+=['worksheet'] if kind=='print' else ['narration','movie']
+        code+=['worksheet'] if kind=='print' else ['narration','movie','takes','gemini']
         files=[lesson_path(n)]+[ROOT/f'production/{k}.py' for k in code]
+        if kind=='video':
+            report=WORK/f'gemini/{n:02}.cuts.json'
+            if not report.exists() or read(report)['status']!='verified':
+                print('waiting for approved take',n,flush=True)
+                return False
+            files.append(report)
         identity=hashlib.sha256(''.join(map(sha,files)).encode()).hexdigest()
         if (not force and job['status']=='done' and job.get('input_sha256')==identity
                 and out.is_file() and sha(out)==job['sha256']):

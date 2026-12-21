@@ -1,47 +1,34 @@
-"""Local, cached narration. Text never leaves this machine."""
-from jobs import *
-import io
+"""Assemble seven segments from a validated take. Rendering is offline."""
 import numpy as np
-from scipy.io import wavfile
-from functools import lru_cache
+from jobs import read
+from takes import request, FOLDER, script
+import gemini as g
 
-CREDIT='VOICEVOX:四国めたん'
-SR=24000
+SR=g.RATE
+CREDIT='Gemini 3.8 Flash-Lite TTS  /  Charon'
 
-def script(d):
-    return [d['hook'],*(p[2] for p in d['points']),d['say'],d['ask'],d['solve']]
-
-@lru_cache
-def engine():
-    from voicevox_core.blocking import Onnxruntime, Synthesizer, OpenJtalk, VoiceModelFile
-    root=Path(os.environ['VOICEVOX_HOME'])
-    rt=Onnxruntime.load_once(filename=str(next(root.glob('voicevox*/lib/libvoicevox_onnxruntime.so.1*'))))
-    dic=OpenJtalk(str(root/'lib/pyopenjtalk/dictionary'))
-    syn=Synthesizer(rt,dic,acceleration_mode='CPU',cpu_num_threads=2)
-    with VoiceModelFile.open(str(root/'0.vvm')) as m:syn.load_voice_model(m)
-    assert any(c.name=='四国めたん' and any(v.id==2 for v in c.styles) for c in syn.metas())
-    return syn
-
-def voice(text):
-    cache=WORK/'voice'
-    cache.mkdir(parents=True,exist_ok=True)
-    target=cache/(hashlib.sha256(('metan2-1.03-'+text).encode()).hexdigest()+'.wav')
-    if not target.exists():
-        syn=engine()
-        q=syn.create_audio_query(text,2)
-        q.speed_scale=1.03
-        q.intonation_scale=1.03
-        q.pre_phoneme_length=.12
-        q.post_phoneme_length=.18
-        data=syn.synthesis(q,2)
-        tmp=target.with_suffix(f'.{os.getpid()}.tmp')
-        tmp.write_bytes(data)
-        tmp.replace(target)
-    sr,x=wavfile.read(target)
-    assert sr==SR and x.ndim==1 and len(x)>SR and np.max(np.abs(x))>400
-    return x
-
-if __name__=='__main__':
-    import sys
-    for i in (map(int,sys.argv[1:]) if sys.argv[1:] else range(1,33)):
-        print(i,sum(len(voice(t)) for t in script(lesson(i)))/SR,flush=True)
+def segments(n,d):
+    c=request(d)
+    if not g.ready(c,FOLDER):
+        raise g.RecordingError('No verified take')
+    result=read(FOLDER/f'{n:02}.cuts.json')
+    wav=(FOLDER/(c['audio']+'.wav')).read_bytes()
+    if (result.get('status')!='verified' or result['take']!=c['audio']
+            or result['sha256']!=g._sha(wav)):
+        raise g.RecordingError('Check the take and alignment')
+    samples=np.frombuffer(g._pcm(wav),dtype='<i2')
+    clips=[]
+    last=0
+    for t,line in zip(script(d),result['report'],strict=True):
+        a,b=line['start'],line['end']
+        if not last<=a<b<=len(samples) or line['audio']!=g.key('ja',t):
+            raise g.RecordingError('Invalid segment boundaries or order')
+        x=samples[a:b].copy()
+        assert SR*.4<len(x)<SR*25 and max(abs(x.astype(float)))>400
+        x[:120]=(x[:120]*np.linspace(0,1,120)).astype('<i2')
+        x[-120:]=(x[-120:]*np.linspace(1,0,120)).astype('<i2')
+        clips.append(x)
+        last=b
+    return clips,dict(model=g.MODEL,speaker=g.VOICE,take_sha256=result['sha256'],
+                      request_sha256=g._identity(c)['request_sha256'],
+                      similarities=[row['similarity'] for row in result['report']])
