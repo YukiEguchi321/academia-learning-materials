@@ -10,6 +10,7 @@ import time
 from zoneinfo import ZoneInfo
 
 import jobs
+import batch
 import record as r
 
 BRANCH = 'refs/heads/english32-production'
@@ -120,9 +121,7 @@ def main():
                     and os.path.isfile(movie) and jobs.sha(jobs.ROOT/movie) == state['movie_sha256']
                     and not git('status', '--porcelain', '--', *paths)):
                 continue
-            for c in r.script(r.lesson(n)):
-                if 'audio' in c:
-                    collect(c, folder, api_key)
+            batch.produce(n, folder, api_key, wait_for_quota, collect)
             if git('rev-parse', 'HEAD') != head:
                 raise RuntimeError('Local branch changed')
             run('queue_run.py', str(n), '--voiced')

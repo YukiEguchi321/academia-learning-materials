@@ -1,0 +1,141 @@
+"""Split a bilingual take on quiet gaps and check each line with offline ASR."""
+from difflib import SequenceMatcher
+from functools import lru_cache
+import io
+import json
+import os
+from pathlib import Path
+import re
+import wave
+
+import numpy as np
+from scipy.signal import resample_poly
+import record as r
+
+MODEL = 'sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17'
+
+
+@lru_cache
+def recognizer(lang):
+    import sherpa_onnx
+    root = Path(os.environ['EN32_WORK']) / MODEL
+    return sherpa_onnx.OfflineRecognizer.from_sense_voice(
+        model=str(root/'model.int8.onnx'), tokens=str(root/'tokens.txt'),
+        language=lang, num_threads=2)
+
+
+@lru_cache
+def kana():
+    import pykakasi
+    return pykakasi.kakasi()
+
+
+def normalize(text, lang):
+    if lang == 'ja':
+        text = ''.join(item['hira'] for item in kana().convert(text))
+    return re.sub(r'[\W_]', '', text.lower())
+
+
+def score(samples, line):
+    lang = line['lang']
+    engine = recognizer(lang)
+    stream = engine.create_stream()
+    stream.accept_waveform(16000, resample_poly(samples.astype('float32')/32768, 2, 3))
+    engine.decode_stream(stream)
+    heard = stream.result.text
+    a, b = (normalize(s, lang) for s in (line['voice'], heard))
+    return heard, round(SequenceMatcher(None, a, b).ratio(), 4)
+
+
+def split(pcm, lines):
+    samples = np.frombuffer(pcm, dtype='<i2')
+    hop = r.RATE // 100
+    rms = np.sqrt(np.mean(samples[:samples.size//hop*hop].astype(float).reshape(-1, hop)**2, axis=1))
+    active = np.flatnonzero(rms > max(45, np.percentile(rms, 95)*.022))
+    gaps = sorted(((b-a-1, a+1, b) for a, b in zip(active, active[1:])
+                   if b-a > 16), reverse=True)
+    if len(gaps) < len(lines)-1 or not len(active):
+        raise r.RecordingError('Insufficient pauses for batch split')
+    edges = [(0, int(active[0]))]
+    edges.extend(sorted((int(a), int(b)) for _, a, b in gaps[:len(lines)-1]))
+    edges.append((int(active[-1])+1, len(rms)))
+    report = []
+    for line, (prev, start), (end, nxt) in zip(lines, edges, edges[1:]):
+        left = max((prev+start)//2, start-14)*hop
+        right = min((end+nxt)//2, end+18)*hop
+        clip = samples[left:right]
+        if len(clip) < .4*r.RATE or len(clip) > 20*r.RATE:
+            raise r.RecordingError('Unexpected clip length')
+        heard, similarity = score(clip, line)
+        report.append(dict(lang=line["lang"], audio=line['audio'], start=left, end=right,
+                           heard=heard, similarity=similarity))
+    return report
+
+
+def check(report):
+    scores = [row['similarity'] for row in report]
+    if (np.mean(scores) < .90 or any(row["similarity"] < (.90 if row["lang"] == "en" else .75)
+                                     for row in report)):
+        raise r.RecordingError('Speech mismatch. Inspect batch report before rendering.')
+
+
+def wav_bytes(raw):
+    out = io.BytesIO()
+    with wave.open(out, 'wb') as w:
+        w.setparams((1, 2, r.RATE, 0, 'NONE', 'not compressed'))
+        w.writeframes(raw)
+    return out.getvalue()
+
+
+def request(lines):
+    voice = '\n\n'.join(c['voice'] for c in lines)
+    return dict(lang='batch', voice=voice, audio=r.key('batch', voice))
+
+
+def produce(n, folder, api_key, wait, collect):
+    takes = folder/'takes'
+    takes.mkdir(exist_ok=True)
+    manifest = takes/f'{n:02}.plan.json'
+    cues = {c['audio']: c for c in r.script(r.lesson(n)) if 'audio' in c}
+    if not manifest.exists():
+        missing = [k for k, c in cues.items() if not r.ready(c, folder)]
+        if not missing:
+            return
+        r._update(manifest, dict(script=list(cues), missing=missing))
+    plan = json.loads(manifest.read_bytes())
+    if plan['script'] != list(cues):
+        raise r.RecordingError('Batch script changed')
+    lines = [cues[k] for k in plan['missing']]
+    take = request(lines)
+    print(f'EN32-{n:02} batch {len(lines)} lines, {len(cues)-len(lines)} cached', flush=True)
+    for c in lines:
+        if not r.ready(c, folder):
+            wait(c, folder)
+            if (folder/(c['audio']+'.wav')).exists():
+                raise r.RecordingError('Orphan audio requires inspection')
+    for lang in {c['lang'] for c in lines}:
+        recognizer(lang)
+    collect(take, takes, api_key)
+    if not r.ready(take, takes):
+        raise r.RecordingError('Unverified take')
+    source = json.loads((takes/(take['audio']+'.json')).read_bytes())
+    pcm = r._pcm((takes/(take['audio']+'.wav')).read_bytes())
+    report = split(pcm, lines)
+    r._update(takes/f'{n:02}.cuts.json', dict(source=take['audio'], report=report))
+    check(report)
+    for c, row in zip(lines, report, strict=True):
+        if r.ready(c, folder):
+            continue
+        raw = pcm[2*row['start']:2*row['end']]
+        data = wav_bytes(raw)
+        marker = folder/(c['audio']+'.json')
+        receipt = dict(r._identity(c), endpoint='developer', status='ready',
+                       received=r._now(), frames=len(raw)//2, sha256=r._sha(data),
+                       source=take['audio'], source_sha256=source['sha256'],
+                       source_request_sha256=source['request_sha256'], cut=row)
+        with marker.with_suffix('.wav').open('xb') as out:
+            r._store(out, data)
+        r._update(marker, receipt)
+    if not all(r.ready(c, folder) for c in cues.values()):
+        raise r.RecordingError('Unverified lesson')
+    print('Batch verified', n, 'minimum similarity', min(x['similarity'] for x in report), flush=True)

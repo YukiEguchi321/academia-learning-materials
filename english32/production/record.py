@@ -36,10 +36,14 @@ ENDPOINTS = {
     'vertex-express': f'https://aiplatform.googleapis.com/v1/publishers/google/models/{MODEL}:generateContent',
 }
 STYLE = {
+    'batch': ('Read each paragraph exactly once, in order. Leave one full second of '
+              'silence between paragraphs. Warm Japanese classroom narration. '
+              'Read English sentences clearly in American English, slightly slowly. '
+              'Do not translate or add comments.'),
     'ja': 'Warm, clear Japanese classroom explanation. Pronounce English words naturally.',
     'en': 'Clear natural American English, slightly slower for a middle-school learner.',
 }
-MAX_BYTES = 8 * 1024 * 1024
+MAX_BYTES = 20 * 1024 * 1024
 
 
 class RecordingError(Exception):
@@ -105,7 +109,7 @@ def _post(body, endpoint, api_key):
         'Content-Type': 'application/json', 'x-goog-api-key': api_key,
     })
     try:
-        with build_opener(NoRedirect()).open(req, timeout=120) as response:
+        with build_opener(NoRedirect()).open(req, timeout=360) as response:
             if response.status != 200 or response.geturl() != req.full_url:
                 raise RecordingError('Unexpected HTTP response')
             raw = response.read(MAX_BYTES + 1)
