@@ -6,13 +6,15 @@ python production/record.py all --record --vertex-express
 
 Recordings and receipts live in EN32_WORK/gemini. An unresolved receipt or
 orphaned WAV is a stop sign: reconcile billing and recover any paid result
-before deciding whether another submission is warranted. Never auto-retry.
+before deciding whether another submission is warranted. Only auto.py may retry explicit HTTP 429 refusals.
 """
 import argparse
 import base64
 import hashlib
 import io
 import json
+import math
+from email.utils import parsedate_to_datetime
 import os
 from pathlib import Path
 import re
@@ -42,6 +44,31 @@ MAX_BYTES = 8 * 1024 * 1024
 
 class RecordingError(Exception):
     """Only use controlled messages here. Do not expose response bodies or headers."""
+
+
+class Throttled(RecordingError):
+    def __init__(self, response):
+        super().__init__('HTTP 429')
+        delays = [0]
+        self.daily = False
+        header = (response.headers or {}).get('Retry-After', '')
+        if header:
+            try:
+                delays.append(int(header) if header.isdecimal() else
+                              (parsedate_to_datetime(header) - datetime.now(timezone.utc)).total_seconds())
+            except (TypeError, ValueError, OverflowError):
+                pass
+        try:
+            details = json.loads(response.read(65536))['error']['details']
+            for item in details:
+                delay = item.get('retryDelay', '')
+                if re.fullmatch(r'[0-9]{1,9}(?:[.][0-9]+)?s', delay):
+                    delays.append(float(delay[:-1]))
+                for violation in item.get('violations', []):
+                    self.daily |= 'PerDay' in violation.get('quotaId', '')
+        except (OSError, ValueError, KeyError, TypeError, AttributeError):
+            pass
+        self.delay = math.ceil(max(delays))
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -83,6 +110,9 @@ def _post(body, endpoint, api_key):
                 raise RecordingError('Unexpected HTTP response')
             raw = response.read(MAX_BYTES + 1)
     except HTTPError as exc:
+        if exc.code == 429:
+            with exc:
+                raise Throttled(exc) from None
         exc.close()
         raise RecordingError(f'HTTP {exc.code}') from None
     if len(raw) > MAX_BYTES:
@@ -212,6 +242,8 @@ def _record(c, folder, endpoint, api_key):
         _update(marker, receipt)
     except Exception as exc:
         reason = str(exc) if isinstance(exc, RecordingError) else 'Unconfirmed request or response'
+        if isinstance(exc, Throttled):
+            receipt.update(rejected=_now(), delay=exc.delay, daily=exc.daily)
         receipt.update(status='unresolved', error=reason)
         _update(marker, receipt)
         raise RecordingError(reason) from None
