@@ -21,7 +21,7 @@
 [04](queue/04.json) | 7–8 | call で呼び名を伝える | [PDF](pdf/04.pdf) | [音声付き 2:20](movie/04.mp4) | 収録済み
 [05](queue/05.json) | 9–10 | ５つの文構造を見分ける | [PDF](pdf/05.pdf) | [音声付き 2:30](movie/05.mp4) | 収録済み
 [06](queue/06.json) | 11–12 | when で時を表す | [PDF](pdf/06.pdf) | [音声付き 2:25](movie/06.mp4) | 収録済み
-[07](queue/07.json) | 13–14 | if で条件を伝える | [PDF](pdf/07.pdf) | [字幕版 2:46](preview/07.mp4) | 収録待ち
+[07](queue/07.json) | 13–14 | if で条件を伝える | [PDF](pdf/07.pdf) | [音声付き 2:25](movie/07.mp4) | 収録済み
 [08](queue/08.json) | 15–16 | because で理由を添える | [PDF](pdf/08.pdf) | [字幕版 2:42](preview/08.mp4) | 収録待ち
 [09](queue/09.json) | 17–18 | that で考えを伝える | [PDF](pdf/09.pdf) | [字幕版 2:35](preview/09.mp4) | 収録待ち
 [10](queue/10.json) | 19–20 | 許可と依頼・接続詞 | [PDF](pdf/10.pdf) | [字幕版 2:36](preview/10.mp4) | 収録待ち
