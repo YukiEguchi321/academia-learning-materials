@@ -41,7 +41,7 @@
 [24](queue/24.json) | 47–48 | more と most で比べる | [PDF](pdf/24.pdf) | [音声付き 2:32](movie/24.mp4) | 収録済み
 [25](queue/25.json) | 49–50 | 好みや程度を比べる | [PDF](pdf/25.pdf) | [音声付き 2:26](movie/25.mp4) | 収録済み
 [26](queue/26.json) | 51–52 | 乗りかえを聞いて経路を比べる | [PDF](pdf/26.pdf) | [音声付き 2:26](movie/26.mp4) | 収録済み
-[27](queue/27.json) | 53–54 | 受け身で伝える「～される」 | [PDF](pdf/27.pdf) | [字幕版 2:37](preview/27.mp4) | 収録待ち
+[27](queue/27.json) | 53–54 | 受け身で伝える「～される」 | [PDF](pdf/27.pdf) | [字幕版 2:37](preview/27.mp4) | 音声を確認中
 [28](queue/28.json) | 55–56 | 受け身でたずねる | [PDF](pdf/28.pdf) | [字幕版 2:35](preview/28.mp4) | 収録待ち
 [29](queue/29.json) | 57–58 | by で動作をした人を示す | [PDF](pdf/29.pdf) | [字幕版 2:42](preview/29.mp4) | 収録待ち
 [30](queue/30.json) | 59–60 | 助動詞と受け身を組み合わせる | [PDF](pdf/30.pdf) | [字幕版 2:39](preview/30.mp4) | 収録待ち
