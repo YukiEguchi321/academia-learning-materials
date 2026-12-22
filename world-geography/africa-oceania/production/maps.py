@@ -101,7 +101,7 @@ def draw(s, x, y, w, quiz=False, focus=0):
         label('ニュージーランド', 540, 344, 24, mark=2)
         pin(174.6, -40.8, 537, 372, 514)
         pin(179.2, -8.5, 624, 127, 675, 'B14728')
-        label('ツバル', 646, 107, 22)
+        label('ツバル', 646, 107, 22, mark=3 if focus==3 and not quiz else 0)
         pin(147.7, -17.7, 414, 312, 655, '9C361E')
         label('グレートバリアリーフ', 534, 291, 22, '933421')
         pin(142.5, -25.7, 202, 396, 23, '205F45')
@@ -110,7 +110,7 @@ def draw(s, x, y, w, quiz=False, focus=0):
         label('インド洋', 112, 470, 22, ocean_text)
     else:
         label('サハラ砂漠', 275, 102, 26, mark=1)
-        label('サヘル', 287, 151, 22)
+        label('サヘル', 287, 151, 22, mark=3 if focus==3 and not quiz else 0)
         if quiz:
             label('コンゴ盆地', 374, 280, 23, mark=2)
         else:
