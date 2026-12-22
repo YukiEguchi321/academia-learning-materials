@@ -40,7 +40,7 @@
 [23](queue/23.json) | 45–46 | 比較級と最上級の語尾 | [PDF](pdf/23.pdf) | [音声付き 2:36](movie/23.mp4) | 収録済み
 [24](queue/24.json) | 47–48 | more と most で比べる | [PDF](pdf/24.pdf) | [音声付き 2:32](movie/24.mp4) | 収録済み
 [25](queue/25.json) | 49–50 | 好みや程度を比べる | [PDF](pdf/25.pdf) | [音声付き 2:26](movie/25.mp4) | 収録済み
-[26](queue/26.json) | 51–52 | 乗りかえを聞いて経路を比べる | [PDF](pdf/26.pdf) | [字幕版 2:46](preview/26.mp4) | 収録待ち
+[26](queue/26.json) | 51–52 | 乗りかえを聞いて経路を比べる | [PDF](pdf/26.pdf) | [音声付き 2:26](movie/26.mp4) | 収録済み
 [27](queue/27.json) | 53–54 | 受け身で伝える「～される」 | [PDF](pdf/27.pdf) | [字幕版 2:37](preview/27.mp4) | 収録待ち
 [28](queue/28.json) | 55–56 | 受け身でたずねる | [PDF](pdf/28.pdf) | [字幕版 2:35](preview/28.mp4) | 収録待ち
 [29](queue/29.json) | 57–58 | by で動作をした人を示す | [PDF](pdf/29.pdf) | [字幕版 2:42](preview/29.mp4) | 収録待ち
