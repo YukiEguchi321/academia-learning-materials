@@ -35,7 +35,7 @@
 [18](queue/18.json) | 35–36 | 動名詞で「すること」を表す | [PDF](pdf/18.pdf) | [音声付き 2:22](movie/18.mp4) | 収録済み
 [19](queue/19.json) | 37–38 | 場面に合わせて助動詞を選ぶ | [PDF](pdf/19.pdf) | [音声付き 2:17](movie/19.mp4) | 収録済み
 [20](queue/20.json) | 39–40 | 疑問詞と to で方法や場所を表す | [PDF](pdf/20.pdf) | [音声付き 2:21](movie/20.mp4) | 収録済み
-[21](queue/21.json) | 41–42 | 人に方法や場所を教える | [PDF](pdf/21.pdf) | [字幕版 2:47](preview/21.mp4) | 収録待ち
+[21](queue/21.json) | 41–42 | 人に方法や場所を教える | [PDF](pdf/21.pdf) | [音声付き 2:27](movie/21.mp4) | 収録済み
 [22](queue/22.json) | 43–44 | that で気持ちと理由をつなぐ | [PDF](pdf/22.pdf) | [字幕版 2:46](preview/22.mp4) | 収録待ち
 [23](queue/23.json) | 45–46 | 比較級と最上級の語尾 | [PDF](pdf/23.pdf) | [字幕版 2:45](preview/23.mp4) | 収録待ち
 [24](queue/24.json) | 47–48 | more と most で比べる | [PDF](pdf/24.pdf) | [字幕版 2:49](preview/24.mp4) | 収録待ち
