@@ -29,7 +29,7 @@
 [12](queue/12.json) | 23–24 | 気持ちの理由を表す to | [PDF](pdf/12.pdf) | [音声付き 2:22](movie/12.mp4) | 収録済み
 [13](queue/13.json) | 25–26 | 名詞を説明する to | [PDF](pdf/13.pdf) | [音声付き 2:23](movie/13.mp4) | 収録済み
 [14](queue/14.json) | 27–28 | It is で感想を言う | [PDF](pdf/14.pdf) | [音声付き 2:18](movie/14.mp4) | 収録済み
-[15](queue/15.json) | 29–30 | 不定詞の働きを見分ける | [PDF](pdf/15.pdf) | [字幕版 2:36](preview/15.mp4) | 収録待ち
+[15](queue/15.json) | 29–30 | 不定詞の働きを見分ける | [PDF](pdf/15.pdf) | [音声付き 2:20](movie/15.mp4) | 収録済み
 [16](queue/16.json) | 31–32 | have to で必要性を伝える | [PDF](pdf/16.pdf) | [字幕版 2:36](preview/16.mp4) | 収録待ち
 [17](queue/17.json) | 33–34 | must でルールを伝える | [PDF](pdf/17.pdf) | [字幕版 2:39](preview/17.mp4) | 収録待ち
 [18](queue/18.json) | 35–36 | 動名詞で「すること」を表す | [PDF](pdf/18.pdf) | [字幕版 2:37](preview/18.mp4) | 収録待ち
