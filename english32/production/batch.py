@@ -141,6 +141,36 @@ def split(pcm, lines):
     return report
 
 
+def check_retakes(lines, report, folder):
+    """Recheck only rejected lines with separately recorded, matching WAVs. No API calls."""
+    replacements = {}
+    for c, row in zip(lines, report, strict=True):
+        if row['similarity'] >= minimum(c['lang']) or not r.ready(c, folder):
+            continue
+        stem = folder / c['audio']
+        data = stem.with_suffix('.wav').read_bytes()
+        receipt = json.loads(stem.with_suffix('.json').read_bytes())
+        if r._sha(data) != receipt['sha256']:
+            raise r.RecordingError('Retake changed during verification')
+        samples = np.frombuffer(r._pcm(data), dtype='<i2')
+        if not .4 * r.RATE <= len(samples) <= 20 * r.RATE:
+            raise r.RecordingError('Unexpected retake length')
+        heard, value = score(samples, c)
+        if value < minimum(c['lang']):
+            continue
+        result = dict(heard=heard, similarity=value, start=0, end=len(samples),
+                      retake_sha256=receipt['sha256'], original=row.copy())
+        if os.environ.get('EN32_WHISPER_DIR'):
+            alt, other = second_score(samples, c)
+            if other < minimum(c['lang']):
+                continue
+            result.update(whisper_heard=alt, whisper_similarity=other)
+        row.clear()
+        row.update(lang=c['lang'], audio=c['audio'], **result)
+        replacements[c['audio']] = (data, receipt)
+    return replacements
+
+
 def check(report):
     scores = [row['similarity'] for row in report]
     if (not scores or np.mean(scores) < .90 or any(row["similarity"] < minimum(row["lang"])
@@ -198,18 +228,23 @@ def verify(n, folder, captured):
     source = json.loads((takes/(take['audio']+'.json')).read_bytes())
     pcm = r._pcm((takes/(take['audio']+'.wav')).read_bytes())
     report = split(pcm, lines)
+    replacements = check_retakes(lines, report, takes/'retakes')
     r._update(takes/f'{n:02}.cuts.json', dict(source=take['audio'], report=report))
     check(report)
     for c, row in zip(lines, report, strict=True):
         if r.ready(c, folder):
             continue
-        raw = pcm[2*row['start']:2*row['end']]
-        data = wav_bytes(raw)
         marker = folder/(c['audio']+'.json')
-        receipt = dict(r._identity(c), endpoint='developer', status='ready',
-                       received=r._now(), frames=len(raw)//2, sha256=r._sha(data),
-                       source=take['audio'], source_sha256=source['sha256'],
-                       source_request_sha256=source['request_sha256'], cut=row)
+        if c['audio'] in replacements:
+            data, receipt = replacements[c['audio']]
+            receipt.update(cut=row, replaces_take=take['audio'])
+        else:
+            raw = pcm[2*row['start']:2*row['end']]
+            data = wav_bytes(raw)
+            receipt = dict(r._identity(c), endpoint='developer', status='ready',
+                           received=r._now(), frames=len(raw)//2, sha256=r._sha(data),
+                           source=take['audio'], source_sha256=source['sha256'],
+                           source_request_sha256=source['request_sha256'], cut=row)
         with marker.with_suffix('.wav').open('xb') as out:
             r._store(out, data)
         r._update(marker, receipt)
