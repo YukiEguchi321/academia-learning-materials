@@ -32,7 +32,7 @@
 [15](queue/15.json) | 29–30 | 不定詞の働きを見分ける | [PDF](pdf/15.pdf) | [音声付き 2:20](movie/15.mp4) | 収録済み
 [16](queue/16.json) | 31–32 | have to で必要性を伝える | [PDF](pdf/16.pdf) | [音声付き 2:19](movie/16.mp4) | 収録済み
 [17](queue/17.json) | 33–34 | must でルールを伝える | [PDF](pdf/17.pdf) | [音声付き 2:21](movie/17.mp4) | 収録済み
-[18](queue/18.json) | 35–36 | 動名詞で「すること」を表す | [PDF](pdf/18.pdf) | [字幕版 2:37](preview/18.mp4) | 収録待ち
+[18](queue/18.json) | 35–36 | 動名詞で「すること」を表す | [PDF](pdf/18.pdf) | [音声付き 2:22](movie/18.mp4) | 収録済み
 [19](queue/19.json) | 37–38 | 場面に合わせて助動詞を選ぶ | [PDF](pdf/19.pdf) | [字幕版 2:34](preview/19.mp4) | 収録待ち
 [20](queue/20.json) | 39–40 | 疑問詞と to で方法や場所を表す | [PDF](pdf/20.pdf) | [字幕版 2:40](preview/20.mp4) | 収録待ち
 [21](queue/21.json) | 41–42 | 人に方法や場所を教える | [PDF](pdf/21.pdf) | [字幕版 2:47](preview/21.mp4) | 収録待ち
