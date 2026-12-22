@@ -1,0 +1,6 @@
+numpy==2.3.5
+PyMuPDF==1.26.6
+scipy==1.17.0
+skia-python==144.1
+sherpa-onnx==2.0.4
+pykakasi==2.3.0
