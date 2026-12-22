@@ -43,7 +43,7 @@
 [26](queue/26.json) | 51–52 | 乗りかえを聞いて経路を比べる | [PDF](pdf/26.pdf) | [音声付き 2:26](movie/26.mp4) | 収録済み
 [27](queue/27.json) | 53–54 | 受け身で伝える「～される」 | [PDF](pdf/27.pdf) | [字幕版 2:37](preview/27.mp4) | 音声を確認中
 [28](queue/28.json) | 55–56 | 受け身でたずねる | [PDF](pdf/28.pdf) | [音声付き 2:17](movie/28.mp4) | 収録済み
-[29](queue/29.json) | 57–58 | by で動作をした人を示す | [PDF](pdf/29.pdf) | [字幕版 2:42](preview/29.mp4) | 収録待ち
+[29](queue/29.json) | 57–58 | by で動作をした人を示す | [PDF](pdf/29.pdf) | [音声付き 2:31](movie/29.mp4) | 収録済み
 [30](queue/30.json) | 59–60 | 助動詞と受け身を組み合わせる | [PDF](pdf/30.pdf) | [字幕版 2:39](preview/30.mp4) | 収録待ち
 [31](queue/31.json) | 61–62 | 買い物と受け身の復習 | [PDF](pdf/31.pdf) | [字幕版 2:43](preview/31.mp4) | 収録待ち
 [32](queue/32.json) | 63–64 | 語順の総復習 | [PDF](pdf/32.pdf) | [字幕版 2:41](preview/32.mp4) | 収録待ち
