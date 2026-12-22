@@ -1,5 +1,6 @@
 """Run the paid EN32 queue on Linux and publish one verified movie per commit."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 import fcntl
 import json
@@ -58,6 +59,7 @@ def collect(c, folder, api_key):
     while not r.ready(c, folder):
         wait_for_quota(c, folder)
         try:
+            started = time.monotonic()
             r._record(c, folder, 'developer', api_key)
         except r.RecordingError as exc:
             if str(exc) != 'HTTP 429':
@@ -66,7 +68,7 @@ def collect(c, folder, api_key):
         if not r.ready(c, folder):
             raise r.RecordingError('Verification failed')
         print(r._now(), c['audio'], 'verified', flush=True)
-        time.sleep(8)
+        time.sleep(max(0, 8 - int(time.monotonic() - started)))
 
 
 def git(*args):
@@ -97,6 +99,72 @@ def run(*args):
     subprocess.run([sys.executable, 'production/' + args[0], *args[1:]], check=True)
 
 
+def completed(n):
+    state = jobs.get(n)
+    movie = f'movie/{n:02}.mp4'
+    dest = jobs.ROOT / movie
+    return (state['Q3'] == 'done' and state.get('movie') == movie
+            and dest.is_file() and jobs.sha(dest) == state.get('movie_sha256'))
+
+
+def store_progress(n, head, status):
+    """Publish one checked video or only the review status and catalog changes."""
+    if git('rev-parse', 'HEAD') != head:
+        raise RuntimeError('Local branch changed')
+    paths = [f'queue/{n:02}.json', 'index.html', 'README.md']
+    if status == 'done':
+        paths.append(f'movie/{n:02}.mp4')
+        message = 'Add verified Gemini narration to English lesson'
+    else:
+        jobs.update(n, Q3=status)
+        message = 'Flag English lesson for review'
+    run('catalog.py')
+    git('add', '--', *paths)
+    if git('diff', '--cached', '--name-only', '--', *paths):
+        git('commit', '-m', f'{message} {n:02}', '--', *paths)
+        head = git('rev-parse', 'HEAD')
+        publish(head)
+    return head
+
+
+def verify_after_capture(n, folder, future):
+    batch.verify(n, folder, future.result())
+
+
+def process_queue(numbers, folder, api_key, head):
+    # Only the main thread may change movie files, job records or Git.
+    # One recording at a time; ASR and rendering can proceed during an API wait.
+    holds = {}
+    with ThreadPoolExecutor(max_workers=1) as speech, ThreadPoolExecutor(max_workers=1) as checks:
+        futures = {}
+        for n in numbers:
+            if completed(n):
+                if git('status', '--porcelain', '--', f'movie/{n:02}.mp4', f'queue/{n:02}.json'):
+                    head = store_progress(n, head, 'done')
+                continue
+            take = speech.submit(batch.capture, n, folder, api_key, wait_for_quota, collect)
+            futures[n] = checks.submit(verify_after_capture, n, folder, take)
+        for n, future in futures.items():
+            try:
+                future.result()
+            except Exception as exc:
+                # Do not log untrusted API response bodies. The original markers remain
+                # in place so even a restart cannot resubmit an ambiguous paid request.
+                reason = str(exc) if isinstance(exc, r.RecordingError) else type(exc).__name__
+                print(f'EN32-{n:02} audio review: {reason}', flush=True)
+                holds[n] = 'needs_audio_review'
+            else:
+                try:
+                    run('queue_run.py', str(n), '--voiced')
+                    if not completed(n):
+                        raise RuntimeError('Movie verification failed')
+                except (subprocess.CalledProcessError, RuntimeError) as exc:
+                    print(f'EN32-{n:02} render review: {type(exc).__name__}', flush=True)
+                    holds[n] = 'needs_video_review'
+            head = store_progress(n, head, holds.get(n, 'done'))
+    return holds
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--record-and-push', action='store_true', required=True)
@@ -111,34 +179,14 @@ def main():
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         head = git('rev-parse', 'HEAD')
         publish(head)
-        for n in range(1, 33):
-            code = f'{n:02}'
-            print(r._now(), 'EN32-' + code, flush=True)
-            state = jobs.get(n)
-            movie = f'movie/{code}.mp4'
-            paths = [movie, f'queue/{code}.json', 'index.html', 'README.md']
-            if (state['Q3'] == 'done' and state.get('movie') == movie
-                    and os.path.isfile(movie) and jobs.sha(jobs.ROOT/movie) == state['movie_sha256']
-                    and not git('status', '--porcelain', '--', *paths)):
-                continue
-            batch.produce(n, folder, api_key, wait_for_quota, collect)
-            if git('rev-parse', 'HEAD') != head:
-                raise RuntimeError('Local branch changed')
-            run('queue_run.py', str(n), '--voiced')
-            state = jobs.get(n)
-            if (state['Q3'] != 'done' or state['movie'] != movie
-                    or jobs.sha(jobs.ROOT/movie) != state['movie_sha256']):
-                raise RuntimeError('Movie verification failed')
-            run('catalog.py')
-            git('add', '--', *paths)
-            if git('diff', '--cached', '--name-only', '--', *paths):
-                git('commit', '-m', 'Add verified Gemini narration to English lesson ' + code,
-                    '--', *paths)
-                head = git('rev-parse', 'HEAD')
-            publish(head)
+        holds = process_queue(range(1, 33), folder, api_key, head)
         run('check_set.py')
+        if holds:
+            print(f'{32-len(holds)}/32 complete, review: {holds}', flush=True)
+            return 2
         print('32/32 complete', flush=True)
+        return 0
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

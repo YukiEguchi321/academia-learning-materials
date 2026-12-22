@@ -14,7 +14,7 @@ def run(archive=None):
         for n in range(1,33):
             d=get(n)
             assert d['number']==n and d['Q2']==d['Q1']=='done'
-            assert d['Q3'] in ['done','waiting_for_gemini']
+            assert d['Q3'] in ['done','waiting_for_gemini','needs_audio_review','needs_video_review']
             video='movie' if d['Q3']=='done' else 'preview'
             voiced+=int(video=='movie')
             L=lesson(n)

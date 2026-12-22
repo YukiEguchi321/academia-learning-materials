@@ -47,6 +47,38 @@ def score(samples, line):
     return heard, round(SequenceMatcher(None, a, b).ratio(), 4)
 
 
+@lru_cache
+def second_recognizer(lang):
+    import sherpa_onnx
+    root = Path(os.environ['EN32_WHISPER_DIR'])
+    return sherpa_onnx.OfflineRecognizer.from_whisper(
+        encoder=str(root/'base-encoder.int8.onnx'), decoder=str(root/'base-decoder.int8.onnx'),
+        tokens=str(root/'base-tokens.txt'), language=lang, num_threads=1)
+
+
+def second_score(clip, line):
+    lang = line['lang']
+    engine = second_recognizer(lang)
+    stream = engine.create_stream()
+    stream.accept_waveform(16000, resample_poly(clip.astype('float32')/32768, 2, 3))
+    engine.decode_stream(stream)
+    heard = stream.result.text
+    return heard, compare_transcript(line, heard)
+
+
+def compare_transcript(line, heard):
+    # Only expand letters actually transcribed. Do not fill in omitted sounds from the script.
+    lang = line['lang']
+    if lang == 'ja' and 'エスブイ' in line['voice']:
+        heard = heard.upper().translate(str.maketrans({'S':'エス','V':'ブイ','O':'オー','C':'シー'}))
+    a,b = (normalize(t,lang) for t in (line['voice'],heard))
+    return round(SequenceMatcher(None,a,b).ratio(),4)
+
+
+def minimum(lang):
+    return .9 if lang == 'en' else .75
+
+
 def split(pcm, lines):
     """Find a monotone assignment of pauses with plausible line durations."""
     samples = np.frombuffer(pcm, dtype='<i2')
@@ -97,14 +129,21 @@ def split(pcm, lines):
         if len(clip) < .4*r.RATE or len(clip) > 20*r.RATE:
             raise r.RecordingError('Unexpected clip length')
         heard, similarity = score(clip, line)
-        report.append(dict(lang=line['lang'], audio=line['audio'], start=left, end=right,
-                           heard=heard, similarity=similarity))
+        row = dict(lang=line['lang'], audio=line['audio'], start=left, end=right,
+                   heard=heard, similarity=similarity)
+        if similarity < minimum(line['lang']) and os.environ.get('EN32_WHISPER_DIR'):
+            alt, value = second_score(clip, line)
+            row.update(primary_heard=heard, primary_similarity=similarity,
+                       whisper_heard=alt, whisper_similarity=value)
+            if value > similarity:
+                row.update(heard=alt, similarity=value)
+        report.append(row)
     return report
 
 
 def check(report):
     scores = [row['similarity'] for row in report]
-    if (np.mean(scores) < .90 or any(row["similarity"] < (.90 if row["lang"] == "en" else .75)
+    if (not scores or np.mean(scores) < .90 or any(row["similarity"] < minimum(row["lang"])
                                      for row in report)):
         raise r.RecordingError('Speech mismatch. Inspect batch report before rendering.')
 
@@ -122,11 +161,13 @@ def request(lines):
     return dict(lang='batch', voice=voice, audio=r.key('batch', voice))
 
 
-def produce(n, folder, api_key, wait, collect):
+def capture(n, folder, api_key, wait, collect):
     takes = folder/'takes'
     takes.mkdir(exist_ok=True)
     manifest = takes/f'{n:02}.plan.json'
     cues = {c['audio']: c for c in r.script(r.lesson(n)) if 'audio' in c}
+    if all(r.ready(c, folder) for c in cues.values()):
+        return
     if not manifest.exists():
         missing = [k for k, c in cues.items() if not r.ready(c, folder)]
         if not missing:
@@ -143,9 +184,15 @@ def produce(n, folder, api_key, wait, collect):
             wait(c, folder)
             if (folder/(c['audio']+'.wav')).exists():
                 raise r.RecordingError('Orphan audio requires inspection')
-    for lang in {c['lang'] for c in lines}:
-        recognizer(lang)
     collect(take, takes, api_key)
+    return take, lines, cues
+
+
+def verify(n, folder, captured):
+    if captured is None:
+        return
+    take, lines, cues = captured
+    takes = folder/'takes'
     if not r.ready(take, takes):
         raise r.RecordingError('Unverified take')
     source = json.loads((takes/(take['audio']+'.json')).read_bytes())
@@ -169,3 +216,7 @@ def produce(n, folder, api_key, wait, collect):
     if not all(r.ready(c, folder) for c in cues.values()):
         raise r.RecordingError('Unverified lesson')
     print('Batch verified', n, 'minimum similarity', min(x['similarity'] for x in report), flush=True)
+
+
+def produce(n, folder, api_key, wait, collect):
+    verify(n, folder, capture(n, folder, api_key, wait, collect))

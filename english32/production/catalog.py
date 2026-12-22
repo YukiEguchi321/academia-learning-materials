@@ -438,7 +438,8 @@ if __name__ == '__main__':
         q = json.loads((ROOT/f'queue/{code}.json').read_text())
         media = 'movie' if q['Q3']=='done' else 'preview'
         label = '音声付き' if media=='movie' else '字幕版'
-        state = '収録済み' if media=='movie' else '収録待ち'
+        state = {'done':'収録済み','needs_audio_review':'音声を確認中',
+                 'needs_video_review':'映像を確認中'}.get(q['Q3'],'収録待ち')
         video = '準備中'
         if media in q and available(q[media]):
             mins, secs = divmod(int(q[media+'_seconds']+.5), 60)
